@@ -1,0 +1,624 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://archive.museumofone.art/#website",
+      "name": "Museum of One Digital Archive Library",
+      "url": "https://archive.museumofone.art/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://archive.museumofone.art/items/24088573.html#webpage",
+      "url": "https://archive.museumofone.art/items/24088573.html",
+      "name": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "isPartOf": {
+        "@id": "https://archive.museumofone.art/#website"
+      },
+      "mainEntity": {
+        "@id": "https://archive.museumofone.art/items/24088573.html#catalogue-record"
+      },
+      "about": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "lastReviewed": "2026-11-11",
+      "breadcrumb": {
+        "@id": "https://archive.museumofone.art/items/24088573.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://archive.museumofone.art/items/24088573.html#catalogue-record",
+      "name": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "url": "https://archive.museumofone.art/items/24088573.html",
+      "mainEntityOfPage": {
+        "@id": "https://archive.museumofone.art/items/24088573.html#webpage"
+      },
+      "about": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24088573"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#korean-art-history"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#performance-documentation"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#documentary-photography"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#video-installation"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#art-archives"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#methodology"
+        }
+      ],
+      "disambiguatingDescription": "Local catalogue record describing a deposited publication version.",
+      "description": "Four studies of Kim Yong-Ik, Rim Dong Sik, Sung Neung Kyung and Kim Youngjin distinguish the work from the histories of its title, photographs, performance and display.",
+      "keywords": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Performance Documentation",
+        "Documentary Photography",
+        "Video Installation",
+        "Art Archives",
+        "한국미술사",
+        "Methodology"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Local catalogue identifier",
+        "value": "MOO-CAT-019"
+      },
+      "dateModified": "2026-11-11",
+      "isBasedOn": [
+        {
+          "@id": "https://zenodo.org/records/24088573"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        },
+        {
+          "@id": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://www.museumofone.art/relational-archival-investigation/"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/kim-youngjin.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://archive.museumofone.art/items/24088573.html#work",
+      "name": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "description": "Local work identity, distinct from its deposited editions, repository version family and catalogue description.",
+      "workExample": {
+        "@id": "https://doi.org/10.5281/zenodo.24088571"
+      },
+      "author": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "publisher": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "name": "Dorian Vale",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0004-7737-5094"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "name": "Museum of One",
+      "url": "https://www.museumofone.art/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24088571",
+      "name": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation — version family",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Zenodo concept DOI",
+        "value": "10.5281/zenodo.24088571"
+      },
+      "exampleOfWork": {
+        "@id": "https://archive.museumofone.art/items/24088573.html#work"
+      },
+      "workExample": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      }
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://archive.museumofone.art/items/24088573.html#file-1",
+      "contentUrl": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "name": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+      "encodesCreativeWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "encodingFormat": "application/pdf",
+      "contentSize": "219814 bytes",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Source checksum",
+        "value": "md5:9f12074e3983e4eb75f78b89108d9c23"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.museumofone.art/relational-archival-investigation/",
+      "url": "https://www.museumofone.art/relational-archival-investigation/",
+      "name": "Relational Archival Investigation",
+      "description": "Extended case studies supplement to the foundational paper",
+      "identifier": []
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://archive.museumofone.art/items/24088573.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Digital Archive Library",
+          "item": "https://archive.museumofone.art/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Catalogue",
+          "item": "https://archive.museumofone.art/catalogue.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MOO-CAT-019",
+          "item": "https://archive.museumofone.art/items/24088573.html"
+        }
+      ]
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://archive.museumofone.art/assets/documents/24088573.pdf",
+      "contentUrl": "https://archive.museumofone.art/assets/documents/24088573.pdf",
+      "name": "Verified reading copy of Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "encodingFormat": "application/pdf",
+      "contentSize": "219814 bytes",
+      "description": "9 PDF file pages, including covers and unnumbered pages. Byte-identical local access copy; source checksum matched 2026-11-10.",
+      "encodesCreativeWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "isBasedOn": {
+        "@id": "https://archive.museumofone.art/items/24088573.html#file-1"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SHA-256 of local reading copy",
+        "value": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c"
+      },
+      "license": "https://rightsstatements.org/vocab/InC/1.0/"
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://osf.io/zhnre/files/x8tpa#file",
+      "url": "https://osf.io/zhnre/files/x8tpa",
+      "contentUrl": "https://osf.io/download/x8tpa/",
+      "encodingFormat": "application/pdf",
+      "name": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation — exact edition PDF on OSF",
+      "contentSize": "219814 bytes",
+      "encodesCreativeWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SHA-256",
+        "value": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c"
+      },
+      "description": "Byte-identical access copy verified 2026-11-11T13:29:26.927645+00:00. Deposit timestamps are not publication dates; consult the file's rights notices."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24088573",
+      "name": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "mainEntityOfPage": {
+        "@id": "https://zenodo.org/records/24088573"
+      },
+      "url": "https://zenodo.org/records/24088573",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24088573"
+      },
+      "datePublished": "2026-11-09",
+      "version": "1.0",
+      "inLanguage": "eng",
+      "keywords": [
+        "Relational Archival Investigation",
+        "Korean experimental art",
+        "art historiography",
+        "source criticism",
+        "documentary photography",
+        "exhibition history",
+        "video installation",
+        "Kim Yong-Ik",
+        "Rim Dong Sik",
+        "Sung Neung Kyung",
+        "Kim Youngjin",
+        "Korean art",
+        "Korean art history",
+        "Art archives",
+        "Artwork titles",
+        "Performance documentation",
+        "Busan Biennale",
+        "한국미술",
+        "한국미술사",
+        "한국 실험미술",
+        "미술 아카이브",
+        "퍼포먼스 기록",
+        "비디오 설치",
+        "부산비엔날레",
+        "김용익",
+        "임동식",
+        "성능경",
+        "김영진",
+        "Post-Interpretive Criticism",
+        "Museum of One",
+        "Dorian Vale"
+      ],
+      "author": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "publisher": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      },
+      "description": "Four case studies in Korean experimental art examine how museum collections and art archives document titles, performances, photographs and installations. Seoul Museum of Art Archives records trace Kim Yong-Ik’s Flat Object title variants and distinguish Rim Dong Sik’s Tying Reeds and Beard action from later interventions in the photographic print. National Museum of Modern and Contemporary Art, Korea (MMCA), records place the photographic presentation of Sung Neung Kyung’s Reading Newspaper in the work’s early exhibition history. They also distinguish Kim Youngjin’s early single-monitor presentation of 1978–2 from the twelve-monitor arrangement at the 2016 Busan Biennale. The selected cases demonstrate how Relational Archival Investigation links artworks to specific occasions without merging their distinct documentary histories. 한국어 초록 한국 실험미술의 작품명, 퍼포먼스, 사진 기록, 비디오 설치를 네 사례로 살핀다. 서울시립 미술아카이브 자료를 통해 김용익의 〈평면 오브제〉 명칭 변이와 임동식의 〈갈대와 수염 묶기〉 사진에 가해진 후대의 개입을 검토한다. 국립현대미술관 소장품 기록은 성능경의 〈신문 읽기〉가 초기부터 사진으로 전시되었음을 보여 주며, 김영진의 〈1978–2〉 초기 단일 모니터 발표와 2016년 부산비엔날레의 열두 모니터 설치를 구분한다. Artists in this study Kim Yong-Ik (김용익; Kim Yong Ik) · Rim Dong Sik (임동식; Rim Dongsik) · Sung Neung Kyung (성능경; Sung Neungkyung) · Kim Youngjin (김영진; KIM Youngjin b, 김영진 b) Works discussed Flat Object (평면 오브제) · Tying Reeds and Beard (갈대와 수염 묶기) · Reading Newspaper (신문 읽기) · 1978–2 Dorian Vale, Museum of One, 2026. ORCID 0009-0004-7737-5094. Version 1.0. © 2026 Dorian Vale · Museum of One. Author and publisher authority records Dorian Vale | ORCID 0009-0004-7737-5094 | Wikidata Q136308916 | ISNI 0000000528819744 (publisher-attested) Museum of One | Wikidata Q136308879 | ISNI 0000000528819728 (publisher-attested) Research context and responsibility. This methodological supplement belongs to the Relational Archival Investigation research programme; Post-Interpretive Criticism provides the philosophical background to the main study. Dorian Vale is the sole author, affiliated with Museum of One, which is also the publisher. MMCA, SeMA and other museums or archives examined are research subjects and documentary sources, not author affiliations or funders. This is a technical note accompanying the separately identified main working paper, not a new version of that paper.",
+      "license": "https://rightsstatements.org/vocab/InC/1.0/",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24088571"
+      },
+      "encoding": [
+        {
+          "@id": "https://archive.museumofone.art/items/24088573.html#file-1"
+        },
+        {
+          "@id": "https://archive.museumofone.art/assets/documents/24088573.pdf"
+        },
+        {
+          "@id": "https://osf.io/zhnre/files/x8tpa#file"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/kim-youngjin.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zenodo.org/records/24088573",
+      "name": "Zenodo deposited-version record",
+      "mainEntity": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "publisher": {
+        "@id": "https://zenodo.org/#repository"
+      },
+      "dateCreated": "2026-11-09T16:22:56.278445+00:00",
+      "dateModified": "2026-11-11T14:10:44.196075+00:00"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zenodo.org/#repository",
+      "name": "Zenodo",
+      "url": "https://zenodo.org/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.museumofone.art/rai-extended-case-studies/",
+      "name": "Museum of One institutional publication context",
+      "description": "Reviewed relationship scope: exact edition",
+      "about": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24088573.html#relationship-dorian-vale-author",
+      "identifier": "urn:museum-of-one:assertion:37af9c062b2f17607445d32962e1cb80177d257084bbba7195f46414ac91a4f1",
+      "name": "author",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+      },
+      "description": "Published institutional record links the selected edition DOI.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#authored-by"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24088573.html#relationship-museum-of-one-publisher",
+      "identifier": "urn:museum-of-one:assertion:9cfd4a81f1ade0f4fd7e66d81a0c39b23b952dcd651740712dbb5cabbc9a793e",
+      "name": "publisher",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+      },
+      "description": "Published institutional record links the selected edition DOI.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#published-by"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24088573.html#relationship-sung-neung-kyung-artist-discussed",
+      "identifier": "urn:museum-of-one:assertion:f5a9ab22c451141bdc9d33f2cc90f713b96718f64fff043bc7c1598c62ad725f",
+      "name": "artist discussed",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5"
+      },
+      "description": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#discusses-artist"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24088573.html#relationship-kim-youngjin-artist-discussed",
+      "identifier": "urn:museum-of-one:assertion:3ed24189d7468ea971d603c08d5e864f13387b812002ef7207d16eb27e445e22",
+      "name": "artist discussed",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/kim-youngjin.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7"
+      },
+      "description": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#discusses-artist"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/kim-youngjin.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24088573.html#relationship-kim-yong-ik-artist-discussed",
+      "identifier": "urn:museum-of-one:assertion:aca92d8afdb04d3b83d68acb9c638fc5826e1bc4a4993d47e4587c08b8833ef7",
+      "name": "artist discussed",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2"
+      },
+      "description": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#discusses-artist"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24088573.html#relationship-rim-dong-sik-artist-discussed",
+      "identifier": "urn:museum-of-one:assertion:8399e64e89af90558e43137d78b74f1cf4d5ed56b6bd19dec479adb8647ab760",
+      "name": "artist discussed",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4"
+      },
+      "description": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24088573"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#discusses-artist"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://archive.museumofone.art/vocabulary.html",
+      "name": "Museum of One local editorial discovery vocabulary",
+      "url": "https://archive.museumofone.art/vocabulary.html",
+      "description": "Published preferred labels, definitions, alternative labels and qualified external mappings."
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+      "name": "Relational Archival Investigation",
+      "termCode": "relational-archival-investigation",
+      "description": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+      "name": "Korean Art History",
+      "termCode": "korean-art-history",
+      "description": "Research on the histories and documentation of Korean art.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+      "name": "Korean Experimental Art",
+      "termCode": "korean-experimental-art",
+      "description": "Research on Korean experimental artistic practices and their documentary records.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#performance-documentation",
+      "name": "Performance Documentation",
+      "termCode": "performance-documentation",
+      "description": "Records associated with performance and its subsequent description or display.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#documentary-photography",
+      "name": "Documentary Photography",
+      "termCode": "documentary-photography",
+      "description": "Photographs considered as documents with their own circumstances of production.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#video-installation",
+      "name": "Video Installation",
+      "termCode": "video-installation",
+      "description": "Time-based installation work and records of its presentation.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#art-archives",
+      "name": "Art Archives",
+      "termCode": "art-archives",
+      "description": "Archival records used to investigate art, its documentation and institutional description.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#methodology",
+      "name": "Methodology",
+      "termCode": "methodology",
+      "description": "Explicit research procedures, evidence requirements and limits.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    }
+  ]
+}

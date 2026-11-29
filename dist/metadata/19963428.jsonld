@@ -21,7 +21,7 @@
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.19963428"
       },
-      "lastReviewed": "2026-11-04",
+      "lastReviewed": "2026-11-13",
       "breadcrumb": {
         "@id": "https://archive.museumofone.art/items/19963428.html#breadcrumb"
       }
@@ -64,7 +64,7 @@
         "propertyID": "Local catalogue identifier",
         "value": "MOO-CAT-010"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-11-13",
       "isBasedOn": [
         {
           "@id": "https://zenodo.org/records/19963428"
@@ -193,6 +193,19 @@
       ]
     },
     {
+      "@type": "Organization",
+      "@id": "https://archive.museumofone.art/items/19963428.html#source-contributor-2",
+      "name": "Museum of One"
+    },
+    {
+      "@type": "Role",
+      "@id": "https://archive.museumofone.art/items/19963428.html#source-role-2",
+      "roleName": "Hosting institution",
+      "contributor": {
+        "@id": "https://archive.museumofone.art/items/19963428.html#source-contributor-2"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "https://archive.museumofone.art/items/19963428.html#breadcrumb",
       "itemListElement": [
@@ -269,6 +282,7 @@
         "value": "10.5281/zenodo.19963428"
       },
       "datePublished": "2025-05-01",
+      "inLanguage": "en",
       "keywords": [
         "Post-Interpretive Criticism",
         "Stillmark Theory",
@@ -371,6 +385,11 @@
         {
           "@id": "https://osf.io/zhnre/files/7nq5w#file"
         }
+      ],
+      "contributor": [
+        {
+          "@id": "https://archive.museumofone.art/items/19963428.html#source-role-2"
+        }
       ]
     },
     {
@@ -384,7 +403,7 @@
         "@id": "https://zenodo.org/#repository"
       },
       "dateCreated": "2026-05-02T00:09:25.313806+00:00",
-      "dateModified": "2026-05-02T00:09:25.743533+00:00"
+      "dateModified": "2026-11-13T16:26:43.813153+00:00"
     },
     {
       "@type": "Organization",

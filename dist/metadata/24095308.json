@@ -1,0 +1,2024 @@
+{
+  "id": "24095308",
+  "accession": "MOO-CAT-020",
+  "title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+  "source_title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+  "short_title": "When Documentation Becomes the Work",
+  "author": "Dorian Vale",
+  "creators": [
+    {
+      "name": "Vale, Dorian",
+      "affiliation": "Museum of One",
+      "orcid": "0009-0004-7737-5094"
+    }
+  ],
+  "doi": "10.5281/zenodo.24095308",
+  "conceptdoi": "10.5281/zenodo.24093528",
+  "zenodo_url": "https://zenodo.org/records/24095308",
+  "date": "2026-11-10",
+  "type": "Working paper",
+  "source_resource_type": {
+    "title": "Working paper",
+    "type": "publication",
+    "subtype": "workingpaper"
+  },
+  "version": "2.0",
+  "collection": "Methodology",
+  "summary": "Examines how photographs, later interventions and reperformance shape the documentary histories of works by Sung Neung Kyung, Rim Dong Sik and Kim Kulim.",
+  "subjects": [
+    "Korean Art History",
+    "Korean Experimental Art",
+    "Art Archives",
+    "Relational Archival Investigation",
+    "한국미술사"
+  ],
+  "keywords": [
+    "Korean art history",
+    "Korean art",
+    "Korean experimental art",
+    "Modern Korean art",
+    "Postwar Korean art",
+    "Korean performance art",
+    "Korean photography",
+    "Performance documentation",
+    "Art archives",
+    "Exhibition history",
+    "Art conservation",
+    "Reperformance",
+    "Material continuity",
+    "Relational Archival Investigation",
+    "Rim Dong Sik",
+    "Kim Kulim",
+    "Sung Neung Kyung",
+    "한국미술",
+    "한국미술사",
+    "한국 실험미술",
+    "한국 현대미술",
+    "퍼포먼스 기록",
+    "미술 아카이브",
+    "전시사",
+    "재연",
+    "임동식",
+    "김구림",
+    "성능경",
+    "Post-Interpretive Criticism",
+    "Museum of One",
+    "Dorian Vale"
+  ],
+  "license": {
+    "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+    "url": "https://rightsstatements.org/vocab/InC/1.0/"
+  },
+  "files": [
+    {
+      "name": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+      "url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "size": 336198,
+      "size_label": "336,198 bytes",
+      "checksum": "md5:51391d1910c17f1041f82484d61d7e54",
+      "mimetype": "application/pdf"
+    }
+  ],
+  "institutional_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+  "corroboration": "The public Museum of One record links this version DOI. The reading copy matches the deposited file checksum.",
+  "discrepancies": [],
+  "orcid": "0009-0004-7737-5094",
+  "publisher": "Museum of One",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24088563",
+      "relation": "cites",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24088574",
+      "relation": "cites",
+      "resource_type": "publication-technicalnote",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24088573",
+      "relation": "cites",
+      "resource_type": "publication-technicalnote",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hal.science/hal-05858316",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://osf.io/zhnre/files/mdtq3",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://philarchive.org/rec/VALWDB",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://archive.museumofone.art/items/24095308.html",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.museumofone.art/institutional-archival-investigations/",
+      "relation": "isReferencedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "alternate_identifiers": [],
+  "source_references": [
+    "Philip Auslander (2006). The Performativity of Performance Documentation. https://doi.org/10.1162/pajj.2006.28.3.1",
+    "Amy Brost (2022). Reconciling Authenticity and Reenactment. https://doi.org/10.37050/ci-21_19",
+    "Sooran Choi (2020). Manifestations of a Zombie Avant-garde: South Korean Performance and Conceptual Art in the 1970s. re•bus 9, 74–108.",
+    "Seo Yeon Chung and Yeon Shim Chung (2024). A Study of Sung Neung Kyung's Photography in 1975–1976. https://doi.org/10.17057/kahoma.2024..56.006",
+    "Douglas Gabriel and Nancy P. Lin (2025). Action and Its Afterlives: Performance Art in East Asia. https://doi.org/10.1080/17561310.2025.2593044",
+    "Hanna Yoonwoo Lee (2019). Caught in the Act: Korean Experimental Performance of the 1960s and the 1970s. https://escholarship.org/uc/item/2n7133b6",
+    "Lee Eunjoo (2025). 1960-1970년대 한국 실험미술과 사진예술의 교차적 실천과 비평 담론. https://kahoma.or.kr/homepage/boardMedia/192403",
+    "Ryu Hanseung (2015). 1970년대 중·후반의 이벤트. https://www.mmca.go.kr/upload/artInfo/2016/02/2016021504205671016137.pdf",
+    "MMCA. Kim Kulim, From Phenomenon to Traces, collection object 04616. https://www.mmca.go.kr/collections/collectionsDetailPage.do?wrkinfoSeqno=4616",
+    "MMCA. Sung Neung Kyung, Reading Newspaper, collection object 08033. https://www.mmca.go.kr/collections/collectionsDetailPage.do?wrkinfoSeqno=8194",
+    "MMCA Research Lab. Event-Logical. https://mmcaresearch.kr/terms/view.do?fid=2208",
+    "SeMA Art Archives. Rim Dong Sik, Tying Reeds and Beard, MA-03-00006485. https://sema.seoul.go.kr/semaaa/front/archive/view.do?iId=23414",
+    "Aga Wielocha (2021). Art Objects as Documents and the Distributed Identity of Contemporary Artworks. https://doi.org/10.64655/AM.si21ca.m1963"
+  ],
+  "source_journal": null,
+  "source_imprint": null,
+  "source_contributors": [],
+  "source_created": "2026-11-10T01:07:17.849473+00:00",
+  "source_modified": "2026-11-11T14:21:18.614651+00:00",
+  "source_description_html": "<p><strong>Museum of One working paper &middot; Version 2.0 &middot; 10 November 2026 &middot; 16 pages &middot; 42 references</strong></p>\n<p>Dorian Vale compares how photographs acquired artistic and institutional standing through copying, repair, printing, exhibition, collection, and reperformance in Korean experimental art. The three cases concern Rim Dong Sik (임동식), Kim Kulim (김구림), and Sung Neung Kyung (성능경). Version 2.0 adds the Seoul Museum of Art collection-transfer chronology, the Korean Senior Artist Digital Archive&rsquo;s classification and digitization account, an exhibition checklist identifying video of Kim&rsquo;s reperformance, and Kim Eunjin&rsquo;s study of authenticity in contemporary art conservation.</p>\n<p><strong>Scope and limits.</strong> SeMA describes the copying and repair of Rim&rsquo;s photographs. Item-level repair dates and transfer documentation remain unresolved. The source negative, print edition and authorization, purchase year, and recording lineage remain open for Kim&rsquo;s work. MMCA identifies Sung&rsquo;s collected twelve-print panel with the panel shown in 1976. The dates of manufacture and mounting of individual sheets remain unresolved. Three Korean journal articles are consulted through their published abstracts.</p>\n<p><strong>Relationship to Relational Archival Investigation.</strong> This paper and the RAI working paper and supplements share earlier analyses of Rim&rsquo;s photographic repair and Sung&rsquo;s photographic exhibition. The revision extends the comparison through Kim&rsquo;s print and reperformance history, the new institutional records, and Korean conservation scholarship.</p>\n<p>한국 실험미술에서 사진이 복제, 보수, 인화, 전시, 수집을 거치며 작품으로 인정되는 과정을 임동식, 김구림, 성능경의 사례를 통해 비교한다. 개별 사진의 제작과 처리 이력에는 미해결 문제가 남는다.</p>\n<p><a href=\"https://archive.museumofone.art/evidence/when-documentation-becomes-the-work.html\">Annotated evidence and source access</a> &middot; <a href=\"https://doi.org/10.5281/zenodo.24093529\">Version 1.0 (9 November 2026)</a> &middot; <a href=\"https://www.museumofone.art/when-documentation-becomes-the-work/\">Museum of One</a></p>\n<p>Research context and responsibility. This working paper belongs to the Institutional and Archival Investigations research area at Museum of One and applies Relational Archival Investigation as a method and research programme. Post-Interpretive Criticism supplies the philosophical context. Dorian Vale is the sole author (ORCID 0009-0004-7737-5094), affiliated with Museum of One, which is also the publisher. MMCA, SeMA and other museums and archives cited are research subjects or documentary sources, not author affiliations or funders. This record identifies the current source edition; earlier editions remain separately identified in the version history.</p>",
+  "source_review": "2026-11-11",
+  "record_level": "Item",
+  "record_status": "Published source; selected catalogue record",
+  "institutional_metadata": {
+    "title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+    "author": "Dorian Vale",
+    "linked_zenodo_dois": [
+      "10.5281/zenodo.24095308"
+    ],
+    "reviewed": "2026-11-11",
+    "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+    "publication_title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+    "publication_status": "Published working paper",
+    "edition": "Version 2.0",
+    "web_publication": "2026-11-09T23:38:16.000Z",
+    "web_updated": "2026-11-11T09:59:31.000Z"
+  },
+  "provenance": {
+    "repository": "Zenodo public REST API response",
+    "retrieved": "2026-11-10",
+    "editorial_fields": [
+      "summary",
+      "subjects",
+      "collection",
+      "short_title",
+      "accession"
+    ],
+    "source_snapshot": "source/24095308.json",
+    "institutional_review": "Verified the public publisher record and matching edition DOI.",
+    "metadata_refresh": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://zenodo.org/api/records/24095308",
+      "source_modified": "2026-11-11T14:21:18.614651+00:00",
+      "source_snapshot": "source/24095308-2026-11-11T142317Z.json",
+      "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11T142317Z.json",
+      "source_snapshot_sha256": "92f095ebb4b1239fd8bafab151478128e692a6d26a6193dd459a2d19aa443113",
+      "original_snapshot_preserved": "source/24095308.json",
+      "original_snapshot_sha256": "4ebcba01a49eeffaf7ccfedfd767ef880f112d2e781f1f9f45cd49fbf0d7a278",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "fields": [
+        "keywords",
+        "source_description_html",
+        "source_modified",
+        "related_identifiers",
+        "relations"
+      ],
+      "note": "Published metadata on the same Zenodo record and scholarly edition was updated with explicit research context, responsibility and verified repository relationships. Original source snapshot, title, creator identity and affiliation, DOI, concept DOI, publication date, version and original PDF bytes remain unchanged. Earlier metadata-review snapshots are retained separately."
+    },
+    "repository_copy_review": {
+      "reviewed": "2026-11-11",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "note": "Verified public access records are linked to the existing selected edition. Original source snapshots, DOI, concept DOI, title, authorship, contribution roles, scholarly version, publication date, rights and original PDF remain unchanged.",
+      "additional_representation_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+      "kcworks_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json"
+    },
+    "earlier_metadata_reviews": [
+      {
+        "reviewed": "2026-11-11",
+        "source_url": "https://zenodo.org/api/records/24095308",
+        "source_snapshot": "source/24095308-2026-11-11.json",
+        "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11.json",
+        "source_snapshot_sha256": "864a2394a81417277004157195be49dda80c336d0b5de755b6a5c5d753e2d96a",
+        "original_snapshot_preserved": "source/24095308.json",
+        "original_snapshot_sha256": "4ebcba01a49eeffaf7ccfedfd767ef880f112d2e781f1f9f45cd49fbf0d7a278",
+        "fields": [
+          "related_identifiers",
+          "source_modified"
+        ],
+        "note": "Same deposited edition. Original snapshot, PDF bytes, DOI, concept DOI, version and publication date retained. Current repository metadata is preserved separately from the original snapshot."
+      }
+    ],
+    "registry_metadata_review": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://api.datacite.org/dois/10.5281/zenodo.24095308",
+      "source_updated": "2026-11-11T14:21:20.000Z",
+      "source_snapshot": "source/24095308-datacite-2026-11-11T142654Z.json",
+      "source_snapshot_sha256": "ad64930d8f14e951c8743d37052bf29b47d6769c97b9d65631eca67f869f3e0e",
+      "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-datacite-2026-11-11T142654Z.json",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+    },
+    "institutional_metadata_review": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_sha256": "12895d00d9a72d51facfadbf6a75d418f77f65369862a81525eb6981e04105c2",
+      "retrieved_at": "2026-11-11T14:31:59.706676+00:00",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json",
+      "fields": [
+        "institutional_metadata",
+        "research context",
+        "authorship and publisher responsibility",
+        "repository access links"
+      ],
+      "note": "The public publisher record preserves its original scholarly title, edition date, genre, DOI, rights and PDF while making source-backed roles, research context and repository/archive access explicit. Website modification time is not used as a scholarly publication date."
+    }
+  },
+  "research_programmes": [
+    {
+      "title": "Relational Archival Investigation",
+      "url": "https://www.museumofone.art/relational-archival-investigation/",
+      "status": "Method in development",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "reviewed": "2026-11-11",
+      "relation": "Published application in Korean experimental art",
+      "relation_label": "Published application in Korean experimental art"
+    }
+  ],
+  "relations": [
+    {
+      "identifier": "10.5281/zenodo.24088563",
+      "relation": "cites",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "10.5281/zenodo.24088574",
+      "relation": "cites",
+      "resource_type": "publication-technicalnote",
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "10.5281/zenodo.24088573",
+      "relation": "cites",
+      "resource_type": "publication-technicalnote",
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "https://hal.science/hal-05858316",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "https://osf.io/zhnre/files/mdtq3",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24095308",
+      "evidence_scope": "exact_edition",
+      "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 2.0 PDF: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work.",
+      "verification_source_url": "https://osf.io/download/mdtq3/"
+    },
+    {
+      "identifier": "https://philarchive.org/rec/VALWDB",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24095308",
+      "note": "Existing working-paper record; metadata updated without changing the deposited file. The selected canonical Zenodo edition remains version 2.0. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity.",
+      "verification_source_url": "https://philarchive.org/rec/VALWDB"
+    },
+    {
+      "identifier": "https://archive.museumofone.art/items/24095308.html",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "https://www.museumofone.art/institutional-archival-investigations/",
+      "relation": "isReferencedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24095308"
+    },
+    {
+      "identifier": "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+      "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation. The version 2.0 attachment is present alongside the earlier edition; the unlabelled leading download was observed pointing to the earlier attachment, so the selected version must be checked explicitly."
+    },
+    {
+      "identifier": "10.22501/rc.5047316",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "doi",
+      "source_url": "https://www.researchcatalogue.net/researches/5047316",
+      "note": "Active DOI of the published Research Catalogue exposition describing this paper and providing the verified current PDF. The platform publication date, 11 November 2026, is distinct from the 10 November 2026 canonical PDF edition date."
+    },
+    {
+      "identifier": "https://www.researchcatalogue.net/view/5047316/5047317/document",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.researchcatalogue.net/view/5047316/5047317/document",
+      "evidence_scope": "exact_edition",
+      "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+    },
+    {
+      "identifier": "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+      "evidence_scope": "exact_edition",
+      "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 2.0: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. The containing item also retains version 1.0, and its descriptive DOI/date still point to that earlier edition; this URL identifies the verified version 2.0 file explicitly."
+    },
+    {
+      "identifier": "https://archive.org/details/when-documentation-becomes-the-work-working-paper-dorian-vale",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/metadata/when-documentation-becomes-the-work-working-paper-dorian-vale",
+      "note": "Public Internet Archive bibliographic item and file listing. The item retains both PDF editions; its current landing metadata still identifies the earlier version 1.0 DOI. Use the separately linked version 2.0 PDF for the selected edition."
+    },
+    {
+      "identifier": "https://works.hcommons.org/records/g063c-mdq94",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/g063c-mdq94",
+      "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+    },
+    {
+      "identifier": "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "evidence_scope": "exact_edition",
+      "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. No new record DOI or file version is implied."
+    }
+  ],
+  "methodology": {
+    "title": "Relational Archival Investigation",
+    "url": "https://www.museumofone.art/relational-archival-investigation/",
+    "badge": "Methodology · RAI",
+    "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/"
+  },
+  "description_history": [
+    {
+      "event_id": "working-paper-accession-24095308",
+      "date": "2026-11-11",
+      "action": "Accessioned working paper and checksum-verified reading copy",
+      "responsible_service": "Museum of One",
+      "method": "Checked the publisher record, repository metadata and PDF checksum",
+      "date_kind": "Local catalogue description event",
+      "sources": [
+        "https://zenodo.org/records/24095308",
+        "https://www.museumofone.art/when-documentation-becomes-the-work/"
+      ]
+    },
+    {
+      "event_id": "rai-programme-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Link the published RAI programme and its distinct outputs",
+      "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+      "fields": [
+        "research_programmes"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Review of the public methodology overview and working-paper series",
+      "date_kind": "Local catalogue description event; not a publication or acquisition date",
+      "sources": [
+        "https://www.museumofone.art/relational-archival-investigation/",
+        "https://www.museumofone.art/research-working-papers/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+      ]
+    },
+    {
+      "event_id": "repository-metadata-reconciliation-24095308-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Reconcile current repository metadata without changing the deposited edition",
+      "note": "Transcribed the current Museum of One and HAL isDescribedBy links and creator ORCID from the public Zenodo API. The historic source snapshot and deposited PDF remain unchanged. A dated current snapshot preserves the metadata used for this correction; no new deposit or version was created.",
+      "fields": [
+        "creators",
+        "related_identifiers",
+        "relations",
+        "source_modified",
+        "provenance.metadata_refresh"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared public API metadata and file checksums with the original snapshot",
+      "date_kind": "Local catalogue metadata review; not a publication or acquisition date",
+      "sources": [
+        "https://zenodo.org/records/24095308",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11.json",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+      ]
+    },
+    {
+      "event_id": "publication-author-publisher-context-24095308-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Connect existing author and publisher authority records",
+      "note": "Dorian Vale is the author and Museum of One the publisher. No subject artist, cited scholar, museum or archive is assigned a coauthor or institutional-affiliation role.",
+      "fields": [
+        "entity_links"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Reviewed public publication records and their matching edition DOI",
+      "date_kind": "Local catalogue description event; not a publication or acquisition date",
+      "sources": [
+        "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+      ]
+    },
+    {
+      "event_id": "cross-repository-access-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Link independently verified repository access records for the existing edition",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+      "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+      "fields": [
+        "relations",
+        "field_assertions",
+        "source_review",
+        "provenance.repository_copy_review",
+        "osf_copy"
+      ],
+      "sources": [
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+        "https://osf.io/zhnre/files/mdtq3",
+        "https://osf.io/download/mdtq3/",
+        "https://api.osf.io/v2/custom_file_metadata_records/mdtq3/",
+        "https://philarchive.org/rec/VALWDB",
+        "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+        "https://www.researchcatalogue.net/researches/5047316",
+        "https://doi.org/10.22501/rc.5047316",
+        "https://www.researchcatalogue.net/view/5047316/5047317/document",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+        "https://archive.org/details/when-documentation-becomes-the-work-working-paper-dorian-vale",
+        "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+        "https://archive.org/metadata/when-documentation-becomes-the-work-working-paper-dorian-vale",
+        "https://hal.science/hal-05858316",
+        "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+        "https://works.hcommons.org/records/g063c-mdq94",
+        "https://works.hcommons.org/api/records/g063c-mdq94",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+        "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content"
+      ],
+      "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+    },
+    {
+      "event_id": "upstream-publication-alignment-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Reconcile the existing repository record after publication metadata alignment",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+      "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+      "fields": [
+        "keywords",
+        "source_description_html",
+        "source_modified",
+        "related_identifiers",
+        "relations"
+      ],
+      "sources": [
+        "https://zenodo.org/api/records/24095308",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11T142317Z.json",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+      ],
+      "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+    },
+    {
+      "event_id": "publisher-record-alignment-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+      "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+      "fields": [
+        "institutional_metadata",
+        "provenance.institutional_metadata_review"
+      ],
+      "sources": [
+        "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+      ]
+    },
+    {
+      "responsible_service": "Museum of One",
+      "method": "Automated file checksum and PDF inspection",
+      "date_kind": "Catalogue description event; not a publication or acquisition date",
+      "event_id": "access-copy-verification-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Digital reading copy verified",
+      "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+      "sources": [
+        "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content"
+      ]
+    }
+  ],
+  "field_assertions": [
+    {
+      "field": "title",
+      "value": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "status": "catalogue_title",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "Local display title; the deposited title is retained separately.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_title",
+      "value": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "doi",
+      "value": "10.5281/zenodo.24095308",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "date",
+      "value": "2026-11-10",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "version",
+      "value": "2.0",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "conceptdoi",
+      "value": "10.5281/zenodo.24093528",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": "Museum of One",
+          "orcid": "0009-0004-7737-5094"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "keywords",
+      "value": [
+        "Korean art history",
+        "Korean art",
+        "Korean experimental art",
+        "Modern Korean art",
+        "Postwar Korean art",
+        "Korean performance art",
+        "Korean photography",
+        "Performance documentation",
+        "Art archives",
+        "Exhibition history",
+        "Art conservation",
+        "Reperformance",
+        "Material continuity",
+        "Relational Archival Investigation",
+        "Rim Dong Sik",
+        "Kim Kulim",
+        "Sung Neung Kyung",
+        "한국미술",
+        "한국미술사",
+        "한국 실험미술",
+        "한국 현대미술",
+        "퍼포먼스 기록",
+        "미술 아카이브",
+        "전시사",
+        "재연",
+        "임동식",
+        "김구림",
+        "성능경",
+        "Post-Interpretive Criticism",
+        "Museum of One",
+        "Dorian Vale"
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "language",
+      "value": "eng",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "license",
+      "value": {
+        "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+        "url": "https://rightsstatements.org/vocab/InC/1.0/"
+      },
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "files",
+      "value": [
+        {
+          "name": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+          "url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+          "size": 336198,
+          "size_label": "336,198 bytes",
+          "checksum": "md5:51391d1910c17f1041f82484d61d7e54",
+          "mimetype": "application/pdf"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_created",
+      "value": "2026-11-10T01:07:17.849473+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-11T14:21:18.614651+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "record_modified",
+      "value": "2026-11-11",
+      "status": "derived_from_description_history",
+      "note": "Latest documented local description event; not a publication, repository or source-review date.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_review",
+      "value": "2026-11-11",
+      "status": "catalogue_source_review",
+      "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "author",
+      "value": "Dorian Vale",
+      "status": "institutional_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "Institutional responsibility statement; original repository creator roles remain separate.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "publisher",
+      "value": "Museum of One",
+      "status": "institutional_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "Institutional responsibility statement; original repository creator roles remain separate.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "orcid",
+      "value": "0009-0004-7737-5094",
+      "status": "source_linked_identifier",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "orcid_authority",
+      "value": {
+        "scheme": "ORCID",
+        "value": "0009-0004-7737-5094",
+        "url": "https://orcid.org/0009-0004-7737-5094",
+        "status": "public_orcid_profile_inspected",
+        "evidence_urls": [
+          "https://www.museumofone.art/archives-scholarly-infrastructure/",
+          "https://eprints.rclis.org/47182/",
+          "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"
+        ],
+        "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.",
+        "reviewed": "2026-11-04",
+        "evidence_receipt": "data/source/authority-review-2026-11-04.json"
+      },
+      "status": "public_orcid_profile_inspected",
+      "source_url": "https://orcid.org/0009-0004-7737-5094",
+      "note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.",
+      "reviewed": "2026-11-04"
+    },
+    {
+      "field": "summary",
+      "value": "Examines how photographs, later interventions and reperformance shape the documentary histories of works by Sung Neung Kyung, Rim Dong Sik and Kim Kulim.",
+      "status": "editorial_enrichment",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "subjects",
+      "value": [
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Relational Archival Investigation",
+        "한국미술사"
+      ],
+      "status": "editorial_enrichment",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "collection",
+      "value": "Methodology",
+      "status": "editorial_grouping",
+      "note": "A local browsing collection, not an original repository collection.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "corroboration",
+      "value": "The public Museum of One record links this version DOI. The reading copy matches the deposited file checksum.",
+      "status": "catalogue_review_note",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "date_precision",
+      "value": "day",
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/24095308",
+      "note": "Precision reported exactly as supplied; missing month or day is not filled.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "digital_extent",
+      "value": {
+        "file_count": 1,
+        "total_bytes": 336198,
+        "formats": [
+          "application/pdf"
+        ],
+        "checksums": [
+          {
+            "filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+            "algorithm": "md5",
+            "value": "51391d1910c17f1041f82484d61d7e54",
+            "syntax_valid": true,
+            "verification": "source_checksum_transcription; bytes not independently recomputed"
+          }
+        ],
+        "source_url": "https://zenodo.org/records/24095308",
+        "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."
+      },
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/24095308",
+      "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "identifier_validation",
+      "value": {
+        "orcid": {
+          "source_value": "0009-0004-7737-5094",
+          "checksum_valid": true,
+          "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
+        },
+        "isbn": [],
+        "doi": {
+          "source_value": "10.5281/zenodo.24095308",
+          "syntax_valid": true,
+          "note": "Syntax check only; repository snapshot supplies the identifier."
+        }
+      },
+      "status": "local_syntax_validation",
+      "source_url": "https://zenodo.org/records/24095308",
+      "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "contributor_roles",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "source_category": "creator",
+          "source_role": null,
+          "role_label": "Creator (role not supplied)",
+          "affiliation_as_supplied": "Museum of One",
+          "source_url": "https://zenodo.org/records/24095308"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24095308",
+      "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "research_programme:https://www.museumofone.art/relational-archival-investigation/",
+      "value": {
+        "title": "Relational Archival Investigation",
+        "url": "https://www.museumofone.art/relational-archival-investigation/",
+        "status": "Method in development",
+        "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+        "reviewed": "2026-11-11",
+        "relation": "Published application in Korean experimental art",
+        "relation_label": "Published application in Korean experimental art"
+      },
+      "status": "institutional_work_relationship",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "entity_link:dorian-vale:author",
+      "value": {
+        "id": "dorian-vale",
+        "label": "Dorian Vale",
+        "entity_type": "Person",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+        "variants": [
+          "Vale, Dorian",
+          "Tarique"
+        ],
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
+      },
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:7df00ad0ce8011c1d9e978e497df8cd6caf7bd4a08e9a4154da2e5ecb7bcf888",
+        "subject": "https://doi.org/10.5281/zenodo.24095308",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+        "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "precision": "page"
+        },
+        "reviewed": "2026-11-11",
+        "reviewer": null,
+        "unknowns": [
+          "reviewer"
+        ],
+        "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+      }
+    },
+    {
+      "field": "entity_link:museum-of-one:publisher",
+      "value": {
+        "id": "museum-of-one",
+        "label": "Museum of One",
+        "entity_type": "Organization",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+        "variants": [
+          "MuseumofOne",
+          "MUSEUM OF ONE"
+        ],
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
+      },
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:ca9ee3f2a0d12787d8fa1e78d37a1737f7b087d65b439d1094c221a6b8855f1f",
+        "subject": "https://doi.org/10.5281/zenodo.24095308",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+        "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "precision": "page"
+        },
+        "reviewed": "2026-11-11",
+        "reviewer": null,
+        "unknowns": [
+          "reviewer"
+        ],
+        "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+      }
+    },
+    {
+      "field": "controlled_subjects",
+      "value": [
+        {
+          "id": "korean-art-history",
+          "label": "Korean Art History",
+          "uri": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+          "url": "vocabulary.html#korean-art-history",
+          "persistent_id": "urn:museum-of-one:vocabulary:korean-art-history",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [
+            "한국미술사"
+          ],
+          "definition": "Research on the histories and documentation of Korean art.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "korean-experimental-art",
+          "label": "Korean Experimental Art",
+          "uri": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+          "url": "vocabulary.html#korean-experimental-art",
+          "persistent_id": "urn:museum-of-one:vocabulary:korean-experimental-art",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Research on Korean experimental artistic practices and their documentary records.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "art-archives",
+          "label": "Art Archives",
+          "uri": "https://archive.museumofone.art/vocabulary.html#art-archives",
+          "url": "vocabulary.html#art-archives",
+          "persistent_id": "urn:museum-of-one:vocabulary:art-archives",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Archival records used to investigate art, its documentation and institutional description.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "relational-archival-investigation",
+          "label": "Relational Archival Investigation",
+          "uri": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+          "url": "vocabulary.html#relational-archival-investigation",
+          "persistent_id": "urn:museum-of-one:vocabulary:relational-archival-investigation",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [
+            "RAI"
+          ],
+          "definition": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        }
+      ],
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Local preferred terms with definitions and synonyms. External alignment is scoped in the vocabulary register."
+    },
+    {
+      "field": "genre_terms",
+      "value": [
+        {
+          "id": "genre-working-paper",
+          "label": "Working paper",
+          "uri": "https://archive.museumofone.art/vocabulary.html#genre-working-paper",
+          "url": "vocabulary.html#genre-working-paper",
+          "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [
+            "Working papers"
+          ],
+          "definition": "A research publication presented as a working or operational paper.",
+          "scope_note": "Preserve source version and programme stage. This genre does not imply peer review or final publication status.",
+          "kind": "genre",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "type",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        }
+      ],
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Local resource-genre classification. Digital file format is recorded separately."
+    },
+    {
+      "field": "archival_context",
+      "value": {
+        "description_profile": "moo-description-policy-1.0",
+        "catalogue_snapshot_date": null,
+        "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+        "record_category": "Published library and repository material",
+        "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+        "source_repository": {
+          "name": "Zenodo",
+          "record_url": "https://zenodo.org/records/24095308"
+        },
+        "institutional_context_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "source_metadata_retrieved": "2026-11-10",
+        "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+        "source_snapshot": "source/24095308.json",
+        "source_filenames": [
+          "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf"
+        ],
+        "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+        "custodial_history": {
+          "status": "not_documented",
+          "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+        },
+        "original_order": {
+          "status": "not_documented",
+          "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+        },
+        "arrangement": {
+          "status": "local_editorial",
+          "grouping": "Methodology",
+          "statement": "A browsing grouping, not an original fonds or archival series."
+        },
+        "responsible_service": {
+          "name": "Museum of One",
+          "service": "Museum of One Digital Archive Library",
+          "website": "https://www.museumofone.art/",
+          "email": "research@museumofone.art"
+        },
+        "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+        "policy_url": "policies.html",
+        "correction_email": "research@museumofone.art",
+        "access_copy": {
+          "role": "Local digital reading copy of the deposited file",
+          "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+          "source_filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+          "local_path": "assets/documents/24095308.pdf",
+          "verified_at": "2026-11-11",
+          "source_checksum_match": true,
+          "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+          "statement": "Access copy only; no ownership or physical custody transfer is implied."
+        }
+      },
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Provenance records what is documented and leaves unknown custody and original order explicit."
+    },
+    {
+      "field": "description_history",
+      "value": [
+        {
+          "event_id": "working-paper-accession-24095308",
+          "date": "2026-11-11",
+          "action": "Accessioned working paper and checksum-verified reading copy",
+          "responsible_service": "Museum of One",
+          "method": "Checked the publisher record, repository metadata and PDF checksum",
+          "date_kind": "Local catalogue description event",
+          "sources": [
+            "https://zenodo.org/records/24095308",
+            "https://www.museumofone.art/when-documentation-becomes-the-work/"
+          ]
+        },
+        {
+          "event_id": "rai-programme-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Link the published RAI programme and its distinct outputs",
+          "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+          "fields": [
+            "research_programmes"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Review of the public methodology overview and working-paper series",
+          "date_kind": "Local catalogue description event; not a publication or acquisition date",
+          "sources": [
+            "https://www.museumofone.art/relational-archival-investigation/",
+            "https://www.museumofone.art/research-working-papers/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+          ]
+        },
+        {
+          "event_id": "repository-metadata-reconciliation-24095308-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Reconcile current repository metadata without changing the deposited edition",
+          "note": "Transcribed the current Museum of One and HAL isDescribedBy links and creator ORCID from the public Zenodo API. The historic source snapshot and deposited PDF remain unchanged. A dated current snapshot preserves the metadata used for this correction; no new deposit or version was created.",
+          "fields": [
+            "creators",
+            "related_identifiers",
+            "relations",
+            "source_modified",
+            "provenance.metadata_refresh"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared public API metadata and file checksums with the original snapshot",
+          "date_kind": "Local catalogue metadata review; not a publication or acquisition date",
+          "sources": [
+            "https://zenodo.org/records/24095308",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11.json",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+          ]
+        },
+        {
+          "event_id": "publication-author-publisher-context-24095308-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Connect existing author and publisher authority records",
+          "note": "Dorian Vale is the author and Museum of One the publisher. No subject artist, cited scholar, museum or archive is assigned a coauthor or institutional-affiliation role.",
+          "fields": [
+            "entity_links"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Reviewed public publication records and their matching edition DOI",
+          "date_kind": "Local catalogue description event; not a publication or acquisition date",
+          "sources": [
+            "https://www.museumofone.art/when-documentation-becomes-the-work/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+          ]
+        },
+        {
+          "event_id": "cross-repository-access-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Link independently verified repository access records for the existing edition",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+          "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+          "fields": [
+            "relations",
+            "field_assertions",
+            "source_review",
+            "provenance.repository_copy_review",
+            "osf_copy"
+          ],
+          "sources": [
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+            "https://osf.io/zhnre/files/mdtq3",
+            "https://osf.io/download/mdtq3/",
+            "https://api.osf.io/v2/custom_file_metadata_records/mdtq3/",
+            "https://philarchive.org/rec/VALWDB",
+            "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+            "https://www.researchcatalogue.net/researches/5047316",
+            "https://doi.org/10.22501/rc.5047316",
+            "https://www.researchcatalogue.net/view/5047316/5047317/document",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+            "https://archive.org/details/when-documentation-becomes-the-work-working-paper-dorian-vale",
+            "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+            "https://archive.org/metadata/when-documentation-becomes-the-work-working-paper-dorian-vale",
+            "https://hal.science/hal-05858316",
+            "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+            "https://works.hcommons.org/records/g063c-mdq94",
+            "https://works.hcommons.org/api/records/g063c-mdq94",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+            "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content"
+          ],
+          "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+        },
+        {
+          "event_id": "upstream-publication-alignment-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Reconcile the existing repository record after publication metadata alignment",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+          "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+          "fields": [
+            "keywords",
+            "source_description_html",
+            "source_modified",
+            "related_identifiers",
+            "relations"
+          ],
+          "sources": [
+            "https://zenodo.org/api/records/24095308",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11T142317Z.json",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+          ],
+          "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+        },
+        {
+          "event_id": "publisher-record-alignment-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+          "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+          "fields": [
+            "institutional_metadata",
+            "provenance.institutional_metadata_review"
+          ],
+          "sources": [
+            "https://www.museumofone.art/when-documentation-becomes-the-work/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+          ]
+        },
+        {
+          "responsible_service": "Museum of One",
+          "method": "Automated file checksum and PDF inspection",
+          "date_kind": "Catalogue description event; not a publication or acquisition date",
+          "event_id": "access-copy-verification-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Digital reading copy verified",
+          "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+          "sources": [
+            "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content"
+          ]
+        }
+      ],
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Catalogue description events; these are not work publication dates or acquisition dates."
+    },
+    {
+      "field": "pirr_references",
+      "value": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Published application in Korean experimental art",
+          "relation_note": "Published application in Korean experimental art",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "status": "institutional_context_relationship",
+      "note": "PIRR project IDs and programme references identify research records, not publication versions or independent chapter deposits."
+    },
+    {
+      "field": "relationship_assertions",
+      "value": [
+        {
+          "id": "urn:museum-of-one:assertion:7df00ad0ce8011c1d9e978e497df8cd6caf7bd4a08e9a4154da2e5ecb7bcf888",
+          "subject": "https://doi.org/10.5281/zenodo.24095308",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+          "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "source_location": {
+            "kind": "web_page",
+            "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+            "precision": "page"
+          },
+          "reviewed": "2026-11-11",
+          "reviewer": null,
+          "unknowns": [
+            "reviewer"
+          ],
+          "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:ca9ee3f2a0d12787d8fa1e78d37a1737f7b087d65b439d1094c221a6b8855f1f",
+          "subject": "https://doi.org/10.5281/zenodo.24095308",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+          "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "source_location": {
+            "kind": "web_page",
+            "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+            "precision": "page"
+          },
+          "reviewed": "2026-11-11",
+          "reviewer": null,
+          "unknowns": [
+            "reviewer"
+          ],
+          "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:bdbdc832d73f226470e81e2103513e711d16360ae017130b350a0754230cda27",
+          "subject": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+          "object": "https://doi.org/10.5281/zenodo.24095308",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "source_location": {
+            "kind": "metadata_field",
+            "field": "linked_zenodo_dois",
+            "values": [
+              "10.5281/zenodo.24095308"
+            ]
+          },
+          "reviewed": "2026-11-11",
+          "reviewer": null,
+          "unknowns": [
+            "reviewer"
+          ],
+          "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+        }
+      ],
+      "status": "typed_evidence_projection",
+      "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "relations",
+      "value": [
+        {
+          "identifier": "10.5281/zenodo.24088563",
+          "relation": "cites",
+          "resource_type": "publication-workingpaper",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "10.5281/zenodo.24088574",
+          "relation": "cites",
+          "resource_type": "publication-technicalnote",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "10.5281/zenodo.24088573",
+          "relation": "cites",
+          "resource_type": "publication-technicalnote",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "https://hal.science/hal-05858316",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "https://osf.io/zhnre/files/mdtq3",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-workingpaper",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24095308",
+          "evidence_scope": "exact_edition",
+          "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 2.0 PDF: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work.",
+          "verification_source_url": "https://osf.io/download/mdtq3/"
+        },
+        {
+          "identifier": "https://philarchive.org/rec/VALWDB",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24095308",
+          "note": "Existing working-paper record; metadata updated without changing the deposited file. The selected canonical Zenodo edition remains version 2.0. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity.",
+          "verification_source_url": "https://philarchive.org/rec/VALWDB"
+        },
+        {
+          "identifier": "https://archive.museumofone.art/items/24095308.html",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "https://www.museumofone.art/institutional-archival-investigations/",
+          "relation": "isReferencedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24095308"
+        },
+        {
+          "identifier": "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+          "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation. The version 2.0 attachment is present alongside the earlier edition; the unlabelled leading download was observed pointing to the earlier attachment, so the selected version must be checked explicitly."
+        },
+        {
+          "identifier": "10.22501/rc.5047316",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "doi",
+          "source_url": "https://www.researchcatalogue.net/researches/5047316",
+          "note": "Active DOI of the published Research Catalogue exposition describing this paper and providing the verified current PDF. The platform publication date, 11 November 2026, is distinct from the 10 November 2026 canonical PDF edition date."
+        },
+        {
+          "identifier": "https://www.researchcatalogue.net/view/5047316/5047317/document",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.researchcatalogue.net/view/5047316/5047317/document",
+          "evidence_scope": "exact_edition",
+          "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+        },
+        {
+          "identifier": "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+          "evidence_scope": "exact_edition",
+          "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 2.0: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. The containing item also retains version 1.0, and its descriptive DOI/date still point to that earlier edition; this URL identifies the verified version 2.0 file explicitly."
+        },
+        {
+          "identifier": "https://archive.org/details/when-documentation-becomes-the-work-working-paper-dorian-vale",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/metadata/when-documentation-becomes-the-work-working-paper-dorian-vale",
+          "note": "Public Internet Archive bibliographic item and file listing. The item retains both PDF editions; its current landing metadata still identifies the earlier version 1.0 DOI. Use the separately linked version 2.0 PDF for the selected edition."
+        },
+        {
+          "identifier": "https://works.hcommons.org/records/g063c-mdq94",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/g063c-mdq94",
+          "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+        },
+        {
+          "identifier": "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+          "evidence_scope": "exact_edition",
+          "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 336198 bytes; SHA-256 5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497. No new record DOI or file version is implied."
+        }
+      ],
+      "source_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "status": "source_qualified_bibliographic_context",
+      "reviewed": "2026-11-11",
+      "note": "Source-derived related identifiers and independently verified contextual relationships remain distinct. OSF is linked as an exact-edition access copy after a public download and byte-for-byte comparison with the preserved canonical PDF. This does not assign the OSF collection DOI or project-wide licence to the individual work."
+    },
+    {
+      "field": "reading_copy",
+      "value": {
+        "id": "24095308",
+        "title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+        "accession": "MOO-CAT-020",
+        "pdf_url": "../assets/documents/24095308.pdf",
+        "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+        "zenodo_url": "https://zenodo.org/records/24095308",
+        "source_filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+        "checksum": "md5:51391d1910c17f1041f82484d61d7e54",
+        "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+        "bytes": 336198,
+        "page_count": 16,
+        "verified_at": "2026-11-11",
+        "checksum_match": true,
+        "rights": {
+          "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+          "url": "https://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "role": "Local reading copy; original repository file retained unchanged"
+      },
+      "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "status": "derived_file_inspection",
+      "reviewed": "2026-11-11",
+      "note": "Byte-identical local access copy. Source MD5 was recomputed and matched; SHA-256 and page count were measured from the downloaded PDF. This is not a preservation-deposit claim."
+    },
+    {
+      "field": "page_count",
+      "value": 16,
+      "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "status": "derived_file_inspection",
+      "reviewed": "2026-11-11",
+      "note": "Total PDF file pages measured from the deposited file, including cover and unnumbered pages. Not a claim about printed pagination."
+    },
+    {
+      "field": "osf_copy",
+      "value": {
+        "archive_id": "24095308",
+        "edition_doi": "10.5281/zenodo.24095308",
+        "osf_file_id": "6af25473a3d6d3ca16b8c6cf",
+        "osf_guid": "mdtq3",
+        "osf_url": "https://osf.io/zhnre/files/mdtq3",
+        "osf_download_url": "https://osf.io/download/mdtq3/",
+        "osf_version": 2,
+        "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+        "bytes": 336198,
+        "verified_at": "2026-11-11T13:29:26.329236+00:00",
+        "public_project": "zhnre"
+      },
+      "source_url": "https://api.osf.io/v2/files/6af25473a3d6d3ca16b8c6cf/",
+      "status": "derived_file_inspection",
+      "reviewed": "2026-11-11T13:29:26.329236+00:00",
+      "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
+    }
+  ],
+  "date_precision": "day",
+  "alternate_titles": [],
+  "digital_extent": {
+    "file_count": 1,
+    "total_bytes": 336198,
+    "formats": [
+      "application/pdf"
+    ],
+    "checksums": [
+      {
+        "filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+        "algorithm": "md5",
+        "value": "51391d1910c17f1041f82484d61d7e54",
+        "syntax_valid": true,
+        "verification": "source_checksum_transcription; bytes not independently recomputed"
+      }
+    ],
+    "source_url": "https://zenodo.org/records/24095308",
+    "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."
+  },
+  "identifier_validation": {
+    "orcid": {
+      "source_value": "0009-0004-7737-5094",
+      "checksum_valid": true,
+      "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
+    },
+    "isbn": [],
+    "doi": {
+      "source_value": "10.5281/zenodo.24095308",
+      "syntax_valid": true,
+      "note": "Syntax check only; repository snapshot supplies the identifier."
+    }
+  },
+  "isbn_applicability": "not_supplied",
+  "serial": null,
+  "contributor_roles": [
+    {
+      "name": "Vale, Dorian",
+      "source_category": "creator",
+      "source_role": null,
+      "role_label": "Creator (role not supplied)",
+      "affiliation_as_supplied": "Museum of One",
+      "source_url": "https://zenodo.org/records/24095308"
+    }
+  ],
+  "authority_links": [],
+  "metadata_profile": {
+    "name": "Museum of One source-qualified catalogue profile",
+    "version": "3.0.0",
+    "url": "https://archive.museumofone.art/metadata/metadata-profile.json",
+    "source_snapshot_preserved": true
+  },
+  "reading_copy": {
+    "id": "24095308",
+    "title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+    "accession": "MOO-CAT-020",
+    "pdf_url": "../assets/documents/24095308.pdf",
+    "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/24095308",
+    "source_filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+    "checksum": "md5:51391d1910c17f1041f82484d61d7e54",
+    "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+    "bytes": 336198,
+    "page_count": 16,
+    "verified_at": "2026-11-11",
+    "checksum_match": true,
+    "rights": {
+      "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+      "url": "https://rightsstatements.org/vocab/InC/1.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 16,
+  "osf_copy": {
+    "archive_id": "24095308",
+    "edition_doi": "10.5281/zenodo.24095308",
+    "osf_file_id": "6af25473a3d6d3ca16b8c6cf",
+    "osf_guid": "mdtq3",
+    "osf_url": "https://osf.io/zhnre/files/mdtq3",
+    "osf_download_url": "https://osf.io/download/mdtq3/",
+    "osf_version": 2,
+    "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+    "bytes": 336198,
+    "verified_at": "2026-11-11T13:29:26.329236+00:00",
+    "public_project": "zhnre"
+  },
+  "entity_links": [
+    {
+      "id": "dorian-vale",
+      "label": "Dorian Vale",
+      "entity_type": "Person",
+      "relation": "author",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+      "variants": [
+        "Vale, Dorian",
+        "Tarique"
+      ],
+      "evidence_scope": "exact_edition",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "id": "museum-of-one",
+      "label": "Museum of One",
+      "entity_type": "Organization",
+      "relation": "publisher",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+      "variants": [
+        "MuseumofOne",
+        "MUSEUM OF ONE"
+      ],
+      "evidence_scope": "exact_edition",
+      "reviewed": "2026-11-11"
+    }
+  ],
+  "contents": [],
+  "controlled_subjects": [
+    {
+      "id": "korean-art-history",
+      "label": "Korean Art History",
+      "uri": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+      "url": "vocabulary.html#korean-art-history",
+      "persistent_id": "urn:museum-of-one:vocabulary:korean-art-history",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [
+        "한국미술사"
+      ],
+      "definition": "Research on the histories and documentation of Korean art.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "korean-experimental-art",
+      "label": "Korean Experimental Art",
+      "uri": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+      "url": "vocabulary.html#korean-experimental-art",
+      "persistent_id": "urn:museum-of-one:vocabulary:korean-experimental-art",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Research on Korean experimental artistic practices and their documentary records.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "art-archives",
+      "label": "Art Archives",
+      "uri": "https://archive.museumofone.art/vocabulary.html#art-archives",
+      "url": "vocabulary.html#art-archives",
+      "persistent_id": "urn:museum-of-one:vocabulary:art-archives",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Archival records used to investigate art, its documentation and institutional description.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "relational-archival-investigation",
+      "label": "Relational Archival Investigation",
+      "uri": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+      "url": "vocabulary.html#relational-archival-investigation",
+      "persistent_id": "urn:museum-of-one:vocabulary:relational-archival-investigation",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [
+        "RAI"
+      ],
+      "definition": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    }
+  ],
+  "genre_terms": [
+    {
+      "id": "genre-working-paper",
+      "label": "Working paper",
+      "uri": "https://archive.museumofone.art/vocabulary.html#genre-working-paper",
+      "url": "vocabulary.html#genre-working-paper",
+      "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [
+        "Working papers"
+      ],
+      "definition": "A research publication presented as a working or operational paper.",
+      "scope_note": "Preserve source version and programme stage. This genre does not imply peer review or final publication status.",
+      "kind": "genre",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "type",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    }
+  ],
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-11",
+  "record_modified_provenance": {
+    "status": "derived_from_description_history",
+    "event_ids": [
+      "working-paper-accession-24095308",
+      "rai-programme-reconciliation-2026-11-11",
+      "repository-metadata-reconciliation-24095308-2026-11-11",
+      "publication-author-publisher-context-24095308-2026-11-11",
+      "cross-repository-access-reconciliation-2026-11-11",
+      "upstream-publication-alignment-2026-11-11",
+      "publisher-record-alignment-2026-11-11",
+      "access-copy-verification-2026-11-11"
+    ],
+    "note": "Latest documented local description event; not a publication, repository or source-review date."
+  },
+  "archival_context": {
+    "description_profile": "moo-description-policy-1.0",
+    "catalogue_snapshot_date": null,
+    "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+    "record_category": "Published library and repository material",
+    "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+    "source_repository": {
+      "name": "Zenodo",
+      "record_url": "https://zenodo.org/records/24095308"
+    },
+    "institutional_context_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+    "source_metadata_retrieved": "2026-11-10",
+    "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+    "source_snapshot": "source/24095308.json",
+    "source_filenames": [
+      "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf"
+    ],
+    "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+    "custodial_history": {
+      "status": "not_documented",
+      "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+    },
+    "original_order": {
+      "status": "not_documented",
+      "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+    },
+    "arrangement": {
+      "status": "local_editorial",
+      "grouping": "Methodology",
+      "statement": "A browsing grouping, not an original fonds or archival series."
+    },
+    "responsible_service": {
+      "name": "Museum of One",
+      "service": "Museum of One Digital Archive Library",
+      "website": "https://www.museumofone.art/",
+      "email": "research@museumofone.art"
+    },
+    "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+    "policy_url": "policies.html",
+    "correction_email": "research@museumofone.art",
+    "access_copy": {
+      "role": "Local digital reading copy of the deposited file",
+      "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "source_filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+      "local_path": "assets/documents/24095308.pdf",
+      "verified_at": "2026-11-11",
+      "source_checksum_match": true,
+      "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+      "statement": "Access copy only; no ownership or physical custody transfer is implied."
+    }
+  },
+  "description_policy_url": "https://archive.museumofone.art/policies.html",
+  "pirr_references": [
+    {
+      "programme_key": "relational-archival-investigation",
+      "programme_title": "Relational Archival Investigation",
+      "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "programme_stage": "Method in development",
+      "registry_url": "research-registry.html#relational-archival-investigation",
+      "identifiers": [],
+      "relation": "Published application in Korean experimental art",
+      "relation_note": "Published application in Korean experimental art",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+    }
+  ],
+  "pirr_work_identity": {
+    "archive_reference": "MOO-CAT-020",
+    "edition_doi": "10.5281/zenodo.24095308",
+    "zenodo_record_id": "24095308",
+    "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication."
+  },
+  "metadata_origin": "https://archive.museumofone.art",
+  "identity": {
+    "work": "https://archive.museumofone.art/items/24095308.html#work",
+    "edition": "https://doi.org/10.5281/zenodo.24095308",
+    "version_family": "https://doi.org/10.5281/zenodo.24093528",
+    "catalogue_record": "https://archive.museumofone.art/items/24095308.html#catalogue-record"
+  },
+  "institutional_match_scope": "exact_edition",
+  "relationship_assertions": [
+    {
+      "id": "urn:museum-of-one:assertion:7df00ad0ce8011c1d9e978e497df8cd6caf7bd4a08e9a4154da2e5ecb7bcf888",
+      "subject": "https://doi.org/10.5281/zenodo.24095308",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:ca9ee3f2a0d12787d8fa1e78d37a1737f7b087d65b439d1094c221a6b8855f1f",
+      "subject": "https://doi.org/10.5281/zenodo.24095308",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:bdbdc832d73f226470e81e2103513e711d16360ae017130b350a0754230cda27",
+      "subject": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24095308",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24095308"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    }
+  ],
+  "orcid_authority": {
+    "scheme": "ORCID",
+    "value": "0009-0004-7737-5094",
+    "url": "https://orcid.org/0009-0004-7737-5094",
+    "status": "public_orcid_profile_inspected",
+    "evidence_urls": [
+      "https://www.museumofone.art/archives-scholarly-infrastructure/",
+      "https://eprints.rclis.org/47182/",
+      "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"
+    ],
+    "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.",
+    "reviewed": "2026-11-04",
+    "evidence_receipt": "data/source/authority-review-2026-11-04.json"
+  }
+}

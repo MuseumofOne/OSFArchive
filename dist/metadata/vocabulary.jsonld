@@ -13,10 +13,10 @@
       "dct:description": "A maintained local vocabulary for consistent access to this selected Museum of One corpus. Definitions describe how terms are used here; they do not replace source wording or claim external authority endorsement.",
       "dct:publisher": "Museum of One Digital Archive Library",
       "dct:modified": {
-        "@value": "2026-11-04",
+        "@value": "2026-11-11",
         "@type": "xsd:date"
       },
-      "owl:versionInfo": "4",
+      "owl:versionInfo": "6",
       "skos:hasTopConcept": [
         {
           "@id": "https://archive.museumofone.art/vocabulary.html#aesthetics"
@@ -146,6 +146,45 @@
         },
         {
           "@id": "https://archive.museumofone.art/vocabulary.html#genre-dataset"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#art-archives"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#art-historiography"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#documentary-photography"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#korean-art-history"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#methodology"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#museum-collection-records"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#performance-documentation"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#source-criticism"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#genre-technical-note"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#video-installation"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#genre-research-dialogue"
         }
       ]
     },
@@ -2298,6 +2337,510 @@
       ],
       "dct:modified": {
         "@value": "2026-11-04",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#art-archives",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:art-archives",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Art Archives",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Archival records used to investigate art, its documentation and institutional description.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#art-historiography",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:art-historiography",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Art Historiography",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Research on the construction and revision of art-historical accounts.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#documentary-photography",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:documentary-photography",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Documentary Photography",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Photographs considered as documents with their own circumstances of production.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:korean-art-history",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Korean Art History",
+        "@language": "en"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "한국미술사",
+          "@language": "ko"
+        }
+      ],
+      "skos:definition": {
+        "@value": "Research on the histories and documentation of Korean art.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:korean-experimental-art",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Korean Experimental Art",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Research on Korean experimental artistic practices and their documentary records.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#methodology",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:methodology",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Methodology",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Explicit research procedures, evidence requirements and limits.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#museum-collection-records",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:museum-collection-records",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Museum Collection Records",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Institutional descriptions of collected objects and associated acquisition or catalogue information.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#performance-documentation",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:performance-documentation",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Performance Documentation",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Records associated with performance and its subsequent description or display.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:relational-archival-investigation",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Relational Archival Investigation",
+        "@language": "en"
+      },
+      "skos:altLabel": [
+        {
+          "@value": "RAI",
+          "@language": "en"
+        }
+      ],
+      "skos:definition": {
+        "@value": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#source-criticism",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:source-criticism",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Source Criticism",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Assessment of a source’s identity, scope and evidentiary relation to a historical claim.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        },
+        {
+          "@id": "https://www.museumofone.art/rai-documentary-supplement/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#genre-technical-note",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:genre-technical-note",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Technical note",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "A deposited methodological or documentary supplement described as a technical note by its repository.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://zenodo.org/records/24088574"
+        },
+        {
+          "@id": "https://zenodo.org/records/24088573"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#video-installation",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:video-installation",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Video Installation",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "Time-based installation work and records of its presentation.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/rai-extended-case-studies/"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-10",
+        "@type": "xsd:date"
+      },
+      "dct:publisher": "Museum of One Digital Archive Library",
+      "skos:topConceptOf": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@id": "https://archive.museumofone.art/vocabulary.html#genre-research-dialogue",
+      "@type": "skos:Concept",
+      "dct:identifier": "urn:museum-of-one:vocabulary:genre-research-dialogue",
+      "skos:inScheme": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      },
+      "skos:prefLabel": {
+        "@value": "Research dialogue",
+        "@language": "en"
+      },
+      "skos:altLabel": [],
+      "skos:definition": {
+        "@value": "A published account of scholarly exchange, with the authorship of its editorial text and the attribution of interlocutors’ contributions kept explicit.",
+        "@language": "en"
+      },
+      "skos:scopeNote": {
+        "@value": "Used for When Interpretation Becomes Authority, described as a research dialogue on its PDF title page and publisher record. The term does not imply a verbatim transcript, joint authorship, formal peer review or a completed research programme. Zenodo publication/other remains the separate source classification.",
+        "@language": "en"
+      },
+      "skos:editorialNote": "No external controlled-vocabulary equivalence is asserted.",
+      "dct:source": [
+        {
+          "@id": "https://www.museumofone.art/when-interpretation-becomes-authority/"
+        },
+        {
+          "@id": "https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-11-11",
         "@type": "xsd:date"
       },
       "dct:publisher": "Museum of One Digital Archive Library",

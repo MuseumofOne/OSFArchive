@@ -61,7 +61,7 @@
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": "978-1-06-982033-4",
   "related_identifiers": [],
   "alternate_identifiers": [
@@ -80,7 +80,7 @@
     }
   ],
   "source_created": "2026-10-15T13:02:22.774012+00:00",
-  "source_modified": "2026-10-15T13:02:23.227934+00:00",
+  "source_modified": "2026-11-13T16:29:19.849702+00:00",
   "source_description_html": "<p><strong>Title:</strong> Threads of Sand, Scar &amp; Scripture: Sudanese Art and the Ethics of Witnessing (A Post-Interpretive Study)</p>\n<p><strong>Author:</strong> Dorian Vale</p>\n<p><strong>Affiliation:</strong> Museum of One &mdash; Registered Archive &amp; Independent Research Institute for Contemporary Aesthetics</p>\n<p>This book presents a sustained philosophical and critical inquiry into Sudanese art under conditions of war, displacement, and historical fragmentation, advancing <strong>Post-Interpretive Criticism (PIC)</strong> as an ethical alternative to dominant interpretive frameworks in contemporary art discourse. Rather than treating artworks as objects to be decoded, explained, or culturally translated for external audiences, this study repositions the critic as a <strong>witness in proximity</strong>&mdash;one who resists extraction, narrative closure, and symbolic appropriation.</p>\n<p>Through a series of close encounters with Sudanese visual practices&mdash;ranging from material craft traditions and domestic forms to contemporary expressions shaped by exile and rupture&mdash;the book develops a methodology grounded in <strong>restraint, presence, and moral adjacency</strong>. It argues that conventional art criticism, particularly within post-1950s interpretive paradigms, has produced a condition of <strong>interpretive saturation</strong>, wherein artworks are reduced to vehicles for meaning rather than approached as sites of lived continuity and fragile coherence.</p>\n<p>Drawing on the philosophical architecture of Post-Interpretive Criticism&mdash;including concepts such as <strong>viewer-as-evidence, ethical proximity, and the refusal of interpretive closure</strong>&mdash;the text examines how Sudanese art operates not as representation but as <strong>survival infrastructure</strong>: a means of carrying memory, dignity, and cultural continuity through conditions of systemic disruption. In doing so, it reframes aesthetic experience as an ethical encounter shaped by limits, rather than an opportunity for discursive expansion.</p>\n<p>The book further situates Sudanese art within broader discussions of <strong>archive politics, institutional mediation, and the epistemic violence of interpretation</strong>, arguing that acts of naming, framing, and explaining often function as forms of displacement. Against this, it proposes a discipline of witnessing that privileges <strong>silence, material attention, and positional awareness</strong> over interpretive authority.</p>\n<p>Positioned at the intersection of aesthetics, anthropology, and philosophy,&nbsp;<em>Threads of Sand, Scar, &amp; Scripture</em> contributes to emerging post-hermeneutic approaches to art criticism by offering both a theoretical framework and a series of applied analyses. It establishes Post-Interpretive Criticism not merely as a method, but as a <strong>necessary ethical recalibration</strong> in the face of cultural fragility, where the role of criticism is no longer to extract meaning, but to <strong>remain answerable to what survives</strong>.</p>\n<div>\n<p><strong>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen.</strong></p>\n</div>\n<p>Repository file correction, 15 October 2026: this version restores the verified Threads PDF from public version 10.5281/zenodo.20272105. It corrects the unrelated Moral Evidence PDF deposited in version 10.5281/zenodo.20274964. The restored PDF is unchanged and identifies itself as the Second edition; this repository correction does not create a new book edition. First publication date for this edition: 18 May 2026. All earlier repository versions remain in the history. Stable concept DOI: 10.5281/zenodo.19207069.</p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -98,7 +98,7 @@
   "cover": "assets/threads-of-sand.webp",
   "cover_alt": "Published cover of Threads of Sand, Scar & Scripture: Sudanese Art and the Ethics of Witnessing (A Post-Interpretive Study)",
   "cover_source": "https://www.museumofone.art/",
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [],
   "institutional_metadata": {
     "title": "Threads of Sand, Scar & Scripture",
@@ -149,7 +149,7 @@
   ],
   "extent": "1 digital file; 1285819 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [
     {
@@ -366,29 +366,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "23395654",
-    "title": "Threads of Sand, Scar & Scripture: Sudanese Art and the Ethics of Witnessing (A Post-Interpretive Study)",
-    "accession": "MOO-CAT-003",
-    "pdf_url": "../assets/documents/23395654.pdf",
-    "source_url": "https://zenodo.org/api/records/23395654/files/Threads%20of%20Sand,%20Scar%20&%20Scripture.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/23395654",
-    "source_filename": "Threads of Sand, Scar & Scripture.pdf",
-    "checksum": "md5:46a6f18c00b10acb6753fcda97d91cd8",
-    "sha256": "314714912e2fef212ea2960c105309c422b13a7d14a2ff2ec350c938c13a31c6",
-    "bytes": 1285819,
-    "page_count": 226,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 226,
   "field_assertions": [
     {
       "field": "title",
@@ -396,35 +419,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Threads of Sand, Scar & Scripture: Sudanese Art and the Ethics of Witnessing (A Post-Interpretive Study)",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.23395654",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026-05-18",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.19207069",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "creators",
@@ -437,7 +460,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -451,7 +474,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -461,7 +484,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -477,35 +500,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-10-15T13:02:22.774012+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-10-15T13:02:23.227934+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/23395654",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -513,7 +529,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -521,7 +537,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "edition_statement",
@@ -529,7 +545,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "isbn",
@@ -537,7 +553,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -545,7 +561,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -574,7 +590,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -587,21 +603,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Books & volumes",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
@@ -611,7 +627,7 @@
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "alternate_titles",
@@ -625,7 +641,7 @@
       "status": "source_qualified_title_variants",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Each variant retains its own source and scope; a web page title is not a title-page transcription.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -633,7 +649,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -641,7 +657,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -651,7 +667,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -659,7 +675,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -684,7 +700,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -713,7 +729,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "contributor_roles",
@@ -738,7 +754,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23395654",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "authority_links",
@@ -767,7 +783,7 @@
       "status": "source_qualified_external_context",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "External records have separate status and edition scope; links are not endorsements or equivalence assertions.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-witness-material-memory/",
@@ -782,7 +798,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/arabic-translation-threads-of-sand/",
@@ -797,7 +813,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/sudanese-art-and-aesthetics/",
@@ -812,7 +828,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -824,9 +840,17 @@
         "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-threads-of-sand/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "status": "institutional_context_relationship",
@@ -842,9 +866,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/publication-threads-of-sand/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -865,7 +890,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-threads-of-sand/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "status": "institutional_context_relationship",
@@ -881,9 +913,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/publication-threads-of-sand/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1571,7 +1604,7 @@
           "url": "vocabulary.html#sudanese-art",
           "persistent_id": "urn:museum-of-one:vocabulary:sudanese-art",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Art discussed in relation to Sudan and Sudanese histories or experiences.",
           "scope_note": "A contextual subject heading, not a statement about any individual’s citizenship or an external geographic authority assignment.",
@@ -1585,7 +1618,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1595,7 +1628,7 @@
           "url": "vocabulary.html#displacement",
           "persistent_id": "urn:museum-of-one:vocabulary:displacement",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Dislocation from place or context as a subject of art and critical writing.",
           "scope_note": "In the current assignment, refers to displacement in the Sudanese art study; do not merge with the author’s named Aesthetic Displacement Theory.",
@@ -1609,7 +1642,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1619,7 +1652,7 @@
           "url": "vocabulary.html#ethics-of-witnessing",
           "persistent_id": "urn:museum-of-one:vocabulary:ethics-of-witnessing",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "ethics of witnessing"
           ],
@@ -1638,7 +1671,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1648,7 +1681,7 @@
           "url": "vocabulary.html#post-interpretive-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "PIC",
             "Post Interpretive Criticism"
@@ -1670,7 +1703,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1688,7 +1721,7 @@
           "url": "vocabulary.html#genre-book",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-book",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Books",
             "Digital book"
@@ -1716,7 +1749,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1903,6 +1936,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1976,9 +2053,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/publication-threads-of-sand/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1996,9 +2074,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/publication-threads-of-sand/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -2030,6 +2109,22 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/23395654",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:29:19.849702+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/23395654",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -2087,6 +2182,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "23395654",
+    "title": "Threads of Sand, Scar & Scripture: Sudanese Art and the Ethics of Witnessing (A Post-Interpretive Study)",
+    "accession": "MOO-CAT-003",
+    "pdf_url": "../assets/documents/23395654.pdf",
+    "source_url": "https://zenodo.org/api/records/23395654/files/Threads%20of%20Sand,%20Scar%20&%20Scripture.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/23395654",
+    "source_filename": "Threads of Sand, Scar & Scripture.pdf",
+    "checksum": "md5:46a6f18c00b10acb6753fcda97d91cd8",
+    "sha256": "314714912e2fef212ea2960c105309c422b13a7d14a2ff2ec350c938c13a31c6",
+    "bytes": 1285819,
+    "page_count": 226,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 226,
   "osf_copy": {
     "archive_id": "23395654",
     "edition_doi": "10.5281/zenodo.23395654",
@@ -2109,9 +2225,17 @@
       "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/publication-threads-of-sand/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -2124,7 +2248,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/publication-threads-of-sand/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [
@@ -2799,7 +2930,7 @@
       "url": "vocabulary.html#sudanese-art",
       "persistent_id": "urn:museum-of-one:vocabulary:sudanese-art",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Art discussed in relation to Sudan and Sudanese histories or experiences.",
       "scope_note": "A contextual subject heading, not a statement about any individual’s citizenship or an external geographic authority assignment.",
@@ -2813,7 +2944,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2823,7 +2954,7 @@
       "url": "vocabulary.html#displacement",
       "persistent_id": "urn:museum-of-one:vocabulary:displacement",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Dislocation from place or context as a subject of art and critical writing.",
       "scope_note": "In the current assignment, refers to displacement in the Sudanese art study; do not merge with the author’s named Aesthetic Displacement Theory.",
@@ -2837,7 +2968,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2847,7 +2978,7 @@
       "url": "vocabulary.html#ethics-of-witnessing",
       "persistent_id": "urn:museum-of-one:vocabulary:ethics-of-witnessing",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "ethics of witnessing"
       ],
@@ -2866,7 +2997,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2876,7 +3007,7 @@
       "url": "vocabulary.html#post-interpretive-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "PIC",
         "Post Interpretive Criticism"
@@ -2898,7 +3029,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -2910,7 +3041,7 @@
       "url": "vocabulary.html#genre-book",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-book",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Books",
         "Digital book"
@@ -2938,17 +3069,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -3077,9 +3207,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-threads-of-sand/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -3097,9 +3228,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-threads-of-sand/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

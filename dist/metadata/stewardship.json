@@ -10,20 +10,20 @@
     },
     {
       "path": "data/authorities.json",
-      "bytes": 12183,
-      "sha256": "c2627c41277410abfb256e8e40c45cd4065078a17f411c97f3a0c7dbde7ab874",
+      "bytes": 13872,
+      "sha256": "76f4b752fecf909841b97d6f17634197268efe4dadc20be815a31227c28992f1",
       "role": "editorial_dataset"
     },
     {
       "path": "data/catalogue.json",
-      "bytes": 307559,
-      "sha256": "5ff4c534b238d8c61712efdfa7b3a4b3fbbf2aa0511feb89e89114e425b24234",
+      "bytes": 658114,
+      "sha256": "ab991ee470f0dbf7ccfb384c3676b1307b340e279b204765aef48d2c66a30537",
       "role": "editorial_dataset"
     },
     {
       "path": "data/collections.json",
-      "bytes": 704,
-      "sha256": "28fbbd9f8b7e6d3418a9126bd698b118cc25ae3c07b994c4d68456d3f7f46036",
+      "bytes": 947,
+      "sha256": "069d7700b7d482d8d1b202a85628745930e9e3daab7e3676d2fd56c597dba2e8",
       "role": "editorial_dataset"
     },
     {
@@ -40,8 +40,8 @@
     },
     {
       "path": "data/description-events.json",
-      "bytes": 3950,
-      "sha256": "bb7d20c6534bf3efc3146b184ae5b4a5b5c18e70082687d860d41e85a21173f0",
+      "bytes": 6476,
+      "sha256": "0e9945c6214bd0c525846995b605d9995dd2aad7697f17c2f63d0b0ea4c66854",
       "role": "editorial_dataset"
     },
     {
@@ -52,44 +52,50 @@
     },
     {
       "path": "data/entities.json",
-      "bytes": 59931,
-      "sha256": "ebb5dfeb165b633552ae40e661671fe18142a48c8703b5227cb14a63d5e97e94",
+      "bytes": 122802,
+      "sha256": "757e3f95912b77450aecb7397caa659071c6d63ee00b7e52a9bf643dfc7e57a7",
+      "role": "editorial_dataset"
+    },
+    {
+      "path": "data/evidence.json",
+      "bytes": 57977,
+      "sha256": "62f37aa99983ddcef730c63ce2b9bb50a7f049b2ba76101f8e5eb763bc183eeb",
       "role": "editorial_dataset"
     },
     {
       "path": "data/metadata-profile.json",
-      "bytes": 2299,
-      "sha256": "8258469f1c2d443857143ba2d002f5151c5b1d29f1ed933c325acdc31a705152",
+      "bytes": 2371,
+      "sha256": "907442206aa452fac288376dd41d3ba3135b737754fc0ce4c645fe269ca648c8",
       "role": "editorial_dataset"
     },
     {
       "path": "data/osf-editions.json",
-      "bytes": 15837,
-      "sha256": "b9926b49aaa278185fd94e43ba8dcb02c2a0068cf698b2243d7ebec87e62be54",
+      "bytes": 23048,
+      "sha256": "eb16fa81490e0f6e44e7bd03640e8845f2e7287c873c2537ee0a378fa6d5f820",
       "role": "editorial_dataset"
     },
     {
       "path": "data/pirr.json",
-      "bytes": 19647,
-      "sha256": "d3fef30929b920f9e15ee36e41f2a7e429b137f500a79616e84ad23a2a7faf24",
+      "bytes": 22460,
+      "sha256": "0b15997f735f1482ec0b6ee5cb398a7207cd60193eb45413bf527540424016ed",
       "role": "editorial_dataset"
     },
     {
       "path": "data/policies.json",
-      "bytes": 8360,
-      "sha256": "8d0d4c3bf8b50abe49cf627736f72b035f2cac9d261fad693577b5d7549c1898",
+      "bytes": 8354,
+      "sha256": "0c1cb1dce164782c7a6663fc778d48daed491869f4c245fc1b34452f75ff7b64",
       "role": "editorial_dataset"
     },
     {
       "path": "data/programmes.json",
-      "bytes": 3243,
-      "sha256": "e34eb1bfa476c58c921bc6a7465f4d93830e9b9527cbf65f1436ea1b8f70e7a9",
+      "bytes": 6493,
+      "sha256": "c6838d0faa3b70344e85261fef630f0fff3df3d927534f34e654d0b5b7327386",
       "role": "editorial_dataset"
     },
     {
       "path": "data/readers.json",
-      "bytes": 16011,
-      "sha256": "b2a48e0c075a746d54900f35bb97b3fb94634c41f24d393a1e125d934250d934",
+      "bytes": 21930,
+      "sha256": "b987e905bd31c2fcce672c9057663b1eca26c1d8ffc460efb11e0a0966082f47",
       "role": "editorial_dataset"
     },
     {
@@ -177,6 +183,12 @@
       "role": "repository_source_snapshot"
     },
     {
+      "path": "data/source/23428974-2026-11-11.json",
+      "bytes": 11453,
+      "sha256": "f5f001d984019fe1b709460c5a6a0f46ff66edebc4e9f97d764549e0a41c498a",
+      "role": "repository_source_snapshot"
+    },
+    {
       "path": "data/source/23428974.json",
       "bytes": 12763,
       "sha256": "79d02c6e5c7023798bb537b3218c0ae667c037330d593428a6c9751661b8eefe",
@@ -189,9 +201,219 @@
       "role": "repository_source_snapshot"
     },
     {
+      "path": "data/source/24088563-2026-11-11.json",
+      "bytes": 11220,
+      "sha256": "2ec35b624c5630c484611c76150f1bf6b94fa7844a23fe5a5ff0dce0df9af997",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088563-2026-11-11T141725Z.json",
+      "bytes": 10856,
+      "sha256": "03e5fe8a12b4146020a260f477633f4ad8958223047eeda3af891eeccc5d9c61",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088563-datacite-2026-11-11T141754Z.json",
+      "bytes": 19434,
+      "sha256": "a458c87d47caa772400620a86ec497416d048b85614be6e30c8d2fdec8740e78",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088563.json",
+      "bytes": 10640,
+      "sha256": "7c65da10c150a1794b907232d70bcd205a538574462eec5754443c88c880a841",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088573-2026-11-11.json",
+      "bytes": 8783,
+      "sha256": "ee6f704b8e2d57344c7e7367df39c07750f9e39e8bd2c0558cb241edfbce4600",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088573-2026-11-11T141725Z.json",
+      "bytes": 9989,
+      "sha256": "e42c9e8c40e29ab61619c37755bb51c991d75faabd633f11b99474e4ede21b7b",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088573-datacite-2026-11-11T141754Z.json",
+      "bytes": 17364,
+      "sha256": "04105efae66192b1a4ae613346a8e9a714e207321b9c94ee199619ebbfffb433",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088573.json",
+      "bytes": 8225,
+      "sha256": "a4a60480f54bf74aef291ffdcf2ddf45fecbac93efe0b95b241df122a0200b4c",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088574-2026-11-11.json",
+      "bytes": 9229,
+      "sha256": "2ced720a0ee2abd04127809e6de37a0351bec84e2916dfaac97d88efe97f5756",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088574-2026-11-11T140627Z.json",
+      "bytes": 10435,
+      "sha256": "97b80644269cd1076c98d4060684a53d71f424b07d14deb068f3fbbde50cd17c",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088574-datacite-2026-11-11T141753Z.json",
+      "bytes": 18371,
+      "sha256": "dcbdd5c7689d5d7baceb0576441511830b1286383c99bba6004336d225610225",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24088574.json",
+      "bytes": 8670,
+      "sha256": "89bf91856547ad77df0b6984423f864e96f17d6c838cc929015a532dfe26cc10",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095308-2026-11-11.json",
+      "bytes": 11022,
+      "sha256": "864a2394a81417277004157195be49dda80c336d0b5de755b6a5c5d753e2d96a",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095308-2026-11-11T142317Z.json",
+      "bytes": 11789,
+      "sha256": "92f095ebb4b1239fd8bafab151478128e692a6d26a6193dd459a2d19aa443113",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095308-datacite-2026-11-11T142654Z.json",
+      "bytes": 17145,
+      "sha256": "ad64930d8f14e951c8743d37052bf29b47d6769c97b9d65631eca67f869f3e0e",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095308.json",
+      "bytes": 10175,
+      "sha256": "4ebcba01a49eeffaf7ccfedfd767ef880f112d2e781f1f9f45cd49fbf0d7a278",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095953-2026-11-11.json",
+      "bytes": 15025,
+      "sha256": "a29811e0903e6775adaa22edf40273bbdc40f9063728edd66d69644189b46c42",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095953-2026-11-11T143158Z.json",
+      "bytes": 15910,
+      "sha256": "d4293da4333525eebecfe47243d0e0a99f95ff624635ca39fd5e637fd46e8e40",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095953-datacite-2026-11-11T143158Z.json",
+      "bytes": 20556,
+      "sha256": "b651d44f8d958b1747c013a07239f9f551fec9bb42bdd501fc5a1620abeeb17c",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24095953.json",
+      "bytes": 14288,
+      "sha256": "198f9110e48bee98390db218dcfca2d38f41d56aef65821db2bc2ce7db0f9d89",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-2026-11-11.json",
+      "bytes": 9871,
+      "sha256": "97ba2be288f12ab081eab140e53b04e9eff0e805fd59ff0f2dbe2ceb25a311f3",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-2026-11-11T142748Z.json",
+      "bytes": 10792,
+      "sha256": "6c86ea50107a2b27e501698db625f6e0d7a12e59c4d8fbfee49715a7474ae858",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-datacite-2026-11-11.json",
+      "bytes": 9658,
+      "sha256": "2f907bfdcf577b686f37ba312cf04ebfffe4064df3db4a4a2cdf5533ce5d4df9",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-datacite-2026-11-11T142751Z.json",
+      "bytes": 20201,
+      "sha256": "9750dc897caef0f3be2fc2aad77a855112da62239bd3c1d7fb81b08d9c0f7ae7",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-datacite-after-kc-2026-11-11T180637Z.json",
+      "bytes": 20594,
+      "sha256": "171fd1b8b64ec5ca6fc655239c13d554c82c658f84f166d2f90c0501800ed475",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-datacite-refresh-2026-11-11.json",
+      "bytes": 17998,
+      "sha256": "1c1306c9d9540aab77775719d4abc4b45010b02688bd3baeac9ba7013db60d5d",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-kcworks-2026-11-11T175821Z.json",
+      "bytes": 15718,
+      "sha256": "b80e7276c5eb0b3563604e1aa58066dc703d1ac1fcb180d089211fb77a3b36d3",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-kcworks-copy-review-2026-11-11.json",
+      "bytes": 16123,
+      "sha256": "647f799575916b5db8ef6657a6ff0b02cf0048c0157e286a27b4b9183edea773",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-osf-3zk8h-2026-11-11.json",
+      "bytes": 2515,
+      "sha256": "48972fb151d63d459db4ff13976aba08a06fccc805168f1b317a32ddf1dcc8ef",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-osf-metadata-3zk8h-2026-11-11.json",
+      "bytes": 3669,
+      "sha256": "7f5215107d7c6975fc159ba86f27883a703bef57ba2aa650c5e036c22403504d",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-publisher-kcworks-review-2026-11-11.json",
+      "bytes": 11333,
+      "sha256": "4500ed60215e8e4e974899176c2f38dba608ac41f97a40f90414dec797cebffb",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993-zenodo-after-kc-2026-11-11T180635Z.json",
+      "bytes": 10945,
+      "sha256": "268be167904436df2951156a7a8b18ebad675fd322a6a7c0154b01de6b034fba",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/24130993.json",
+      "bytes": 6286,
+      "sha256": "20ce4128464958e88d7d2fcad7d9987b9c0bbeeeb6da884bd784f5921c6146df",
+      "role": "repository_source_snapshot"
+    },
+    {
       "path": "data/source/authority-review-2026-11-04.json",
       "bytes": 1712,
       "sha256": "4e9beffbf368f874398a8f0328ef6b1c043a49895cd07187a4ab28acacf9e969",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/dialogue-accession-24130993-2026-11-11.json",
+      "bytes": 9743,
+      "sha256": "b155b03588000efada1f5ec70474fa52bc447dff6dc4c8949dcbef905b7cbc80",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/dialogue-metadata-review-2026-11-11.json",
+      "bytes": 7373,
+      "sha256": "d966758101add6c1213008cbef1095ade1f14b5c15966636fafb24bbc72fa50a",
       "role": "repository_source_snapshot"
     },
     {
@@ -201,9 +423,57 @@
       "role": "repository_source_snapshot"
     },
     {
+      "path": "data/source/kcworks-publication-copy-review-2026-11-11.json",
+      "bytes": 103268,
+      "sha256": "8563b208b539af5e33a5c022fbd8592e61a9e39556be1108f1b222b5bf16e7a9",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/osf-publication-item-metadata-review-2026-11-11.json",
+      "bytes": 77278,
+      "sha256": "4ac4484db066f9258dab3aad565799fbd7d94631eb93bcbf40cc339158aacd21",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/publication-metadata-review-2026-11-11.json",
+      "bytes": 6488,
+      "sha256": "e9917103b9881b476fce8f4f66177e27388fbb1a5258e890768aaca445a4ae67",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/publication-repository-reconciliation-2026-11-11.json",
+      "bytes": 94809,
+      "sha256": "686f9025b180d2cefa201ec73c83fbb355e105c391f92823a10eab204cf71085",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/publisher-publication-alignment-review-2026-11-11.json",
+      "bytes": 108319,
+      "sha256": "b0924b727fb94ab311af83a11dc75d9f7408bd85e3e55d823168be9c9826cc6c",
+      "role": "repository_source_snapshot"
+    },
+    {
+      "path": "data/source/repository-access-representations-2026-11-11.json",
+      "bytes": 132024,
+      "sha256": "488007787a1991a473de94e226ce54dda1b242dd649eaa7623d83a268a9d16a0",
+      "role": "repository_source_snapshot"
+    },
+    {
       "path": "data/vocabulary.json",
-      "bytes": 70544,
-      "sha256": "c6d89826bb297d685801823a792f39727a6adaddef5433447e546b25132d0189",
+      "bytes": 89856,
+      "sha256": "a371a75aea8f7561d3179955a2990c54fa79295ab6d2f8ca45bd7ca8f67db10e",
+      "role": "editorial_dataset"
+    },
+    {
+      "path": "data/wdw-evidence.json",
+      "bytes": 49283,
+      "sha256": "486d20d3680b150affbcc0d1291096566b7fe8c94fc5ac9aa74a8e15bb148139",
+      "role": "editorial_dataset"
+    },
+    {
+      "path": "data/website-language-evidence.json",
+      "bytes": 22858,
+      "sha256": "59e0036f8d7a968a2f3877bbe9d5e37d8d83f03e2d61121f69a1542cacf436bc",
       "role": "editorial_dataset"
     },
     {
@@ -300,6 +570,48 @@
       "path": "dist/assets/documents/23430200.pdf",
       "bytes": 180105,
       "sha256": "272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/24088563.pdf",
+      "bytes": 361169,
+      "sha256": "44df66915879ff3ee3127b17d98d960baf47d9d71685a1c0c3c89b2a1c4e6661",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/24088573.pdf",
+      "bytes": 219814,
+      "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/24088574.pdf",
+      "bytes": 334348,
+      "sha256": "c4358a5f6f736700bfdd298cb4bbaac372b954929723bad4c1eb06bb28c15a46",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/24095308.pdf",
+      "bytes": 336198,
+      "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/24095953.pdf",
+      "bytes": 309812,
+      "sha256": "69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/24130993.pdf",
+      "bytes": 139737,
+      "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4",
+      "role": "original_pdf_access_copy"
+    },
+    {
+      "path": "dist/assets/documents/Wielocha_2021_Art_Objects_as_Documents.pdf",
+      "bytes": 1374976,
+      "sha256": "bc21b23584c81a6aa7175524405c4446ebaa1c6a60c163fd58e2234f3d62894e",
       "role": "original_pdf_access_copy"
     }
   ],
@@ -692,6 +1004,1317 @@
       "added": [],
       "changed": [],
       "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
+    },
+    {
+      "at": "2026-11-05T01:56:37Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
+    },
+    {
+      "at": "2026-11-05T03:07:48Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
+    },
+    {
+      "at": "2026-11-05T03:12:55Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
+    },
+    {
+      "at": "2026-11-05T04:10:31Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
+    },
+    {
+      "at": "2026-11-05T11:47:31Z",
+      "event": "fixity_check",
+      "status": "failed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [],
+      "changed": [
+        "data/entities.json",
+        "data/programmes.json"
+      ],
+      "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
+    },
+    {
+      "at": "2026-11-05T11:47:31Z",
+      "event": "reviewed_metadata_release",
+      "status": "recorded",
+      "changed": [
+        "data/entities.json",
+        "data/programmes.json"
+      ],
+      "scope": "Audited entity introductions, programme descriptions and contextual links; original deposits and files unchanged."
+    },
+    {
+      "at": "2026-11-05T11:47:31Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 50,
+      "inventory_sha256": "190aa3429c504b2eb0a9d135ab30b003478ad9c7647537e99066759df4153a1d"
+    },
+    {
+      "at": "2026-11-05T11:47:31Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "190aa3429c504b2eb0a9d135ab30b003478ad9c7647537e99066759df4153a1d"
+    },
+    {
+      "at": "2026-11-05T11:47:31Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "archive-preservation-release.tar.gz",
+      "package_bytes": 11987122,
+      "package_sha256": "4ef15845eeb73ed890e1484bca69a75345ff63e445e86330c851e73ce289827d",
+      "inventory_sha256": "190aa3429c504b2eb0a9d135ab30b003478ad9c7647537e99066759df4153a1d",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 50,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-10T00:37:51Z",
+      "event": "fixity_check",
+      "status": "failed",
+      "algorithm": "SHA-256",
+      "file_count": 50,
+      "checked_files": 50,
+      "missing": [],
+      "added": [
+        "data/wdw-evidence.json",
+        "dist/assets/documents/Wielocha_2021_Art_Objects_as_Documents.pdf"
+      ],
+      "changed": [],
+      "inventory_sha256": "190aa3429c504b2eb0a9d135ab30b003478ad9c7647537e99066759df4153a1d"
+    },
+    {
+      "at": "2026-11-10T00:39:02Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 52,
+      "inventory_sha256": "af1bffd1e43b2b62fee2141423dd2e72a79dc3c90d1d7088e1eb4f7654ae617b"
+    },
+    {
+      "at": "2026-11-10T00:39:02Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 52,
+      "checked_files": 52,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "af1bffd1e43b2b62fee2141423dd2e72a79dc3c90d1d7088e1eb4f7654ae617b"
+    },
+    {
+      "at": "2026-11-10T00:39:02Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 52,
+      "checked_files": 52,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "af1bffd1e43b2b62fee2141423dd2e72a79dc3c90d1d7088e1eb4f7654ae617b"
+    },
+    {
+      "at": "2026-11-10T00:39:04Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "wdw-archive-preservation.tar.gz",
+      "package_bytes": 13324367,
+      "package_sha256": "e03a162765477c8e19c9912424f7754da3ecabcf63a215e04f3600f0df679b61",
+      "inventory_sha256": "af1bffd1e43b2b62fee2141423dd2e72a79dc3c90d1d7088e1eb4f7654ae617b",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 52,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-10T01:06:40Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 52,
+      "inventory_sha256": "d577b543e0408afc4a0c12961f7274e8b6fb22e0662a3db004f984118781109c"
+    },
+    {
+      "at": "2026-11-10T01:06:40Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 52,
+      "checked_files": 52,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "d577b543e0408afc4a0c12961f7274e8b6fb22e0662a3db004f984118781109c"
+    },
+    {
+      "at": "2026-11-10T01:06:40Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 52,
+      "checked_files": 52,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "d577b543e0408afc4a0c12961f7274e8b6fb22e0662a3db004f984118781109c"
+    },
+    {
+      "at": "2026-11-10T01:06:46Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "wdw-v2-archive-preservation.tar.gz",
+      "package_bytes": 13324520,
+      "package_sha256": "4197c3ff5b50d8333cd0321c29e0dd4e1eed044b4e060d2ab04d8b9f5fc78643",
+      "inventory_sha256": "d577b543e0408afc4a0c12961f7274e8b6fb22e0662a3db004f984118781109c",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 52,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-10T01:22:14Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 59,
+      "inventory_sha256": "ad3c0a3c767488a77b2256af604ddfc081a383f3a167d731301d679bd8514b7f"
+    },
+    {
+      "at": "2026-11-10T01:22:14Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 59,
+      "checked_files": 59,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ad3c0a3c767488a77b2256af604ddfc081a383f3a167d731301d679bd8514b7f"
+    },
+    {
+      "at": "2026-11-11T00:02:36Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 63,
+      "inventory_sha256": "ee9fc1791baedd678e9f691bcc722ee936130f31184771cebd3bfd2f981faf45"
+    },
+    {
+      "at": "2026-11-11T00:02:36Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ee9fc1791baedd678e9f691bcc722ee936130f31184771cebd3bfd2f981faf45"
+    },
+    {
+      "at": "2026-11-11T00:02:36Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ee9fc1791baedd678e9f691bcc722ee936130f31184771cebd3bfd2f981faf45"
+    },
+    {
+      "at": "2026-11-11T00:02:36Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "preservation-backup",
+      "package_bytes": 14484644,
+      "package_sha256": "842b800b328aed981a7f26d3645fa95e842230911a5719143465bd462befe32b",
+      "inventory_sha256": "ee9fc1791baedd678e9f691bcc722ee936130f31184771cebd3bfd2f981faf45",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 63,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T00:03:54Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 63,
+      "inventory_sha256": "3b30afc309838ecc4d2f8659eaf37895957b4469adfb8b33b23adaec02abe7b4"
+    },
+    {
+      "at": "2026-11-11T00:03:54Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3b30afc309838ecc4d2f8659eaf37895957b4469adfb8b33b23adaec02abe7b4"
+    },
+    {
+      "at": "2026-11-11T00:03:54Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3b30afc309838ecc4d2f8659eaf37895957b4469adfb8b33b23adaec02abe7b4"
+    },
+    {
+      "at": "2026-11-11T00:03:55Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "preservation-backup",
+      "package_bytes": 14484626,
+      "package_sha256": "a4f56f0ba95bbe04e44e44750c2d52ae3ab261f2cf73c9e680e3d68544c05486",
+      "inventory_sha256": "3b30afc309838ecc4d2f8659eaf37895957b4469adfb8b33b23adaec02abe7b4",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 63,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T00:04:57Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 63,
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61"
+    },
+    {
+      "at": "2026-11-11T00:04:57Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61"
+    },
+    {
+      "at": "2026-11-11T00:04:57Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61"
+    },
+    {
+      "at": "2026-11-11T00:04:58Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "preservation-backup",
+      "package_bytes": 14484636,
+      "package_sha256": "d00d159f8c4543277104206ed6a864a6425fad71652d685d76db79887f476e34",
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 63,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T09:45:43Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61"
+    },
+    {
+      "at": "2026-11-11T09:45:43Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61"
+    },
+    {
+      "at": "2026-11-11T09:45:44Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "before-metadata-2026-11-11.tar.gz",
+      "package_bytes": 14484452,
+      "package_sha256": "f84c5c6c4a60da42dbea1849f6f2ac596ec4ace785d7b4d4a2ef0b45b764baae",
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 63,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T09:46:41Z",
+      "event": "fixity_check",
+      "status": "failed",
+      "algorithm": "SHA-256",
+      "file_count": 63,
+      "checked_files": 63,
+      "missing": [],
+      "added": [
+        "data/source/24095308-2026-11-11.json",
+        "data/source/24095953-2026-11-11.json",
+        "data/source/publication-metadata-review-2026-11-11.json"
+      ],
+      "changed": [
+        "data/catalogue.json",
+        "data/entities.json",
+        "data/programmes.json"
+      ],
+      "inventory_sha256": "3472f7ae2f48b909d273b4faf4bfd119b072779c18159a31a2439e574f797e61"
+    },
+    {
+      "at": "2026-11-11T09:48:53Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 66,
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0"
+    },
+    {
+      "at": "2026-11-11T09:48:53Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 66,
+      "checked_files": 66,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0"
+    },
+    {
+      "at": "2026-11-11T09:48:53Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 66,
+      "checked_files": 66,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0"
+    },
+    {
+      "at": "2026-11-11T09:48:54Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "after-metadata-2026-11-11.tar.gz",
+      "package_bytes": 14489965,
+      "package_sha256": "a726d7aa5543895a62e11a6d6e4c3465d50a5cee4a043a7552d7c90b1ad7e72d",
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 66,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T10:05:21Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 66,
+      "checked_files": 66,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0"
+    },
+    {
+      "at": "2026-11-11T10:05:21Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 66,
+      "checked_files": 66,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0"
+    },
+    {
+      "at": "2026-11-11T10:05:22Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "before-dialogue-2026-11-11.tar.gz",
+      "package_bytes": 14489967,
+      "package_sha256": "7cb73a7707ff1c519052fdd5b8ea29eed1a730607c79afc31d7701e3b2245df1",
+      "inventory_sha256": "3368f46eec900791b6eac0d3e8599b8001734060299bfa2696b608cb054289d0",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 66,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T10:11:36Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 70,
+      "inventory_sha256": "4659e7a7c68d138113db5b0bd3fbd05f12e59d3795fdc08acf408d22b3cb27b6"
+    },
+    {
+      "at": "2026-11-11T10:11:36Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 70,
+      "checked_files": 70,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "4659e7a7c68d138113db5b0bd3fbd05f12e59d3795fdc08acf408d22b3cb27b6"
+    },
+    {
+      "at": "2026-11-11T10:11:36Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 70,
+      "checked_files": 70,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "4659e7a7c68d138113db5b0bd3fbd05f12e59d3795fdc08acf408d22b3cb27b6"
+    },
+    {
+      "at": "2026-11-11T10:11:37Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "after-dialogue-2026-11-11.tar.gz",
+      "package_bytes": 14605334,
+      "package_sha256": "54c6a4536c32720dbc003f84b91eb59a8632fa297127ebfd88ef4712922695c3",
+      "inventory_sha256": "4659e7a7c68d138113db5b0bd3fbd05f12e59d3795fdc08acf408d22b3cb27b6",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 70,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T10:16:20Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 70,
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2"
+    },
+    {
+      "at": "2026-11-11T10:16:20Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 70,
+      "checked_files": 70,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2"
+    },
+    {
+      "at": "2026-11-11T10:16:20Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 70,
+      "checked_files": 70,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2"
+    },
+    {
+      "at": "2026-11-11T10:16:21Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "after-dialogue-final-2026-11-11.tar.gz",
+      "package_bytes": 14606463,
+      "package_sha256": "9d39a8be0185942dbdfa68dc66330186af43710a7bbc12a070db49f9454d81e4",
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 70,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T12:42:05Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 70,
+      "checked_files": 70,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2"
+    },
+    {
+      "at": "2026-11-11T12:42:05Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 70,
+      "checked_files": 70,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2"
+    },
+    {
+      "at": "2026-11-11T12:42:05Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "restored-committed-head-before-refresh.tar.gz",
+      "package_bytes": 14606171,
+      "package_sha256": "b3ade32e063fedf6b3ef66ae650266fcab2bd56f9a56e2ec6b8fc27d07d254d9",
+      "inventory_sha256": "df9bb3147ad0ef68215d2faa8470dc3bdc6cdaf4de323ab877f819680ac425a2",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 70,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T12:42:36Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 73,
+      "inventory_sha256": "1fe1fff64e99e3e6ad5c9cbd4e9a4ed30c0ea328c1fd52b8f01fea19c3888214"
+    },
+    {
+      "at": "2026-11-11T12:42:36Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 73,
+      "checked_files": 73,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "1fe1fff64e99e3e6ad5c9cbd4e9a4ed30c0ea328c1fd52b8f01fea19c3888214"
+    },
+    {
+      "at": "2026-11-11T12:42:36Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 73,
+      "checked_files": 73,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "1fe1fff64e99e3e6ad5c9cbd4e9a4ed30c0ea328c1fd52b8f01fea19c3888214"
+    },
+    {
+      "at": "2026-11-11T12:42:37Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "museum-of-one-preservation-backup-2026-11-11-final.tar.gz",
+      "package_bytes": 14612972,
+      "package_sha256": "b9880d194cda64e516ba7a2fa72a7d537165702caf7b8667910fb5f235575c86",
+      "inventory_sha256": "1fe1fff64e99e3e6ad5c9cbd4e9a4ed30c0ea328c1fd52b8f01fea19c3888214",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 73,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T12:50:01Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 73,
+      "inventory_sha256": "da7ebe4c4b22a03f31c05b2b5ffca71d1e3926f1949f1ccc7c516b58cb6f8b99"
+    },
+    {
+      "at": "2026-11-11T12:50:01Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 73,
+      "checked_files": 73,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "da7ebe4c4b22a03f31c05b2b5ffca71d1e3926f1949f1ccc7c516b58cb6f8b99"
+    },
+    {
+      "at": "2026-11-11T12:50:01Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 73,
+      "checked_files": 73,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "da7ebe4c4b22a03f31c05b2b5ffca71d1e3926f1949f1ccc7c516b58cb6f8b99"
+    },
+    {
+      "at": "2026-11-11T12:50:01Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "museum-of-one-preservation-backup-2026-11-11-final.tar.gz",
+      "package_bytes": 14613003,
+      "package_sha256": "039d9be77a3c22f6743073de41f77586d379fb8703290c6f78d656291838cbdc",
+      "inventory_sha256": "da7ebe4c4b22a03f31c05b2b5ffca71d1e3926f1949f1ccc7c516b58cb6f8b99",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 73,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T14:51:07Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 96,
+      "inventory_sha256": "1ee03cbb234aea040c2798f5c952c4cfdfcd88ef628a04f779e3680476b3b250"
+    },
+    {
+      "at": "2026-11-11T14:51:07Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 96,
+      "checked_files": 96,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "1ee03cbb234aea040c2798f5c952c4cfdfcd88ef628a04f779e3680476b3b250"
+    },
+    {
+      "at": "2026-11-11T14:51:08Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 96,
+      "checked_files": 96,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "1ee03cbb234aea040c2798f5c952c4cfdfcd88ef628a04f779e3680476b3b250"
+    },
+    {
+      "at": "2026-11-11T14:51:08Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 96,
+      "checked_files": 96,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "1ee03cbb234aea040c2798f5c952c4cfdfcd88ef628a04f779e3680476b3b250"
+    },
+    {
+      "at": "2026-11-11T14:51:08Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "museum-of-one-preservation-backup-2026-11-11.tar.gz",
+      "package_bytes": 14778687,
+      "package_sha256": "b76105c1eddc1fab26ded89366a7348b105f99faf804d298ea8a62058b96eda7",
+      "inventory_sha256": "1ee03cbb234aea040c2798f5c952c4cfdfcd88ef628a04f779e3680476b3b250",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 96,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T14:52:45Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 96,
+      "inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479"
+    },
+    {
+      "at": "2026-11-11T14:52:45Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 96,
+      "checked_files": 96,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479"
+    },
+    {
+      "at": "2026-11-11T14:52:45Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 96,
+      "checked_files": 96,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479"
+    },
+    {
+      "at": "2026-11-11T14:52:45Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "museum-of-one-preservation-backup-2026-11-11.tar.gz",
+      "package_bytes": 14779532,
+      "package_sha256": "75ba1617629192b196c4a8afaab554e2ceae838f3a28dade0656ee35e0698536",
+      "inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 96,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T15:12:44.231931+00:00",
+      "event": "offsite_backup_round_trip_restoration",
+      "status": "passed",
+      "provider": "Google Drive",
+      "file_count": 96,
+      "package_bytes": 14779532,
+      "package_sha256": "75ba1617629192b196c4a8afaab554e2ceae838f3a28dade0656ee35e0698536",
+      "inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 96,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      },
+      "scope": "Fresh download from the private independent service; all inventoried content hashes verified after isolated extraction."
+    },
+    {
+      "at": "2026-11-11T18:12:07Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 101,
+      "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d"
+    },
+    {
+      "at": "2026-11-11T18:12:07Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d"
+    },
+    {
+      "at": "2026-11-11T18:12:07Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d"
+    },
+    {
+      "at": "2026-11-11T18:12:09Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "museum-of-one-preservation-backup-2026-11-11-kcworks-complete.tar.gz",
+      "package_bytes": 14793966,
+      "package_sha256": "cd494207061662998ad842786ee60f5f44828a8c466c408194df89db28c7d939",
+      "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 101,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-11T20:24:03.531582+02:00",
+      "event": "offsite_backup_round_trip_restoration",
+      "status": "passed",
+      "provider": "Google Drive",
+      "file_count": 101,
+      "package_bytes": 14793966,
+      "package_sha256": "cd494207061662998ad842786ee60f5f44828a8c466c408194df89db28c7d939",
+      "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 101,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      },
+      "scope": "Fresh download of the replacement revision from the same private offsite file; every inventoried content hash verified after isolated extraction. Prior provider revision and November 4 backup preserved.",
+      "previous_offsite_inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479"
+    },
+    {
+      "at": "2026-11-11T18:24:51Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d"
+    },
+    {
+      "at": "2026-11-13T08:21:11Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 101,
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069"
+    },
+    {
+      "at": "2026-11-13T08:23:25Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069"
+    },
+    {
+      "at": "2026-11-13T08:32:16Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069"
+    },
+    {
+      "at": "2026-11-13T08:39:44Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069"
+    },
+    {
+      "at": "2026-11-13T08:39:45Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "archive-inventory-2026-11-13.tar.gz",
+      "package_bytes": 14794251,
+      "package_sha256": "23371169efe2dfc1f8753226c30498b9f51d71772a51fabaaa9281480fecaec3",
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 101,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-13T09:09:26Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069"
+    },
+    {
+      "at": "2026-11-13T09:38:35Z",
+      "event": "fixity_check",
+      "status": "failed",
+      "algorithm": "SHA-256",
+      "file_count": 101,
+      "checked_files": 101,
+      "missing": [],
+      "added": [
+        "data/website-language-evidence.json"
+      ],
+      "changed": [],
+      "inventory_sha256": "085d615781340009160aac646ba23d849b70e4cfdcbc38a4db2a47ab03095069"
+    },
+    {
+      "at": "2026-11-13T09:39:11Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "6ef920f9c67c8687eab5872dd7c1f3bc3478f8214fe27719cad20cea096734a4"
+    },
+    {
+      "at": "2026-11-13T09:39:12Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "6ef920f9c67c8687eab5872dd7c1f3bc3478f8214fe27719cad20cea096734a4"
+    },
+    {
+      "at": "2026-11-13T09:39:12Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "6ef920f9c67c8687eab5872dd7c1f3bc3478f8214fe27719cad20cea096734a4"
+    },
+    {
+      "at": "2026-11-13T09:39:12Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "archive-preservation-2026-11-13-language-evidence.tar.gz",
+      "package_bytes": 14795929,
+      "package_sha256": "a806006eed10f0bc4a13b4221ab0d65beae989cbd8abcc5387372de0a7e3e318",
+      "inventory_sha256": "6ef920f9c67c8687eab5872dd7c1f3bc3478f8214fe27719cad20cea096734a4",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 102,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-13T15:48:57Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "6ef920f9c67c8687eab5872dd7c1f3bc3478f8214fe27719cad20cea096734a4"
+    },
+    {
+      "at": "2026-11-13T16:00:00Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "b4df4d9002b07e6027c8996855972975cc32f42ed8065418faa2745c045afb4d"
+    },
+    {
+      "at": "2026-11-13T16:00:00Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "b4df4d9002b07e6027c8996855972975cc32f42ed8065418faa2745c045afb4d"
+    },
+    {
+      "at": "2026-11-13T16:00:00Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "b4df4d9002b07e6027c8996855972975cc32f42ed8065418faa2745c045afb4d"
+    },
+    {
+      "at": "2026-11-13T16:00:01Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "archive-reviewed-content-restoration.tar.gz",
+      "package_bytes": 14795749,
+      "package_sha256": "cbd1f97e2e5a76d78245285c419a5be05cac0fe7c9b0cc34e965b3eabce2d8c2",
+      "inventory_sha256": "b4df4d9002b07e6027c8996855972975cc32f42ed8065418faa2745c045afb4d",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 102,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-13T16:44:30Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "e39ef2ea2162bf3153debf11a268fe5f4ebaf728d9a8a6515a19c6b2f1278e57"
+    },
+    {
+      "at": "2026-11-13T16:44:30Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "e39ef2ea2162bf3153debf11a268fe5f4ebaf728d9a8a6515a19c6b2f1278e57"
+    },
+    {
+      "at": "2026-11-13T16:44:30Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "e39ef2ea2162bf3153debf11a268fe5f4ebaf728d9a8a6515a19c6b2f1278e57"
+    },
+    {
+      "at": "2026-11-13T16:44:30Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "preservation-current-metadata-20261113.tar.gz",
+      "package_bytes": 14796881,
+      "package_sha256": "aebd2799a69ed74554f57ede572912324ec5dfdc9b16bd5bbabad74bc228d238",
+      "inventory_sha256": "e39ef2ea2162bf3153debf11a268fe5f4ebaf728d9a8a6515a19c6b2f1278e57",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 102,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-13T18:06:35Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "c0f6d071c31627ab06cd3898da598c335e5cdc0e3ac11e941023d3931fa18d36"
+    },
+    {
+      "at": "2026-11-13T18:06:35Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "c0f6d071c31627ab06cd3898da598c335e5cdc0e3ac11e941023d3931fa18d36"
+    },
+    {
+      "at": "2026-11-13T18:06:35Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "c0f6d071c31627ab06cd3898da598c335e5cdc0e3ac11e941023d3931fa18d36"
+    },
+    {
+      "at": "2026-11-13T18:06:36Z",
+      "event": "backup_and_restoration_test",
+      "status": "passed",
+      "package_filename": "post-alias-content.tar.gz",
+      "package_bytes": 14796915,
+      "package_sha256": "689d6b6964b5a91a870a82fe2bc573cbdabfab15a31b1c64bcf8e43bf2f4f2f5",
+      "inventory_sha256": "c0f6d071c31627ab06cd3898da598c335e5cdc0e3ac11e941023d3931fa18d36",
+      "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
+      "restoration": {
+        "status": "passed",
+        "files_restored": 102,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      }
+    },
+    {
+      "at": "2026-11-23T10:57:58Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "085d0e72e5892c6842d414516549943d9399836dc638722d3ede1bfcf5eaf7c1",
+      "reviewed_paths": [
+        "data/pirr.json",
+        "data/programmes.json"
+      ]
+    },
+    {
+      "at": "2026-11-23T12:34:10Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "d83677b0cd516d64a830243e16504127936725a1bdc566c378e590673282fdf8",
+      "reviewed_paths": [
+        "data/entities.json"
+      ]
+    },
+    {
+      "at": "2026-11-23T18:29:44Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "d83677b0cd516d64a830243e16504127936725a1bdc566c378e590673282fdf8"
+    },
+    {
+      "at": "2026-11-23T18:53:48Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "137784ca03262958ed3f432649ad18571af380a25298651431072aab29d57da8"
+    },
+    {
+      "at": "2026-11-23T18:53:48Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "137784ca03262958ed3f432649ad18571af380a25298651431072aab29d57da8"
+    },
+    {
+      "at": "2026-11-25T18:42:33Z",
+      "event": "baseline_refreshed",
+      "status": "recorded",
+      "file_count": 102,
+      "inventory_sha256": "811bf61429c0a027a4446c71b352e4d4a465522dbdc4ba2986e2cefdd023c916",
+      "reviewed_paths": [
+        "data/pirr.json"
+      ]
+    },
+    {
+      "at": "2026-11-29T03:18:59Z",
+      "event": "fixity_check",
+      "status": "passed",
+      "algorithm": "SHA-256",
+      "file_count": 102,
+      "checked_files": 102,
+      "missing": [],
+      "added": [],
+      "changed": [],
+      "inventory_sha256": "811bf61429c0a027a4446c71b352e4d4a465522dbdc4ba2986e2cefdd023c916"
     }
   ],
   "scope": "Repository source snapshots, editorial JSON datasets, and original PDF access copies.",
@@ -702,52 +2325,87 @@
   "storage": {
     "working_copy": "Current archive build environment",
     "upstream_sources": "Original deposits remain at Zenodo; website source is held by the site platform.",
-    "offsite_backup_status": "Private Google Drive package uploaded, downloaded again, checksum matched and all restored content verified."
+    "offsite_backup_status": "The current 101-file preservation payload was stored as a new revision of the existing private Google Drive backup, independently downloaded and fully restored on 11 November 2026. The prior 96-file revision and 4 November backup remain preserved."
   },
-  "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac",
-  "baseline_created_at": "2026-11-05T00:23:11Z",
-  "last_check": {
-    "at": "2026-11-05T00:23:11Z",
-    "event": "fixity_check",
-    "status": "passed",
-    "algorithm": "SHA-256",
-    "file_count": 50,
-    "checked_files": 50,
-    "missing": [],
-    "added": [],
-    "changed": [],
-    "inventory_sha256": "ec92a6ab90ee63cbe2f19e24526d29093247d40539769ce5e23ae40644f5e1ac"
-  },
+  "inventory_sha256": "811bf61429c0a027a4446c71b352e4d4a465522dbdc4ba2986e2cefdd023c916",
+  "baseline_created_at": "2026-11-25T18:42:33Z",
   "backup": {
-    "at": "2026-11-04T22:54:35Z",
+    "at": "2026-11-13T18:06:36Z",
     "event": "backup_and_restoration_test",
     "status": "passed",
-    "package_filename": "archive-reviewed-content.tar.gz",
-    "package_bytes": 12438595,
-    "package_sha256": "5840466648d1373f5d7c126ede1be644707ec59900956566e0026b81235a956a",
-    "inventory_sha256": "2594d98d709e8d209cf5cddc63d61b8be0fbe813f635e9149269a331b146f057",
+    "package_filename": "post-alias-content.tar.gz",
+    "package_bytes": 14796915,
+    "package_sha256": "689d6b6964b5a91a870a82fe2bc573cbdabfab15a31b1c64bcf8e43bf2f4f2f5",
+    "inventory_sha256": "c0f6d071c31627ab06cd3898da598c335e5cdc0e3ac11e941023d3931fa18d36",
     "storage_scope": "Local execution environment, outside the source repository; not an independent offsite backup.",
     "restoration": {
       "status": "passed",
-      "files_restored": 50,
+      "files_restored": 102,
       "algorithm": "SHA-256",
       "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
     }
   },
   "offsite_backup": {
-    "provider": "Google Drive",
-    "access": "Private owner-controlled backup folder",
-    "verified_at": "2026-11-04T19:06:17Z",
-    "package_bytes": 11974019,
-    "package_sha256": "ef6fd3763b737bd7dcc7558fe32020d02b7563f5f4760add98e570aa7a284b15",
-    "inventory_sha256": "531c077b972b008aff22a1f25c2109fdcc99976f1f8498acee551874d3576391",
+    "verified_at": "2026-11-11T20:24:03.531582+02:00",
+    "package_bytes": 14793966,
+    "package_sha256": "cd494207061662998ad842786ee60f5f44828a8c466c408194df89db28c7d939",
+    "inventory_sha256": "ccf022c447798a5853dfc4e128e57c589accbcdb161642377ef81c26edfb193d",
     "downloaded_package_checksum_match": true,
     "round_trip_restoration": {
       "status": "passed",
-      "files_restored": 43,
+      "files_restored": 101,
       "algorithm": "SHA-256",
       "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
     },
-    "scope": "Source snapshots, editorial JSON datasets and original PDF access copies. Website code, dependencies and cover images are held separately in the source repository."
+    "provider": "Google Drive",
+    "access": "Private owner-controlled backup folder",
+    "scope": "Current 101-file preservation payload: source snapshots, editorial JSON datasets and 22 original PDF access copies. Website code, dependencies, covers and the website capture vault are held separately. The existing November 11 offsite file was updated in place; prior 96-file provider revision and November 4 backup were preserved.",
+    "provider_revision_history": "The previously verified 96-file package remains in provider revision history. The November 4 backup file was independently checked unchanged."
+  },
+  "previous_offsite_backups": [
+    {
+      "provider": "Google Drive",
+      "access": "Private owner-controlled backup folder",
+      "verified_at": "2026-11-04T19:06:17Z",
+      "package_bytes": 11974019,
+      "package_sha256": "ef6fd3763b737bd7dcc7558fe32020d02b7563f5f4760add98e570aa7a284b15",
+      "inventory_sha256": "531c077b972b008aff22a1f25c2109fdcc99976f1f8498acee551874d3576391",
+      "downloaded_package_checksum_match": true,
+      "round_trip_restoration": {
+        "status": "passed",
+        "files_restored": 43,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      },
+      "scope": "Source snapshots, editorial JSON datasets and original PDF access copies. Website code, dependencies and cover images are held separately in the source repository."
+    },
+    {
+      "verified_at": "2026-11-11T15:12:44.231931+00:00",
+      "package_bytes": 14779532,
+      "package_sha256": "75ba1617629192b196c4a8afaab554e2ceae838f3a28dade0656ee35e0698536",
+      "inventory_sha256": "79f1671e0daba9df941761a5baff9e7aadf113f4c5a0400ca940766de9b79479",
+      "downloaded_package_checksum_match": true,
+      "round_trip_restoration": {
+        "status": "passed",
+        "files_restored": 96,
+        "algorithm": "SHA-256",
+        "method": "Extracted into an isolated temporary directory; every restored file compared with the baseline."
+      },
+      "provider": "Google Drive",
+      "access": "Private owner-controlled backup folder",
+      "scope": "Source snapshots, editorial JSON datasets and 22 original PDF access copies. Website code, dependencies, covers and the website capture vault are held separately. This dated evidence covers the prior 96-file preservation payload; the current inventory and repository deployment are recorded separately."
+    }
+  ],
+  "last_check": {
+    "at": "2026-11-29T03:18:59Z",
+    "event": "fixity_check",
+    "status": "passed",
+    "algorithm": "SHA-256",
+    "file_count": 102,
+    "checked_files": 102,
+    "missing": [],
+    "added": [],
+    "changed": [],
+    "inventory_sha256": "811bf61429c0a027a4446c71b352e4d4a465522dbdc4ba2986e2cefdd023c916"
   }
 }

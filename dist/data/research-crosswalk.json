@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-04",
+  "reviewed": "2026-11-23",
   "scope": "A local crosswalk of public Museum of One research programme accounts and the archive’s deposited publications. PIRR project IDs and programme references remain distinct; no independent PIRR publication identifiers are assigned.",
   "archive_origin": "https://archive.museumofone.art",
   "registry_url": "https://www.museumofone.art/research-programmes/#pirr",
@@ -257,6 +257,53 @@
           "title": "Existing English-language publication",
           "url": "https://www.museumofone.art/publication-threads-of-sand/",
           "relation": "Available public record listed by the programme account"
+        }
+      ]
+    },
+    {
+      "key": "research-chinese-art-historiography",
+      "title": "Historical Explanation and Chinese Art Historiography",
+      "url": "https://www.museumofone.art/research-chinese-art-historiography/",
+      "source_url": "https://www.museumofone.art/research-chinese-art-historiography/",
+      "reviewed": "2026-11-23",
+      "stage": "In development",
+      "identifiers": [
+        {
+          "scheme": "PIRR project ID",
+          "value": "pir-prj-br3k2hk9",
+          "source_url": "https://www.museumofone.art/research-chinese-art-historiography/#programme-record"
+        }
+      ],
+      "question": "How can historical explanation reveal what a work makes possible, while remaining open to evidence that changes the account?",
+      "current_work": "The inquiry examines how archival corroboration and comparison among works can inform analysis of form, materials and visual structure. The dialogue is the first public record of the exchange. Case selection and findings remain part of the developing research.",
+      "form": "Art-historical case inquiry and methodological dialogue",
+      "responsibility": "Dorian Vale, Museum of One programme record. Lü Peng, interlocutor and author of the published first response.",
+      "public_sources": [
+        {
+          "title": "What Art Reveals, What History Explains",
+          "url": "https://www.museumofone.art/lu-peng/",
+          "relation": "Published dialogue listed by the programme account",
+          "archive_copy": true
+        }
+      ]
+    },
+    {
+      "key": "relational-archival-investigation",
+      "title": "Relational Archival Investigation",
+      "url": "https://www.museumofone.art/relational-archival-investigation/",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "reviewed": "2026-11-23",
+      "stage": "Method in development",
+      "identifiers": [],
+      "question": "How can relationships among documentary records generate historical questions, and what evidence can support the resulting claims?",
+      "form": "Source-led historical research method (RAI) and published applications",
+      "responsibility": "Dorian Vale, Museum of One",
+      "current_work": "Relational Archival Investigation records how questions, evidence, and conclusions change as sources are compared. Its published work includes a study of identity and chronology in Korean experimental art, documentary and case-study supplements, and applications of the method.",
+      "public_sources": [
+        {
+          "title": "Relational Archival Investigation publications",
+          "url": "https://www.museumofone.art/relational-archival-investigation/#rai-publication",
+          "relation": "Methodology, working papers, and published applications"
         }
       ]
     }
@@ -1155,6 +1202,144 @@
       "title": "Language as Custody — Writing Without Harm in Post-Interpretive Criticism",
       "url": "https://archive.museumofone.art/items/19863851.html",
       "programme_relationships": [],
+      "components": []
+    },
+    {
+      "archive_reference": "MOO-CAT-017",
+      "edition_doi": "10.5281/zenodo.24088563",
+      "zenodo_record_id": "24088563",
+      "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication.",
+      "title": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+      "url": "https://archive.museumofone.art/items/24088563.html",
+      "programme_relationships": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "https://archive.museumofone.art/research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Foundational method paper",
+          "relation_note": "Foundational method paper",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "components": []
+    },
+    {
+      "archive_reference": "MOO-CAT-018",
+      "edition_doi": "10.5281/zenodo.24088574",
+      "zenodo_record_id": "24088574",
+      "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication.",
+      "title": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+      "url": "https://archive.museumofone.art/items/24088574.html",
+      "programme_relationships": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "https://archive.museumofone.art/research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Documentary supplement to the foundational paper",
+          "relation_note": "Documentary supplement to the foundational paper",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "components": []
+    },
+    {
+      "archive_reference": "MOO-CAT-019",
+      "edition_doi": "10.5281/zenodo.24088573",
+      "zenodo_record_id": "24088573",
+      "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication.",
+      "title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "url": "https://archive.museumofone.art/items/24088573.html",
+      "programme_relationships": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "https://archive.museumofone.art/research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Extended case studies supplement to the foundational paper",
+          "relation_note": "Extended case studies supplement to the foundational paper",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "components": []
+    },
+    {
+      "archive_reference": "MOO-CAT-020",
+      "edition_doi": "10.5281/zenodo.24095308",
+      "zenodo_record_id": "24095308",
+      "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication.",
+      "title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "url": "https://archive.museumofone.art/items/24095308.html",
+      "programme_relationships": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "https://archive.museumofone.art/research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Published application in Korean experimental art",
+          "relation_note": "Published application in Korean experimental art",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "components": []
+    },
+    {
+      "archive_reference": "MOO-CAT-021",
+      "edition_doi": "10.5281/zenodo.24095953",
+      "zenodo_record_id": "24095953",
+      "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication.",
+      "title": "Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art",
+      "url": "https://archive.museumofone.art/items/24095953.html",
+      "programme_relationships": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "https://archive.museumofone.art/research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Published application in Korean experimental art",
+          "relation_note": "Published application in Korean experimental art",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "components": []
+    },
+    {
+      "archive_reference": "MOO-CAT-022",
+      "edition_doi": "10.5281/zenodo.24130993",
+      "zenodo_record_id": "24130993",
+      "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication.",
+      "title": "When Interpretation Becomes Authority",
+      "url": "https://archive.museumofone.art/items/24130993.html",
+      "programme_relationships": [
+        {
+          "programme_key": "research-critical-language",
+          "programme_title": "Alexander Viktorovich Markov: Critical Language and Lasting Correction",
+          "programme_url": "https://www.museumofone.art/research-critical-language/",
+          "programme_stage": "In development",
+          "registry_url": "https://archive.museumofone.art/research-registry.html#research-critical-language",
+          "identifiers": [
+            {
+              "scheme": "PIRR programme reference",
+              "value": "moo-program-2b3ad664cbd92f69b862db8c",
+              "source_url": "https://www.museumofone.art/research-critical-language/#programme-record"
+            }
+          ],
+          "relation": "Ongoing inquiry · Published editorial dialogue",
+          "relation_note": "Published research dialogue within an ongoing inquiry",
+          "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/"
+        }
+      ],
       "components": []
     }
   ]

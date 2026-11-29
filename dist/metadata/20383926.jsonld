@@ -21,7 +21,7 @@
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.20383926"
       },
-      "lastReviewed": "2026-11-04",
+      "lastReviewed": "2026-11-13",
       "breadcrumb": {
         "@id": "https://archive.museumofone.art/items/20383926.html#breadcrumb"
       }
@@ -64,7 +64,7 @@
         "propertyID": "Local catalogue identifier",
         "value": "MOO-CAT-004"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-11-13",
       "isBasedOn": [
         {
           "@id": "https://zenodo.org/records/20383926"
@@ -262,6 +262,7 @@
         "value": "10.5281/zenodo.20383926"
       },
       "datePublished": "2026-05-09",
+      "inLanguage": "en",
       "keywords": [
         "architecture",
         "spatial ethics",
@@ -356,7 +357,7 @@
         "@id": "https://zenodo.org/#repository"
       },
       "dateCreated": "2026-05-25T17:57:02.477362+00:00",
-      "dateModified": "2026-10-15T23:24:10.711327+00:00"
+      "dateModified": "2026-11-13T16:29:10.696382+00:00"
     },
     {
       "@type": "Organization",

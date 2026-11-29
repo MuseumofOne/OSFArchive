@@ -1,0 +1,430 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://archive.museumofone.art/#website",
+      "name": "Museum of One Digital Archive Library",
+      "url": "https://archive.museumofone.art/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://archive.museumofone.art/items/24095308.html#webpage",
+      "url": "https://archive.museumofone.art/items/24095308.html",
+      "name": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "isPartOf": {
+        "@id": "https://archive.museumofone.art/#website"
+      },
+      "mainEntity": {
+        "@id": "https://archive.museumofone.art/items/24095308.html#catalogue-record"
+      },
+      "about": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "lastReviewed": "2026-11-11",
+      "breadcrumb": {
+        "@id": "https://archive.museumofone.art/items/24095308.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://archive.museumofone.art/items/24095308.html#catalogue-record",
+      "name": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "url": "https://archive.museumofone.art/items/24095308.html",
+      "mainEntityOfPage": {
+        "@id": "https://archive.museumofone.art/items/24095308.html#webpage"
+      },
+      "about": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24095308"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#korean-art-history"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#art-archives"
+        },
+        {
+          "@id": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation"
+        }
+      ],
+      "disambiguatingDescription": "Local catalogue record describing a deposited publication version.",
+      "description": "Examines how photographs, later interventions and reperformance shape the documentary histories of works by Sung Neung Kyung, Rim Dong Sik and Kim Kulim.",
+      "keywords": [
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Relational Archival Investigation",
+        "한국미술사"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Local catalogue identifier",
+        "value": "MOO-CAT-020"
+      },
+      "dateModified": "2026-11-11",
+      "isBasedOn": [
+        {
+          "@id": "https://zenodo.org/records/24095308"
+        },
+        {
+          "@id": "https://www.museumofone.art/when-documentation-becomes-the-work/"
+        },
+        {
+          "@id": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://www.museumofone.art/relational-archival-investigation/"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+        },
+        {
+          "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+        }
+      ]
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://archive.museumofone.art/items/24095308.html#work",
+      "name": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "description": "Local work identity, distinct from its deposited editions, repository version family and catalogue description.",
+      "workExample": {
+        "@id": "https://doi.org/10.5281/zenodo.24093528"
+      },
+      "author": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "publisher": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "name": "Dorian Vale",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0004-7737-5094"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "name": "Museum of One",
+      "url": "https://www.museumofone.art/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24093528",
+      "name": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art — version family",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Zenodo concept DOI",
+        "value": "10.5281/zenodo.24093528"
+      },
+      "exampleOfWork": {
+        "@id": "https://archive.museumofone.art/items/24095308.html#work"
+      },
+      "workExample": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      }
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://archive.museumofone.art/items/24095308.html#file-1",
+      "contentUrl": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+      "name": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+      "encodesCreativeWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "encodingFormat": "application/pdf",
+      "contentSize": "336198 bytes",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Source checksum",
+        "value": "md5:51391d1910c17f1041f82484d61d7e54"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.museumofone.art/relational-archival-investigation/",
+      "url": "https://www.museumofone.art/relational-archival-investigation/",
+      "name": "Relational Archival Investigation",
+      "description": "Published application in Korean experimental art",
+      "identifier": []
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://archive.museumofone.art/items/24095308.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Digital Archive Library",
+          "item": "https://archive.museumofone.art/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Catalogue",
+          "item": "https://archive.museumofone.art/catalogue.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MOO-CAT-020",
+          "item": "https://archive.museumofone.art/items/24095308.html"
+        }
+      ]
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://archive.museumofone.art/assets/documents/24095308.pdf",
+      "contentUrl": "https://archive.museumofone.art/assets/documents/24095308.pdf",
+      "name": "Verified reading copy of When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "encodingFormat": "application/pdf",
+      "contentSize": "336198 bytes",
+      "description": "16 PDF file pages, including covers and unnumbered pages. Byte-identical local access copy; source checksum matched 2026-11-11.",
+      "encodesCreativeWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "isBasedOn": {
+        "@id": "https://archive.museumofone.art/items/24095308.html#file-1"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SHA-256 of local reading copy",
+        "value": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497"
+      },
+      "license": "https://rightsstatements.org/vocab/InC/1.0/"
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://osf.io/zhnre/files/mdtq3#file",
+      "url": "https://osf.io/zhnre/files/mdtq3",
+      "contentUrl": "https://osf.io/download/mdtq3/",
+      "encodingFormat": "application/pdf",
+      "name": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art — exact edition PDF on OSF",
+      "contentSize": "336198 bytes",
+      "encodesCreativeWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SHA-256",
+        "value": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497"
+      },
+      "description": "Byte-identical access copy verified 2026-11-11T13:29:26.329236+00:00. Deposit timestamps are not publication dates; consult the file's rights notices."
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://doi.org/10.5281/zenodo.24095308",
+      "name": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "mainEntityOfPage": {
+        "@id": "https://zenodo.org/records/24095308"
+      },
+      "url": "https://zenodo.org/records/24095308",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24095308"
+      },
+      "datePublished": "2026-11-10",
+      "version": "2.0",
+      "inLanguage": "eng",
+      "keywords": [
+        "Korean art history",
+        "Korean art",
+        "Korean experimental art",
+        "Modern Korean art",
+        "Postwar Korean art",
+        "Korean performance art",
+        "Korean photography",
+        "Performance documentation",
+        "Art archives",
+        "Exhibition history",
+        "Art conservation",
+        "Reperformance",
+        "Material continuity",
+        "Relational Archival Investigation",
+        "Rim Dong Sik",
+        "Kim Kulim",
+        "Sung Neung Kyung",
+        "한국미술",
+        "한국미술사",
+        "한국 실험미술",
+        "한국 현대미술",
+        "퍼포먼스 기록",
+        "미술 아카이브",
+        "전시사",
+        "재연",
+        "임동식",
+        "김구림",
+        "성능경",
+        "Post-Interpretive Criticism",
+        "Museum of One",
+        "Dorian Vale"
+      ],
+      "author": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "publisher": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      },
+      "description": "Museum of One working paper · Version 2.0 · 10 November 2026 · 16 pages · 42 references Dorian Vale compares how photographs acquired artistic and institutional standing through copying, repair, printing, exhibition, collection, and reperformance in Korean experimental art. The three cases concern Rim Dong Sik (임동식), Kim Kulim (김구림), and Sung Neung Kyung (성능경). Version 2.0 adds the Seoul Museum of Art collection-transfer chronology, the Korean Senior Artist Digital Archive’s classification and digitization account, an exhibition checklist identifying video of Kim’s reperformance, and Kim Eunjin’s study of authenticity in contemporary art conservation. Scope and limits. SeMA describes the copying and repair of Rim’s photographs. Item-level repair dates and transfer documentation remain unresolved. The source negative, print edition and authorization, purchase year, and recording lineage remain open for Kim’s work. MMCA identifies Sung’s collected twelve-print panel with the panel shown in 1976. The dates of manufacture and mounting of individual sheets remain unresolved. Three Korean journal articles are consulted through their published abstracts. Relationship to Relational Archival Investigation. This paper and the RAI working paper and supplements share earlier analyses of Rim’s photographic repair and Sung’s photographic exhibition. The revision extends the comparison through Kim’s print and reperformance history, the new institutional records, and Korean conservation scholarship. 한국 실험미술에서 사진이 복제, 보수, 인화, 전시, 수집을 거치며 작품으로 인정되는 과정을 임동식, 김구림, 성능경의 사례를 통해 비교한다. 개별 사진의 제작과 처리 이력에는 미해결 문제가 남는다. Annotated evidence and source access · Version 1.0 (9 November 2026) · Museum of One Research context and responsibility. This working paper belongs to the Institutional and Archival Investigations research area at Museum of One and applies Relational Archival Investigation as a method and research programme. Post-Interpretive Criticism supplies the philosophical context. Dorian Vale is the sole author (ORCID 0009-0004-7737-5094), affiliated with Museum of One, which is also the publisher. MMCA, SeMA and other museums and archives cited are research subjects or documentary sources, not author affiliations or funders. This record identifies the current source edition; earlier editions remain separately identified in the version history.",
+      "license": "https://rightsstatements.org/vocab/InC/1.0/",
+      "exampleOfWork": {
+        "@id": "https://doi.org/10.5281/zenodo.24093528"
+      },
+      "encoding": [
+        {
+          "@id": "https://archive.museumofone.art/items/24095308.html#file-1"
+        },
+        {
+          "@id": "https://archive.museumofone.art/assets/documents/24095308.pdf"
+        },
+        {
+          "@id": "https://osf.io/zhnre/files/mdtq3#file"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://zenodo.org/records/24095308",
+      "name": "Zenodo deposited-version record",
+      "mainEntity": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "publisher": {
+        "@id": "https://zenodo.org/#repository"
+      },
+      "dateCreated": "2026-11-10T01:07:17.849473+00:00",
+      "dateModified": "2026-11-11T14:21:18.614651+00:00"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://zenodo.org/#repository",
+      "name": "Zenodo",
+      "url": "https://zenodo.org/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "name": "Museum of One institutional publication context",
+      "description": "Reviewed relationship scope: exact edition",
+      "about": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24095308.html#relationship-dorian-vale-author",
+      "identifier": "urn:museum-of-one:assertion:7df00ad0ce8011c1d9e978e497df8cd6caf7bd4a08e9a4154da2e5ecb7bcf888",
+      "name": "author",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/when-documentation-becomes-the-work/"
+      },
+      "description": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#authored-by"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/dorian-vale.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/when-documentation-becomes-the-work/"
+      }
+    },
+    {
+      "@type": [
+        "CreativeWork",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+      ],
+      "@id": "https://archive.museumofone.art/items/24095308.html#relationship-museum-of-one-publisher",
+      "identifier": "urn:museum-of-one:assertion:ca9ee3f2a0d12787d8fa1e78d37a1737f7b087d65b439d1094c221a6b8855f1f",
+      "name": "publisher",
+      "about": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      },
+      "isBasedOn": {
+        "@id": "https://www.museumofone.art/when-documentation-becomes-the-work/"
+      },
+      "description": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": {
+        "@id": "https://doi.org/10.5281/zenodo.24095308"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": {
+        "@id": "https://archive.museumofone.art/metadata/relations.json#published-by"
+      },
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": {
+        "@id": "https://archive.museumofone.art/entities/museum-of-one.html#entity"
+      },
+      "http://www.w3.org/ns/prov#wasDerivedFrom": {
+        "@id": "https://www.museumofone.art/when-documentation-becomes-the-work/"
+      }
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://archive.museumofone.art/vocabulary.html",
+      "name": "Museum of One local editorial discovery vocabulary",
+      "url": "https://archive.museumofone.art/vocabulary.html",
+      "description": "Published preferred labels, definitions, alternative labels and qualified external mappings."
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+      "name": "Korean Art History",
+      "termCode": "korean-art-history",
+      "description": "Research on the histories and documentation of Korean art.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+      "name": "Korean Experimental Art",
+      "termCode": "korean-experimental-art",
+      "description": "Research on Korean experimental artistic practices and their documentary records.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#art-archives",
+      "name": "Art Archives",
+      "termCode": "art-archives",
+      "description": "Archival records used to investigate art, its documentation and institutional description.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+      "name": "Relational Archival Investigation",
+      "termCode": "relational-archival-investigation",
+      "description": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+      "inDefinedTermSet": {
+        "@id": "https://archive.museumofone.art/vocabulary.html"
+      }
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cat:record xmlns:cat="urn:museum-of-one:catalogue:metadata:1:" xmlns:dcterms="http://purl.org/dc/terms/" profile="qualified-dublin-core-with-catalogue-provenance" version="2">
+  <dcterms:title cat:origin="catalogue_display">Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art</dcterms:title>
+  <dcterms:creator cat:origin="institutional_responsibility">Dorian Vale</dcterms:creator>
+  <dcterms:publisher cat:origin="institutional_context">Museum of One</dcterms:publisher>
+  <dcterms:issued cat:origin="repository_publication_date">2026-11-10</dcterms:issued>
+  <cat:repositoryRecordCreated cat:origin="repository_record_creation">2026-11-10T02:27:01.397326+00:00</cat:repositoryRecordCreated>
+  <cat:repositoryRecordModified cat:origin="repository_record_modification">2026-11-11T14:28:39.659680+00:00</cat:repositoryRecordModified>
+  <cat:recordModified cat:origin="local_catalogue_lifecycle">2026-11-11</cat:recordModified>
+  <cat:sourceReviewDate cat:origin="catalogue_source_review">2026-11-11</cat:sourceReviewDate>
+  <dcterms:identifier cat:origin="repository_version">https://doi.org/10.5281/zenodo.24095953</dcterms:identifier>
+  <dcterms:identifier cat:origin="local_catalogue">MOO-CAT-021</dcterms:identifier>
+  <dcterms:source cat:origin="repository_record">https://zenodo.org/records/24095953</dcterms:source>
+  <dcterms:references cat:origin="institutional_corroboration">https://www.museumofone.art/titles-dates-and-reconstructed-works/</dcterms:references>
+  <dcterms:hasFormat cat:origin="sha256_verified_exact_edition_access_copy">https://osf.io/zhnre/files/g9zru</dcterms:hasFormat>
+  <dcterms:isVersionOf cat:origin="repository_version_family">https://doi.org/10.5281/zenodo.24095952</dcterms:isVersionOf>
+  <dcterms:type cat:origin="catalogue_resource_type">Working paper</dcterms:type>
+  <dcterms:language cat:origin="repository_metadata">eng</dcterms:language>
+  <dcterms:description cat:origin="editorial_summary">Four studies of Kim Yong-Ik, Park Suk-won, Lee Kang-so and Kim Kulim compare how collection dates, titles and reconstructions bear on artwork identity and historical claims.</dcterms:description>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Korean Art History</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Korean Experimental Art</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Art Archives</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Relational Archival Investigation</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">한국미술사</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Korean art history</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Korean art</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Korean experimental art</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Korean modern and contemporary art</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Artwork identity</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Museum collection records</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Artwork reconstruction</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Compound dating</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Exhibition history</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Archival research</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Art conservation</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Photographic documentation</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Relational Archival Investigation</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Post-Interpretive Criticism</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Kim Yong-Ik</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Park Suk-won</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Lee Kang-so</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Kim Kulim</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">한국미술</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">한국미술사</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">한국 실험미술</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">작품 정체성</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">작품 재제작</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">김용익</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">박석원</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">이강소</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">김구림</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Museum of One</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Dorian Vale</dcterms:subject>
+  <dcterms:license cat:origin="repository_edition_licence">https://rightsstatements.org/vocab/InC/1.0/</dcterms:license>
+  <cat:version cat:origin="repository_version_label">1.0</cat:version>
+  <dcterms:format cat:origin="source_or_inferred_file_format">application/pdf</dcterms:format>
+  <dcterms:relation cat:origin="institutional_research_context">https://www.museumofone.art/relational-archival-investigation/</dcterms:relation>
+  <dcterms:hasFormat cat:origin="repository_file">https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content</dcterms:hasFormat>
+  <dcterms:relation cat:origin="source_qualified_entity_relationship">Dorian Vale [author]</dcterms:relation>
+  <dcterms:relation cat:origin="source_qualified_entity_relationship">Museum of One [publisher]</dcterms:relation>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#korean-art-history</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#korean-experimental-art</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#art-archives</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#relational-archival-investigation</dcterms:subject>
+  <dcterms:relation cat:origin="source_relation">10.5281/zenodo.24088563</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">10.5281/zenodo.24088574</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">10.5281/zenodo.24088573</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://www.museumofone.art/titles-dates-and-reconstructed-works/</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://hal.science/hal-05858731</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://osf.io/zhnre/files/g9zru</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://philarchive.org/rec/VALTDA-2</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://archive.museumofone.art/items/24095953.html</dcterms:relation>
+  <dcterms:isReferencedBy cat:origin="source_relation">https://www.museumofone.art/institutional-archival-investigations/</dcterms:isReferencedBy>
+  <dcterms:relation cat:origin="source_relation">https://www.academia.edu/180614856/Titles_Dates_and_Reconstructed_Works_Four_Documentary_Histories_of_Korean_Experimental_Art</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">10.22501/rc.5047700</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://www.researchcatalogue.net/view/5047700/5047701/document</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://archive.org/download/titles-dates-and-reconstructed-works-working-paper-dorian-vale/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://archive.org/details/titles-dates-and-reconstructed-works-working-paper-dorian-vale</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://works.hcommons.org/records/t9j11-4s168</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://works.hcommons.org/api/records/t9j11-4s168/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content</dcterms:relation>
+  <dcterms:provenance>Repository metadata, institutional publication context, and catalogue-editor enrichment are distinguished below. Repository dates are not assertions of first publication; repository version labels do not establish new book editions.</dcterms:provenance>
+  <cat:assertions>
+    <cat:assertion field="title" status="catalogue_title">
+      <cat:value>Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Local display title; the deposited title is retained separately.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_title" status="source_transcription">
+      <cat:value>Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="doi" status="source_transcription">
+      <cat:value>10.5281/zenodo.24095953</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="date" status="source_transcription">
+      <cat:value>2026-11-10</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="version" status="source_transcription">
+      <cat:value>1.0</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="conceptdoi" status="source_transcription">
+      <cat:value>10.5281/zenodo.24095952</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="creators" status="source_transcription">
+      <cat:value>[{"name": "Vale, Dorian", "affiliation": "Museum of One", "orcid": "0009-0004-7737-5094"}]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="keywords" status="source_transcription">
+      <cat:value>["Korean art history", "Korean art", "Korean experimental art", "Korean modern and contemporary art", "Artwork identity", "Museum collection records", "Artwork reconstruction", "Compound dating", "Exhibition history", "Archival research", "Art conservation", "Photographic documentation", "Relational Archival Investigation", "Post-Interpretive Criticism", "Kim Yong-Ik", "Park Suk-won", "Lee Kang-so", "Kim Kulim", "한국미술", "한국미술사", "한국 실험미술", "작품 정체성", "작품 재제작", "김용익", "박석원", "이강소", "김구림", "Museum of One", "Dorian Vale"]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="language" status="source_transcription">
+      <cat:value>eng</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="license" status="source_transcription">
+      <cat:value>{"label": "In Copyright. © 2026 Dorian Vale · Museum of One.", "url": "https://rightsstatements.org/vocab/InC/1.0/"}</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="files" status="source_transcription">
+      <cat:value>[{"name": "Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "url": "https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content", "size": 309812, "size_label": "309,812 bytes", "checksum": "md5:20f2bad01e189225dc0c9cba9df093e9", "mimetype": "application/pdf"}]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_created" status="source_transcription">
+      <cat:value>2026-11-10T02:27:01.397326+00:00</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_modified" status="source_transcription">
+      <cat:value>2026-11-11T14:28:39.659680+00:00</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="record_modified" status="derived_from_description_history">
+      <cat:value>2026-11-11</cat:value>
+      <cat:note>Latest documented local description event; not a publication, repository or source-review date.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_review" status="catalogue_source_review">
+      <cat:value>2026-11-11</cat:value>
+      <cat:note>Review of descriptive sources; not the creation or modification date of the work or repository record.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="author" status="institutional_context">
+      <cat:value>Dorian Vale</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Institutional responsibility statement; original repository creator roles remain separate.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="publisher" status="institutional_context">
+      <cat:value>Museum of One</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Institutional responsibility statement; original repository creator roles remain separate.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="orcid" status="source_linked_identifier">
+      <cat:value>0009-0004-7737-5094</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="orcid_authority" status="public_orcid_profile_inspected">
+      <cat:value>{"scheme": "ORCID", "value": "0009-0004-7737-5094", "url": "https://orcid.org/0009-0004-7737-5094", "status": "public_orcid_profile_inspected", "evidence_urls": ["https://www.museumofone.art/archives-scholarly-infrastructure/", "https://eprints.rclis.org/47182/", "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"], "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.", "reviewed": "2026-11-04", "evidence_receipt": "data/source/authority-review-2026-11-04.json"}</cat:value>
+      <cat:source_url>https://orcid.org/0009-0004-7737-5094</cat:source_url>
+      <cat:note>Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.</cat:note>
+      <cat:reviewed>2026-11-04</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="summary" status="editorial_enrichment">
+      <cat:value>Four studies of Kim Yong-Ik, Park Suk-won, Lee Kang-so and Kim Kulim compare how collection dates, titles and reconstructions bear on artwork identity and historical claims.</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Catalogue-editor summary based on the linked work; not an original publisher abstract.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="subjects" status="editorial_enrichment">
+      <cat:value>["Korean Art History", "Korean Experimental Art", "Art Archives", "Relational Archival Investigation", "한국미술사"]</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Local discovery terms; no controlled-vocabulary assignment is claimed.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="collection" status="editorial_grouping">
+      <cat:value>Methodology</cat:value>
+      <cat:note>A local browsing collection, not an original repository collection.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="corroboration" status="catalogue_review_note">
+      <cat:value>The public Museum of One record links this version DOI. The reading copy matches the deposited file checksum.</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="date_precision" status="derived_from_source">
+      <cat:value>day</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:note>Precision reported exactly as supplied; missing month or day is not filled.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="digital_extent" status="derived_from_source">
+      <cat:value>{"file_count": 1, "total_bytes": 309812, "formats": ["application/pdf"], "checksums": [{"filename": "Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "algorithm": "md5", "value": "20f2bad01e189225dc0c9cba9df093e9", "syntax_valid": true, "verification": "source_checksum_transcription; bytes not independently recomputed"}], "source_url": "https://zenodo.org/records/24095953", "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."}</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:note>Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="identifier_validation" status="local_syntax_validation">
+      <cat:value>{"orcid": {"source_value": "0009-0004-7737-5094", "checksum_valid": true, "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."}, "isbn": [], "doi": {"source_value": "10.5281/zenodo.24095953", "syntax_valid": true, "note": "Syntax check only; repository snapshot supplies the identifier."}}</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:note>Checksum/syntax validation does not verify registration, assignment or edition applicability.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="contributor_roles" status="source_transcription">
+      <cat:value>[{"name": "Vale, Dorian", "source_category": "creator", "source_role": null, "role_label": "Creator (role not supplied)", "affiliation_as_supplied": "Museum of One", "source_url": "https://zenodo.org/records/24095953"}]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24095953</cat:source_url>
+      <cat:note>Creator and contributor roles are transcribed, not inferred from names or affiliations.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="research_programme:https://www.museumofone.art/relational-archival-investigation/" status="institutional_work_relationship">
+      <cat:value>{"title": "Relational Archival Investigation", "url": "https://www.museumofone.art/relational-archival-investigation/", "status": "Method in development", "source_url": "https://www.museumofone.art/relational-archival-investigation/", "reviewed": "2026-11-11", "relation": "Published application in Korean experimental art", "relation_label": "Published application in Korean experimental art"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/relational-archival-investigation/</cat:source_url>
+      <cat:note>Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="entity_link:dorian-vale:author" status="institutional_context_relationship">
+      <cat:value>{"id": "dorian-vale", "label": "Dorian Vale", "entity_type": "Person", "relation": "author", "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.", "variants": ["Vale, Dorian", "Tarique"], "evidence_scope": "exact_edition", "reviewed": "2026-11-11"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="entity_link:museum-of-one:publisher" status="institutional_context_relationship">
+      <cat:value>{"id": "museum-of-one", "label": "Museum of One", "entity_type": "Organization", "relation": "publisher", "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.", "variants": ["MuseumofOne", "MUSEUM OF ONE"], "evidence_scope": "exact_edition", "reviewed": "2026-11-11"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="controlled_subjects" status="editorial_description_control">
+      <cat:value>[{"id": "korean-art-history", "label": "Korean Art History", "uri": "https://archive.museumofone.art/vocabulary.html#korean-art-history", "url": "vocabulary.html#korean-art-history", "persistent_id": "urn:museum-of-one:vocabulary:korean-art-history", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["한국미술사"], "definition": "Research on the histories and documentation of Korean art.", "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.", "kind": "subject", "broader": [], "narrower": [], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "korean-experimental-art", "label": "Korean Experimental Art", "uri": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art", "url": "vocabulary.html#korean-experimental-art", "persistent_id": "urn:museum-of-one:vocabulary:korean-experimental-art", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "Research on Korean experimental artistic practices and their documentary records.", "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.", "kind": "subject", "broader": [], "narrower": [], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "art-archives", "label": "Art Archives", "uri": "https://archive.museumofone.art/vocabulary.html#art-archives", "url": "vocabulary.html#art-archives", "persistent_id": "urn:museum-of-one:vocabulary:art-archives", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "Archival records used to investigate art, its documentation and institutional description.", "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.", "kind": "subject", "broader": [], "narrower": [], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "relational-archival-investigation", "label": "Relational Archival Investigation", "uri": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation", "url": "vocabulary.html#relational-archival-investigation", "persistent_id": "urn:museum-of-one:vocabulary:relational-archival-investigation", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["RAI"], "definition": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.", "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.", "kind": "subject", "broader": [], "narrower": [], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}]</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Local preferred terms with definitions and synonyms. External alignment is scoped in the vocabulary register.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="genre_terms" status="editorial_description_control">
+      <cat:value>[{"id": "genre-working-paper", "label": "Working paper", "uri": "https://archive.museumofone.art/vocabulary.html#genre-working-paper", "url": "vocabulary.html#genre-working-paper", "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["Working papers"], "definition": "A research publication presented as a working or operational paper.", "scope_note": "Preserve source version and programme stage. This genre does not imply peer review or final publication status.", "kind": "genre", "broader": [], "narrower": [], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "type", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}]</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Local resource-genre classification. Digital file format is recorded separately.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="archival_context" status="editorial_description_control">
+      <cat:value>{"description_profile": "moo-description-policy-1.0", "catalogue_snapshot_date": null, "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.", "record_category": "Published library and repository material", "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.", "source_repository": {"name": "Zenodo", "record_url": "https://zenodo.org/records/24095953"}, "institutional_context_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "source_metadata_retrieved": "2026-11-10", "source_metadata_retrieval_status": "Documented in catalogue source provenance", "source_snapshot": "source/24095953.json", "source_filenames": ["Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf"], "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.", "custodial_history": {"status": "not_documented", "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."}, "original_order": {"status": "not_documented", "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."}, "arrangement": {"status": "local_editorial", "grouping": "Methodology", "statement": "A browsing grouping, not an original fonds or archival series."}, "responsible_service": {"name": "Museum of One", "service": "Museum of One Digital Archive Library", "website": "https://www.museumofone.art/", "email": "research@museumofone.art"}, "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.", "policy_url": "policies.html", "correction_email": "research@museumofone.art", "access_copy": {"role": "Local digital reading copy of the deposited file", "source_url": "https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content", "source_filename": "Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "local_path": "assets/documents/24095953.pdf", "verified_at": "2026-11-11", "source_checksum_match": true, "sha256": "69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60", "statement": "Access copy only; no ownership or physical custody transfer is implied."}}</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Provenance records what is documented and leaves unknown custody and original order explicit.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="description_history" status="editorial_description_control">
+      <cat:value>[{"event_id": "working-paper-accession-24095953", "date": "2026-11-11", "action": "Accessioned working paper and checksum-verified reading copy", "responsible_service": "Museum of One", "method": "Checked the publisher record, repository metadata and PDF checksum", "date_kind": "Local catalogue description event", "sources": ["https://zenodo.org/records/24095953", "https://www.museumofone.art/titles-dates-and-reconstructed-works/"]}, {"event_id": "rai-programme-reconciliation-2026-11-11", "date": "2026-11-11", "action": "Link the published RAI programme and its distinct outputs", "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.", "fields": ["research_programmes"], "responsible_service": "Museum of One Digital Archive Library", "method": "Review of the public methodology overview and working-paper series", "date_kind": "Local catalogue description event; not a publication or acquisition date", "sources": ["https://www.museumofone.art/relational-archival-investigation/", "https://www.museumofone.art/research-working-papers/", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"]}, {"event_id": "repository-metadata-reconciliation-24095953-2026-11-11", "date": "2026-11-11", "action": "Reconcile current repository metadata without changing the deposited edition", "note": "Transcribed the current Museum of One and HAL isDescribedBy links and creator ORCID from the public Zenodo API. The historic source snapshot and deposited PDF remain unchanged. A dated current snapshot preserves the metadata used for this correction; no new deposit or version was created.", "fields": ["creators", "related_identifiers", "relations", "source_modified", "provenance.metadata_refresh"], "responsible_service": "Museum of One Digital Archive Library", "method": "Compared public API metadata and file checksums with the original snapshot", "date_kind": "Local catalogue metadata review; not a publication or acquisition date", "sources": ["https://zenodo.org/records/24095953", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095953-2026-11-11.json", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"]}, {"event_id": "publication-author-publisher-context-24095953-2026-11-11", "date": "2026-11-11", "action": "Connect existing author and publisher authority records", "note": "Dorian Vale is the author and Museum of One the publisher. No subject artist, cited scholar, museum or archive is assigned a coauthor or institutional-affiliation role.", "fields": ["entity_links"], "responsible_service": "Museum of One Digital Archive Library", "method": "Reviewed public publication records and their matching edition DOI", "date_kind": "Local catalogue description event; not a publication or acquisition date", "sources": ["https://www.museumofone.art/titles-dates-and-reconstructed-works/", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"]}, {"event_id": "cross-repository-access-reconciliation-2026-11-11", "date": "2026-11-11", "action": "Link independently verified repository access records for the existing edition", "responsible_service": "Museum of One Digital Archive Library", "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition", "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date", "fields": ["relations", "field_assertions", "source_review", "provenance.repository_copy_review", "osf_copy"], "sources": ["https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json", "https://osf.io/zhnre/files/g9zru", "https://osf.io/download/g9zru/", "https://api.osf.io/v2/custom_file_metadata_records/g9zru/", "https://philarchive.org/rec/VALTDA-2", "https://www.academia.edu/180614856/Titles_Dates_and_Reconstructed_Works_Four_Documentary_Histories_of_Korean_Experimental_Art", "https://www.researchcatalogue.net/researches/5047700", "https://doi.org/10.22501/rc.5047700", "https://www.researchcatalogue.net/view/5047700/5047701/document", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json", "https://archive.org/details/titles-dates-and-reconstructed-works-working-paper-dorian-vale", "https://archive.org/download/titles-dates-and-reconstructed-works-working-paper-dorian-vale/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "https://archive.org/metadata/titles-dates-and-reconstructed-works-working-paper-dorian-vale", "https://hal.science/hal-05858731", "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&amp;fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&amp;rows=50&amp;wt=json", "https://works.hcommons.org/records/t9j11-4s168", "https://works.hcommons.org/api/records/t9j11-4s168", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json", "https://works.hcommons.org/api/records/t9j11-4s168/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content"], "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."}, {"event_id": "upstream-publication-alignment-2026-11-11", "date": "2026-11-11", "action": "Reconcile the existing repository record after publication metadata alignment", "responsible_service": "Museum of One Digital Archive Library", "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.", "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession", "fields": ["keywords", "source_description_html", "source_modified", "related_identifiers", "relations"], "sources": ["https://zenodo.org/api/records/24095953", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095953-2026-11-11T143158Z.json", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"], "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."}, {"event_id": "publisher-record-alignment-2026-11-11", "date": "2026-11-11", "action": "Verify the published work page after scholarly metadata and repository-link alignment", "responsible_service": "Museum of One Digital Archive Library", "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.", "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date", "fields": ["institutional_metadata", "provenance.institutional_metadata_review"], "sources": ["https://www.museumofone.art/titles-dates-and-reconstructed-works/", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"]}, {"responsible_service": "Museum of One", "method": "Automated file checksum and PDF inspection", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "access-copy-verification-2026-11-11", "date": "2026-11-11", "action": "Digital reading copy verified", "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.", "sources": ["https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content"]}]</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Catalogue description events; these are not work publication dates or acquisition dates.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="pirr_references" status="institutional_context_relationship">
+      <cat:value>[{"programme_key": "relational-archival-investigation", "programme_title": "Relational Archival Investigation", "programme_url": "https://www.museumofone.art/relational-archival-investigation/", "programme_stage": "Method in development", "registry_url": "research-registry.html#relational-archival-investigation", "identifiers": [], "relation": "Published application in Korean experimental art", "relation_note": "Published application in Korean experimental art", "source_url": "https://www.museumofone.art/relational-archival-investigation/"}]</cat:value>
+      <cat:source_url>https://www.museumofone.art/titles-dates-and-reconstructed-works/</cat:source_url>
+      <cat:note>PIRR project IDs and programme references identify research records, not publication versions or independent chapter deposits.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="relationship_assertions" status="typed_evidence_projection">
+      <cat:value>[{"id": "urn:museum-of-one:assertion:d3b7df51e8518a828bcc34e38e47d1890929e8b54f29300355dbb6b1860c1142", "subject": "https://doi.org/10.5281/zenodo.24095953", "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by", "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "precision": "page"}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."}, {"id": "urn:museum-of-one:assertion:9f1db16e64fdf14fc4204f7172c7ee9701db3b21db3a9d0148155aa5fceea57b", "subject": "https://doi.org/10.5281/zenodo.24095953", "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by", "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "precision": "page"}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."}, {"id": "urn:museum-of-one:assertion:2c69c2429a9d5e85ce7bf29299d6d20cd17f68837ee7a3e383069a8e29d03f2e", "subject": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "predicate": "https://archive.museumofone.art/metadata/relations.json#describes", "object": "https://doi.org/10.5281/zenodo.24095953", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "source_location": {"kind": "metadata_field", "field": "linked_zenodo_dois", "values": ["10.5281/zenodo.24095953"]}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."}]</cat:value>
+      <cat:note>Stable, typed assertions retain source scope and explicit unknown review metadata.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="relations" status="source_qualified_bibliographic_context">
+      <cat:value>[{"identifier": "10.5281/zenodo.24088563", "relation": "cites", "resource_type": "publication-workingpaper", "scheme": "doi", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "10.5281/zenodo.24088574", "relation": "cites", "resource_type": "publication-technicalnote", "scheme": "doi", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "10.5281/zenodo.24088573", "relation": "cites", "resource_type": "publication-technicalnote", "scheme": "doi", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "https://www.museumofone.art/titles-dates-and-reconstructed-works/", "relation": "isDescribedBy", "resource_type": "publication-other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "https://hal.science/hal-05858731", "relation": "isDescribedBy", "resource_type": "publication-other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "https://osf.io/zhnre/files/g9zru", "relation": "isIdenticalTo", "resource_type": "publication-workingpaper", "scheme": "url", "source_url": "https://zenodo.org/api/records/24095953", "evidence_scope": "exact_edition", "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 309812 bytes; SHA-256 69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work.", "verification_source_url": "https://osf.io/download/g9zru/"}, {"identifier": "https://philarchive.org/rec/VALTDA-2", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24095953", "note": "Existing working-paper record; metadata updated without changing the deposited file. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity.", "verification_source_url": "https://philarchive.org/rec/VALTDA-2"}, {"identifier": "https://archive.museumofone.art/items/24095953.html", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "https://www.museumofone.art/institutional-archival-investigations/", "relation": "isReferencedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24095953"}, {"identifier": "https://www.academia.edu/180614856/Titles_Dates_and_Reconstructed_Works_Four_Documentary_Histories_of_Korean_Experimental_Art", "relation": "isDescribedBy", "resource_type": "publication-other", "scheme": "url", "source_url": "https://www.academia.edu/180614856/Titles_Dates_and_Reconstructed_Works_Four_Documentary_Histories_of_Korean_Experimental_Art", "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."}, {"identifier": "10.22501/rc.5047700", "relation": "isDescribedBy", "resource_type": "publication-other", "scheme": "doi", "source_url": "https://www.researchcatalogue.net/researches/5047700", "note": "Active DOI of the published Research Catalogue exposition describing this paper and providing the verified current PDF. The platform publication date, 11 November 2026, is distinct from the 10 November 2026 canonical PDF edition date."}, {"identifier": "https://www.researchcatalogue.net/view/5047700/5047701/document", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://www.researchcatalogue.net/view/5047700/5047701/document", "evidence_scope": "exact_edition", "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 309812 bytes; SHA-256 69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."}, {"identifier": "https://archive.org/download/titles-dates-and-reconstructed-works-working-paper-dorian-vale/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://archive.org/download/titles-dates-and-reconstructed-works-working-paper-dorian-vale/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "evidence_scope": "exact_edition", "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 309812 bytes; SHA-256 69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60."}, {"identifier": "https://archive.org/details/titles-dates-and-reconstructed-works-working-paper-dorian-vale", "relation": "isDescribedBy", "resource_type": "publication-other", "scheme": "url", "source_url": "https://archive.org/metadata/titles-dates-and-reconstructed-works-working-paper-dorian-vale", "note": "Public Internet Archive bibliographic item and file listing. File identity is independently established by the separately linked, checksum-verified PDF."}, {"identifier": "https://works.hcommons.org/records/t9j11-4s168", "relation": "isDescribedBy", "resource_type": "publication-other", "scheme": "url", "source_url": "https://works.hcommons.org/api/records/t9j11-4s168", "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."}, {"identifier": "https://works.hcommons.org/api/records/t9j11-4s168/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://works.hcommons.org/api/records/t9j11-4s168/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content", "evidence_scope": "exact_edition", "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 309812 bytes; SHA-256 69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60. No new record DOI or file version is implied."}]</cat:value>
+      <cat:source_url>https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json</cat:source_url>
+      <cat:note>Source-derived related identifiers and independently verified contextual relationships remain distinct. OSF is linked as an exact-edition access copy after a public download and byte-for-byte comparison with the preserved canonical PDF. This does not assign the OSF collection DOI or project-wide licence to the individual work.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="reading_copy" status="derived_file_inspection">
+      <cat:value>{"id": "24095953", "title": "Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art", "accession": "MOO-CAT-021", "pdf_url": "../assets/documents/24095953.pdf", "source_url": "https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content", "zenodo_url": "https://zenodo.org/records/24095953", "source_filename": "Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf", "checksum": "md5:20f2bad01e189225dc0c9cba9df093e9", "sha256": "69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60", "bytes": 309812, "page_count": 16, "verified_at": "2026-11-11", "checksum_match": true, "rights": {"label": "In Copyright. © 2026 Dorian Vale · Museum of One.", "url": "https://rightsstatements.org/vocab/InC/1.0/"}, "role": "Local reading copy; original repository file retained unchanged"}</cat:value>
+      <cat:source_url>https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content</cat:source_url>
+      <cat:note>Byte-identical local access copy. Source MD5 was recomputed and matched; SHA-256 and page count were measured from the downloaded PDF. This is not a preservation-deposit claim.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="page_count" status="derived_file_inspection">
+      <cat:value>16</cat:value>
+      <cat:source_url>https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content</cat:source_url>
+      <cat:note>Total PDF file pages measured from the deposited file, including cover and unnumbered pages. Not a claim about printed pagination.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="osf_copy" status="derived_file_inspection">
+      <cat:value>{"archive_id": "24095953", "edition_doi": "10.5281/zenodo.24095953", "osf_file_id": "6af2814cb8b4a12059b8c407", "osf_guid": "g9zru", "osf_url": "https://osf.io/zhnre/files/g9zru", "osf_download_url": "https://osf.io/download/g9zru/", "osf_version": 1, "sha256": "69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60", "bytes": 309812, "verified_at": "2026-11-11T13:29:44.537816+00:00", "public_project": "zhnre"}</cat:value>
+      <cat:source_url>https://api.osf.io/v2/files/6af2814cb8b4a12059b8c407/</cat:source_url>
+      <cat:note>Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant.</cat:note>
+      <cat:reviewed>2026-11-11T13:29:44.537816+00:00</cat:reviewed>
+    </cat:assertion>
+  </cat:assertions>
+</cat:record>

@@ -5,9 +5,9 @@
   <dcterms:publisher cat:origin="institutional_context">Museum of One</dcterms:publisher>
   <dcterms:issued cat:origin="repository_publication_date">2026-04</dcterms:issued>
   <cat:repositoryRecordCreated cat:origin="repository_record_creation">2026-04-28T19:07:18.070464+00:00</cat:repositoryRecordCreated>
-  <cat:repositoryRecordModified cat:origin="repository_record_modification">2026-10-15T14:32:18.509095+00:00</cat:repositoryRecordModified>
-  <cat:recordModified cat:origin="local_catalogue_lifecycle">2026-11-05</cat:recordModified>
-  <cat:sourceReviewDate cat:origin="catalogue_source_review">2026-11-04</cat:sourceReviewDate>
+  <cat:repositoryRecordModified cat:origin="repository_record_modification">2026-11-13T16:28:56.162568+00:00</cat:repositoryRecordModified>
+  <cat:recordModified cat:origin="local_catalogue_lifecycle">2026-11-13</cat:recordModified>
+  <cat:sourceReviewDate cat:origin="catalogue_source_review">2026-11-13</cat:sourceReviewDate>
   <dcterms:identifier cat:origin="repository_version">https://doi.org/10.5281/zenodo.19864099</dcterms:identifier>
   <dcterms:identifier cat:origin="local_catalogue">MOO-CAT-001</dcterms:identifier>
   <cat:titleLevelISBN cat:origin="source_reported_title_identifier_format_unresolved">978-1-06-982030-3</cat:titleLevelISBN>
@@ -16,6 +16,7 @@
   <dcterms:hasFormat cat:origin="sha256_verified_exact_edition_access_copy">https://osf.io/zhnre/files/2abjp</dcterms:hasFormat>
   <dcterms:isVersionOf cat:origin="repository_version_family">https://doi.org/10.5281/zenodo.17058411</dcterms:isVersionOf>
   <dcterms:type cat:origin="catalogue_resource_type">Book</dcterms:type>
+  <dcterms:language cat:origin="repository_metadata">en</dcterms:language>
   <dcterms:description cat:origin="editorial_summary">Collected foundational writings introducing Post-Interpretive Criticism through doctrines, theoretical propositions, and applications concerned with restraint, presence, and witnessing.</dcterms:description>
   <dcterms:subject cat:origin="editorial_local_vocabulary">Post-Interpretive Criticism</dcterms:subject>
   <dcterms:subject cat:origin="editorial_local_vocabulary">Aesthetics</dcterms:subject>
@@ -148,102 +149,97 @@
       <cat:value>Post-Interpretive Criticism: Volume I - The Foundational Essays</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Local display title; the deposited title is retained separately.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="source_title" status="source_transcription">
       <cat:value>Post-Interpretive Criticism: Volume I - The Foundational Essays</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="doi" status="source_transcription">
       <cat:value>10.5281/zenodo.19864099</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="date" status="source_transcription">
       <cat:value>2026-04</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="version" status="source_transcription">
       <cat:value>Repository release v5 (source description)</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="conceptdoi" status="source_transcription">
       <cat:value>10.5281/zenodo.17058411</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="creators" status="source_transcription">
       <cat:value>[{"name": "Vale, Dorian", "affiliation": "MuseumofOne", "orcid": "0009-0004-7737-5094"}]</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="keywords" status="source_transcription">
       <cat:value>["Post-Interpretive Criticism", "Stillmark Theory", "Absential Aesthetics", "Witness Aesthetics", "Hauntmark Theory", "Presence-Based Criticism", "Custodianship of Art", "Art as Ontology", "Restraint in front of art", "Moral proximity", "Interpretive silence", "Erasure as ethics", "Temporal scarcity", "Silence as method", "Ontology of beauty", "Aesthetic mercy", "Language as violence", "Art encounter ethics", "Epistemology of witness", "Philosophy of Art", "Aesthetics", "Art Theory", "Contemporary Aesthetics", "Phenomenology and Art", "Ethics in Art Criticism", "Interpretation and Meaning", "Criticism and Reception Theory", "Epistemology of Art", "Visual Culture Studies", "Dorian Vale", "Founder of Post-Interpretive Criticism", "Post-Aesthetic Critic", "Independent Philosopher of Art", "Museum of One", "Art Writer and Theorist", "Aesthetic Philosopher", "Custodian of Witness Aesthetics", "The Doctrine of Post-Interpretive Criticism", "The Custodian's Oath", "The Canon of Witnesses", "Art as Truth", "Art as Presence", "The Viewer as Evidence", "Interpretation vs. Witnessing", "Language as Custody", "Erasure as Afterlife", "Museum of One Manifesto", "Post-Interpretive Lexicon", "Alternative art criticism", "New art criticism movement", "Ethical art theory", "Criticism beyond interpretation", "Quiet philosophy of art", "Radical art restraint", "Witness over interpretation", "Interpretive Restraint", "Aesthetics of Mercy", "Art Criticism Ethics", "Museum Of One", "https://www.museumofone.art/", "https://hcommons.org/members/dorianvale/", "https://philpeople.org/profiles/dorian-vale", "https://osf.io/xa5jw/", "https://independent.academia.edu/DorianVale", "https://figshare.com/authors/Dorian_Vale/22186984", "osf.io/zhnre", "https://doi.org/10.5281/zenodo.17112807", "https://doi.org/10.17605/OSF.IO/KVE9Y", "https://archive.org/details/osf-registrations-kve9y-v1", "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5443334", "http://dx.doi.org/10.2139/ssrn.5443334", "Part of the Post-Interpretive Criticism movement (Q136308909), published by Museum of One (Q136308879), authored by Dorian Vale (Q136308916).", "Q136308909", "Q136308879", "Q136308916", "https://zenodo.org/communities/post-interpretive-criticism", "https://www.semanticscholar.org/author/Dorian-Vale/2380743266", "https://scholar.google.com/citations?hl=en&amp;authuser=1&amp;user=15tvhjAAAAAJ", "Q136530009"]</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="license" status="source_transcription">
       <cat:value>{"label": "Creative Commons Attribution 4.0 International (CC BY 4.0)", "url": "https://creativecommons.org/licenses/by/4.0/"}</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="files" status="source_transcription">
       <cat:value>[{"name": "post-interprative-criticism-volume-i-STANDARD.pdf", "url": "https://zenodo.org/api/records/19864099/files/post-interprative-criticism-volume-i-STANDARD.pdf/content", "size": 1044796, "size_label": "1020 KB", "checksum": "md5:2cbd120db1c6358cb65702d5090d042a", "mimetype": "application/pdf"}]</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="source_created" status="source_transcription">
       <cat:value>2026-04-28T19:07:18.070464+00:00</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
-    </cat:assertion>
-    <cat:assertion field="source_modified" status="source_transcription">
-      <cat:value>2026-10-15T14:32:18.509095+00:00</cat:value>
-      <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="record_modified" status="derived_from_description_history">
-      <cat:value>2026-11-05</cat:value>
+      <cat:value>2026-11-13</cat:value>
       <cat:note>Latest documented local description event; not a publication, repository or source-review date.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="source_review" status="catalogue_source_review">
-      <cat:value>2026-11-04</cat:value>
+      <cat:value>2026-11-13</cat:value>
       <cat:note>Review of descriptive sources; not the creation or modification date of the work or repository record.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="author" status="institutional_context">
       <cat:value>Dorian Vale</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Institutional responsibility statement; original repository creator roles remain separate.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="publisher" status="institutional_context">
       <cat:value>Museum of One</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Institutional responsibility statement; original repository creator roles remain separate.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="first_edition" status="institutional_context">
       <cat:value>First published by Museum of One in 2025; first edition (source bibliographic clarification).</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Consult the linked edition record; a repository version is not a new book edition.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="isbn" status="institutional_context">
       <cat:value>978-1-06-982030-3</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Consult the linked edition record; a repository version is not a new book edition.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="orcid" status="source_linked_identifier">
       <cat:value>0009-0004-7737-5094</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="orcid_authority" status="public_orcid_profile_inspected">
       <cat:value>{"scheme": "ORCID", "value": "0009-0004-7737-5094", "url": "https://orcid.org/0009-0004-7737-5094", "status": "public_orcid_profile_inspected", "evidence_urls": ["https://www.museumofone.art/archives-scholarly-infrastructure/", "https://eprints.rclis.org/47182/", "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"], "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.", "reviewed": "2026-11-04", "evidence_receipt": "data/source/authority-review-2026-11-04.json"}</cat:value>
@@ -255,102 +251,102 @@
       <cat:value>Collected foundational writings introducing Post-Interpretive Criticism through doctrines, theoretical propositions, and applications concerned with restraint, presence, and witnessing.</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Catalogue-editor summary based on the linked work; not an original publisher abstract.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="subjects" status="editorial_enrichment">
       <cat:value>["Post-Interpretive Criticism", "Aesthetics", "Art criticism", "Foundational writings"]</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Local discovery terms; no controlled-vocabulary assignment is claimed.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="collection" status="editorial_grouping">
       <cat:value>Books &amp; volumes</cat:value>
       <cat:note>A local browsing collection, not an original repository collection.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="corroboration" status="catalogue_review_note">
       <cat:value>Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="discrepancies" status="catalogue_review_note">
       <cat:value>["The source describes a title-page variant, “Post–Interprative Criticism: Volume I,” alongside the current publisher citation title. The deposited PDF is unchanged.", "The source states first publication in 2025, first edition; April 2026 identifies repository release v5 rather than a new book edition. The ISBN is retained as printed; an agency assignment has not been independently verified."]</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="alternate_titles" status="source_qualified_title_variants">
       <cat:value>[{"title": "The Foundational Essays", "kind": "institutional_web_record_title", "source_url": "https://www.museumofone.art/publication-foundational-essays/"}, {"title": "Post–Interprative Criticism: Volume I", "kind": "title_page_variant_reported_by_repository", "source_url": "https://zenodo.org/records/19864099"}, {"title": "Foundational Essays (Collected Doctrines, Treaties, Theories, and Application)", "kind": "title_page_subtitle_reported_by_repository", "source_url": "https://zenodo.org/records/19864099"}]</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Each variant retains its own source and scope; a web page title is not a title-page transcription.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="date_precision" status="derived_from_source">
       <cat:value>month</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Precision reported exactly as supplied; missing month or day is not filled.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="medium" status="derived_from_source">
       <cat:value>Digital document</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="digital_formats" status="derived_from_source">
       <cat:value>["application/pdf"]</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="extent" status="derived_from_source">
       <cat:value>1 digital file; 1044796 bytes</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="digital_extent" status="derived_from_source">
       <cat:value>{"file_count": 1, "total_bytes": 1044796, "formats": ["application/pdf"], "checksums": [{"filename": "post-interprative-criticism-volume-i-STANDARD.pdf", "algorithm": "md5", "value": "2cbd120db1c6358cb65702d5090d042a", "syntax_valid": true, "verification": "source_checksum_transcription; bytes not independently recomputed"}], "source_url": "https://zenodo.org/records/19864099", "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."}</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="identifier_validation" status="local_syntax_validation">
       <cat:value>{"orcid": {"source_value": "0009-0004-7737-5094", "checksum_valid": true, "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."}, "isbn": [{"source_value": "978-1-06-982030-3", "normalized": "9781069820303", "checksum_valid": true, "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.", "scope": "title_level_book_identifier; format applicability follows edition source", "source_url": "https://zenodo.org/records/19864099"}], "doi": {"source_value": "10.5281/zenodo.19864099", "syntax_valid": true, "note": "Syntax check only; repository snapshot supplies the identifier."}}</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Checksum/syntax validation does not verify registration, assignment or edition applicability.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="contributor_roles" status="source_transcription">
       <cat:value>[{"name": "Vale, Dorian", "source_category": "creator", "source_role": null, "role_label": "Creator (role not supplied)", "affiliation_as_supplied": "MuseumofOne", "source_url": "https://zenodo.org/records/19864099"}, {"name": "Museum Of One", "source_category": "contributor", "source_role": "HostingInstitution", "role_label": "HostingInstitution", "affiliation_as_supplied": "https://www.museumofone.art/", "source_url": "https://zenodo.org/records/19864099"}]</cat:value>
       <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
       <cat:note>Creator and contributor roles are transcribed, not inferred from names or affiliations.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="authority_links" status="source_qualified_external_context">
       <cat:value>[{"title": "E-LIS repository record", "url": "https://eprints.rclis.org/47182/", "kind": "repository_record", "status": "verified_record", "evidence": "Title, Vale, Dorian, year 2025 and DOI 10.5281/zenodo.17069115 observed. E-LIS labels item Unpublished / In collection while file label says Published version; retain discrepancy. File is deposited by author, not an independent review.", "identifier": "http://hdl.handle.net/10760/47182", "note": "Do not transfer E-LIS licence to a different Zenodo edition.", "scope": "Bibliographic context; inspect source for edition applicability", "source_url": "https://www.museumofone.art/post-interpretive-criticism-volume-i-foundational-essays/"}, {"title": "BiblioBoard catalogue access", "url": "https://library.biblioboard.com/content/f8192c42-14a5-4c79-8b38-c16c078f5331", "kind": "catalogue_access", "status": "institutional_link_access_restricted", "note": "Institution verifies title; record format, edition and ISBN not inspectable. Landing page only loaded generic shell.", "scope": "Bibliographic context; inspect source for edition applicability", "source_url": "https://www.museumofone.art/post-interpretive-criticism-volume-i-foundational-essays/"}]</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>External records have separate status and edition scope; links are not endorsements or equivalence assertions.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="research_programme:https://www.museumofone.art/research-intellectual-history/" status="institutional_work_relationship">
       <cat:value>{"title": "Intellectual History and Conceptual Development", "url": "https://www.museumofone.art/research-intellectual-history/", "status": "Continuing research", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "relation": "Earlier foundation examined by this programme.", "relation_label": "Earlier foundation examined by this programme."}</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="research_programme:https://www.museumofone.art/research-methods/" status="institutional_work_relationship">
       <cat:value>{"title": "Phenomenological Methods and Diagnostic Reading", "url": "https://www.museumofone.art/research-methods/", "status": "Continuing research", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "relation": "Earlier theoretical foundation for methodological investigation.", "relation_label": "Earlier theoretical foundation for methodological investigation."}</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.</cat:note>
-      <cat:reviewed>2026-11-04</cat:reviewed>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="entity_link:dorian-vale:author" status="institutional_context_relationship">
-      <cat:value>{"id": "dorian-vale", "label": "Dorian Vale", "entity_type": "Person", "relation": "author", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "note": "The matching institutional publication record credits Dorian Vale as author.", "variants": ["Vale, Dorian"], "evidence_scope": "work"}</cat:value>
+      <cat:value>{"id": "dorian-vale", "label": "Dorian Vale", "entity_type": "Person", "relation": "author", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "note": "The matching institutional publication record credits Dorian Vale as author.", "variants": ["Vale, Dorian", "Tarique"], "evidence_scope": "work", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/publication-foundational-essays/", "precision": "named occurrence", "text_quote": "Dorian Vale"}, "reviewed": "2026-11-05"}</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
     </cat:assertion>
     <cat:assertion field="entity_link:museum-of-one:publisher" status="institutional_context_relationship">
-      <cat:value>{"id": "museum-of-one", "label": "Museum of One", "entity_type": "Organization", "relation": "publisher", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.", "variants": ["MuseumofOne", "MUSEUM OF ONE"], "evidence_scope": "work"}</cat:value>
+      <cat:value>{"id": "museum-of-one", "label": "Museum of One", "entity_type": "Organization", "relation": "publisher", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.", "variants": ["MuseumofOne", "MUSEUM OF ONE"], "evidence_scope": "work", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/publication-foundational-essays/", "precision": "named occurrence", "text_quote": "Museum of One"}, "reviewed": "2026-11-05"}</cat:value>
       <cat:source_url>https://www.museumofone.art/publication-foundational-essays/</cat:source_url>
       <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
     </cat:assertion>
@@ -360,12 +356,12 @@
       <cat:note>Analytic descriptions were checked against headings and pagination in the deposited PDF. Component records do not have independent deposits or DOIs.</cat:note>
     </cat:assertion>
     <cat:assertion field="controlled_subjects" status="editorial_description_control">
-      <cat:value>[{"id": "post-interpretive-criticism", "label": "Post-Interpretive Criticism", "uri": "https://archive.museumofone.art/vocabulary.html#post-interpretive-criticism", "url": "vocabulary.html#post-interpretive-criticism", "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 4, "alternative_labels": ["PIC", "Post Interpretive Criticism"], "definition": "The critical framework named and developed in the Museum of One publications.", "scope_note": "Local named intellectual framework. Used for records explicitly concerned with it; no Getty, Library of Congress, or other external equivalence is asserted.", "kind": "local-framework-concept", "broader": [], "narrower": [], "related": ["custodianship", "ethics-of-witnessing", "foundational-writings", "moral-proximity"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-04"}}, {"id": "aesthetics", "label": "Aesthetics", "uri": "https://archive.museumofone.art/vocabulary.html#aesthetics", "url": "vocabulary.html#aesthetics", "persistent_id": "urn:museum-of-one:vocabulary:aesthetics", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 4, "alternative_labels": [], "definition": "Philosophical inquiry into art, perception, and aesthetic experience.", "scope_note": "Used as a broad disciplinary access term; no external vocabulary equivalence is asserted.", "kind": "subject", "broader": [], "narrower": ["aesthetic-theory"], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-04"}}, {"id": "art-criticism", "label": "Art criticism", "uri": "https://archive.museumofone.art/vocabulary.html#art-criticism", "url": "vocabulary.html#art-criticism", "persistent_id": "urn:museum-of-one:vocabulary:art-criticism", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 4, "alternative_labels": ["Art Criticism"], "definition": "Critical examination and discussion of artworks and encounters with art.", "scope_note": "Use for publications addressing criticism as a practice, method, or ethical responsibility.", "kind": "subject", "broader": [], "narrower": [], "related": ["art-writing", "interpretation"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-04"}}, {"id": "foundational-writings", "label": "Foundational writings", "uri": "https://archive.museumofone.art/vocabulary.html#foundational-writings", "url": "vocabulary.html#foundational-writings", "persistent_id": "urn:museum-of-one:vocabulary:foundational-writings", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 4, "alternative_labels": [], "definition": "Writings presented within the corpus as introducing its foundational propositions.", "scope_note": "Local editorial grouping for discovery; does not confer institutional canonisation or external recognition.", "kind": "subject", "broader": [], "narrower": [], "related": ["post-interpretive-criticism"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-04"}}]</cat:value>
+      <cat:value>[{"id": "post-interpretive-criticism", "label": "Post-Interpretive Criticism", "uri": "https://archive.museumofone.art/vocabulary.html#post-interpretive-criticism", "url": "vocabulary.html#post-interpretive-criticism", "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["PIC", "Post Interpretive Criticism"], "definition": "The critical framework named and developed in the Museum of One publications.", "scope_note": "Local named intellectual framework. Used for records explicitly concerned with it; no Getty, Library of Congress, or other external equivalence is asserted.", "kind": "local-framework-concept", "broader": [], "narrower": [], "related": ["custodianship", "ethics-of-witnessing", "foundational-writings", "moral-proximity"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "aesthetics", "label": "Aesthetics", "uri": "https://archive.museumofone.art/vocabulary.html#aesthetics", "url": "vocabulary.html#aesthetics", "persistent_id": "urn:museum-of-one:vocabulary:aesthetics", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "Philosophical inquiry into art, perception, and aesthetic experience.", "scope_note": "Used as a broad disciplinary access term; no external vocabulary equivalence is asserted.", "kind": "subject", "broader": [], "narrower": ["aesthetic-theory"], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "art-criticism", "label": "Art criticism", "uri": "https://archive.museumofone.art/vocabulary.html#art-criticism", "url": "vocabulary.html#art-criticism", "persistent_id": "urn:museum-of-one:vocabulary:art-criticism", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["Art Criticism"], "definition": "Critical examination and discussion of artworks and encounters with art.", "scope_note": "Use for publications addressing criticism as a practice, method, or ethical responsibility.", "kind": "subject", "broader": [], "narrower": [], "related": ["art-writing", "interpretation"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "foundational-writings", "label": "Foundational writings", "uri": "https://archive.museumofone.art/vocabulary.html#foundational-writings", "url": "vocabulary.html#foundational-writings", "persistent_id": "urn:museum-of-one:vocabulary:foundational-writings", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "Writings presented within the corpus as introducing its foundational propositions.", "scope_note": "Local editorial grouping for discovery; does not confer institutional canonisation or external recognition.", "kind": "subject", "broader": [], "narrower": [], "related": ["post-interpretive-criticism"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}]</cat:value>
       <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
       <cat:note>Local preferred terms with definitions and synonyms. External alignment is scoped in the vocabulary register.</cat:note>
     </cat:assertion>
     <cat:assertion field="genre_terms" status="editorial_description_control">
-      <cat:value>[{"id": "genre-book", "label": "Book", "uri": "https://archive.museumofone.art/vocabulary.html#genre-book", "url": "vocabulary.html#genre-book", "persistent_id": "urn:museum-of-one:vocabulary:genre-book", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 4, "alternative_labels": ["Books", "Digital book"], "definition": "Book-length publication represented by a deposited digital edition.", "scope_note": "Describes publication genre. The local PDF is not being described as a physical bound volume.", "kind": "genre", "broader": [], "narrower": [], "related": [], "mapping_status": "verified_mapping", "external_mappings": [{"vocabulary": "Getty Art &amp; Architecture Thesaurus", "label": "books", "uri": "http://vocab.getty.edu/aat/300028051", "source_url": "https://vocab.getty.edu/page/aat/300028051", "relation": "relatedMatch", "status": "verified", "verified_on": "2026-11-04", "note": "Getty’s concept concerns bound physical volumes. It is a related form reference for this digital-publication genre, not an exact equivalence or physical-holdings assertion."}], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "type", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-04"}}]</cat:value>
+      <cat:value>[{"id": "genre-book", "label": "Book", "uri": "https://archive.museumofone.art/vocabulary.html#genre-book", "url": "vocabulary.html#genre-book", "persistent_id": "urn:museum-of-one:vocabulary:genre-book", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["Books", "Digital book"], "definition": "Book-length publication represented by a deposited digital edition.", "scope_note": "Describes publication genre. The local PDF is not being described as a physical bound volume.", "kind": "genre", "broader": [], "narrower": [], "related": [], "mapping_status": "verified_mapping", "external_mappings": [{"vocabulary": "Getty Art &amp; Architecture Thesaurus", "label": "books", "uri": "http://vocab.getty.edu/aat/300028051", "source_url": "https://vocab.getty.edu/page/aat/300028051", "relation": "relatedMatch", "status": "verified", "verified_on": "2026-11-04", "note": "Getty’s concept concerns bound physical volumes. It is a related form reference for this digital-publication genre, not an exact equivalence or physical-holdings assertion."}], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "type", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}]</cat:value>
       <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
       <cat:note>Local resource-genre classification. Digital file format is recorded separately.</cat:note>
     </cat:assertion>
@@ -375,7 +371,7 @@
       <cat:note>Provenance records what is documented and leaves unknown custody and original order explicit.</cat:note>
     </cat:assertion>
     <cat:assertion field="description_history" status="editorial_description_control">
-      <cat:value>[{"event_id": "search-description-2026-11-05", "date": "2026-11-05", "action": "Crawler-facing source description and citation access revised", "responsible_service": "Museum of One", "method": "Source-based metadata implementation and automated validation", "date_kind": "Catalogue description event; not a publication or repository modification date", "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.", "sources": ["https://zenodo.org/records/19864099"]}, {"responsible_service": "Museum of One", "method": "Source-based automated description assistance", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "public-source-description-2026-11-04", "date": "2026-11-04", "action": "Source-based catalogue description", "note": "Local description assembled from the identified public repository record and available institutional work record. Source metadata remains separately identifiable.", "sources": ["https://zenodo.org/records/19864099", "https://www.museumofone.art/publication-foundational-essays/"]}, {"responsible_service": "Museum of One", "method": "Source-based automated description assistance", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "qualified-description-2026-11-04", "date": "2026-11-04", "action": "Qualified descriptive enrichment", "note": "Local editorial description, arrangement and source-qualified bibliographic context recorded alongside source metadata. Unknown or disputed values remain qualified.", "fields": ["summary", "subjects", "collection", "short_title", "accession"], "sources": ["https://zenodo.org/records/19864099", "https://www.museumofone.art/publication-foundational-essays/"]}, {"responsible_service": "Museum of One", "method": "Automated file checksum and PDF inspection", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "access-copy-verification-2026-11-04", "date": "2026-11-04", "action": "Digital reading copy verified", "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.", "sources": ["https://zenodo.org/api/records/19864099/files/post-interprative-criticism-volume-i-STANDARD.pdf/content"]}, {"responsible_service": "Museum of One", "method": "Source-based automated description assistance", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "description-policy-1.0-2026-11-04", "date": "2026-11-04", "action": "Description policy and provenance context adopted", "note": "Responsible service, source repository, local access-copy role, unknown custody and original order, correction route and dated description history made explicit under moo-description-policy-1.0.", "sources": ["policies.html"]}, {"event_id": "metadata-profile-3.0-2026-11-04", "date": "2026-11-04", "action": "Unify graph identities and qualify exported relationships and citations", "note": "Local graph projection now uses one contextual identity per entity, distinguishes work-level institutional matches from selected-edition links, retains title-level ISBN uncertainty, and derives citations from the source title. Typed relation assertions and a versioned validation profile are introduced. No publication date, original source snapshot or PDF changed.", "fields": ["metadata_profile", "relationship_assertions", "identity", "institutional_match_scope", "citation_projection"], "responsible_service": "Museum of One Digital Archive Library", "method": "Source-based metadata implementation and regression validation", "date_kind": "Catalogue description event; not a publication, source review or acquisition date", "sources": ["metadata/metadata-profile.json"]}, {"event_id": "orcid-public-profile-review-2026-11-04", "date": "2026-11-04", "action": "Record inspected public ORCID profile evidence", "note": "The official ORCID public person API returned the credited name Dorian Vale and the Museum of One website. This confirms a matching public profile, not independently verified biographical or affiliation claims. Original creator arrays and source snapshots are unchanged.", "fields": ["orcid_authority"], "responsible_service": "Museum of One Digital Archive Library", "method": "Read-only official public API inspection", "date_kind": "Local authority review and catalogue description event; not a publication or original creation date", "sources": ["https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"]}, {"event_id": "osf-exact-edition-access-2026-11-05", "date": "2026-11-05", "action": "Link byte-verified OSF access copies of selected editions", "note": "Each OSF PDF was retrieved anonymously and matched by SHA-256 and byte count against the selected archive reading copy. Earlier OSF editions remain separate. DOI, publication dates, original PDFs and rights notices are unchanged; no private OSF material is included.", "fields": ["osf_copy", "encoding", "access_links"], "responsible_service": "Museum of One Digital Archive Library", "method": "Edition DOI reconciliation and anonymous file hash verification", "date_kind": "Catalogue description event; not a publication or acquisition date", "sources": ["metadata/osf-editions.json"]}]</cat:value>
+      <cat:value>[{"event_id": "search-description-2026-11-05", "date": "2026-11-05", "action": "Crawler-facing source description and citation access revised", "responsible_service": "Museum of One", "method": "Source-based metadata implementation and automated validation", "date_kind": "Catalogue description event; not a publication or repository modification date", "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.", "sources": ["https://zenodo.org/records/19864099"]}, {"responsible_service": "Museum of One", "method": "Source-based automated description assistance", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "public-source-description-2026-11-04", "date": "2026-11-04", "action": "Source-based catalogue description", "note": "Local description assembled from the identified public repository record and available institutional work record. Source metadata remains separately identifiable.", "sources": ["https://zenodo.org/records/19864099", "https://www.museumofone.art/publication-foundational-essays/"]}, {"responsible_service": "Museum of One", "method": "Source-based automated description assistance", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "qualified-description-2026-11-04", "date": "2026-11-04", "action": "Qualified descriptive enrichment", "note": "Local editorial description, arrangement and source-qualified bibliographic context recorded alongside source metadata. Unknown or disputed values remain qualified.", "fields": ["summary", "subjects", "collection", "short_title", "accession"], "sources": ["https://zenodo.org/records/19864099", "https://www.museumofone.art/publication-foundational-essays/"]}, {"responsible_service": "Museum of One", "method": "Automated file checksum and PDF inspection", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "access-copy-verification-2026-11-04", "date": "2026-11-04", "action": "Digital reading copy verified", "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.", "sources": ["https://zenodo.org/api/records/19864099/files/post-interprative-criticism-volume-i-STANDARD.pdf/content"]}, {"responsible_service": "Museum of One", "method": "Source-based automated description assistance", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "description-policy-1.0-2026-11-04", "date": "2026-11-04", "action": "Description policy and provenance context adopted", "note": "Responsible service, source repository, local access-copy role, unknown custody and original order, correction route and dated description history made explicit under moo-description-policy-1.0.", "sources": ["policies.html"]}, {"event_id": "metadata-profile-3.0-2026-11-04", "date": "2026-11-04", "action": "Unify graph identities and qualify exported relationships and citations", "note": "Local graph projection now uses one contextual identity per entity, distinguishes work-level institutional matches from selected-edition links, retains title-level ISBN uncertainty, and derives citations from the source title. Typed relation assertions and a versioned validation profile are introduced. No publication date, original source snapshot or PDF changed.", "fields": ["metadata_profile", "relationship_assertions", "identity", "institutional_match_scope", "citation_projection"], "responsible_service": "Museum of One Digital Archive Library", "method": "Source-based metadata implementation and regression validation", "date_kind": "Catalogue description event; not a publication, source review or acquisition date", "sources": ["metadata/metadata-profile.json"]}, {"event_id": "orcid-public-profile-review-2026-11-04", "date": "2026-11-04", "action": "Record inspected public ORCID profile evidence", "note": "The official ORCID public person API returned the credited name Dorian Vale and the Museum of One website. This confirms a matching public profile, not independently verified biographical or affiliation claims. Original creator arrays and source snapshots are unchanged.", "fields": ["orcid_authority"], "responsible_service": "Museum of One Digital Archive Library", "method": "Read-only official public API inspection", "date_kind": "Local authority review and catalogue description event; not a publication or original creation date", "sources": ["https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"]}, {"event_id": "osf-exact-edition-access-2026-11-05", "date": "2026-11-05", "action": "Link byte-verified OSF access copies of selected editions", "note": "Each OSF PDF was retrieved anonymously and matched by SHA-256 and byte count against the selected archive reading copy. Earlier OSF editions remain separate. DOI, publication dates, original PDFs and rights notices are unchanged; no private OSF material is included.", "fields": ["osf_copy", "encoding", "access_links"], "responsible_service": "Museum of One Digital Archive Library", "method": "Edition DOI reconciliation and anonymous file hash verification", "date_kind": "Catalogue description event; not a publication or acquisition date", "sources": ["metadata/osf-editions.json"]}, {"event_id": "current-repository-metadata-reconciliation-2026-11-13", "date": "2026-11-13", "action": "Reconcile current repository metadata after verified metadata-only corrections", "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.", "fields": ["alternate_identifiers", "contributor_roles", "creators", "discrepancies", "identifier_validation", "isbn_applicability", "language", "record_reviewed", "related_identifiers", "relations", "source_contributors", "source_identifiers", "source_journal", "source_modified", "source_resource_type", "source_review", "type"], "responsible_service": "Museum of One Digital Archive Library", "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards", "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date", "sources": ["https://zenodo.org/records/19864099", "https://zenodo.org/records/19864115", "https://zenodo.org/records/23395654", "https://zenodo.org/records/20383926", "https://zenodo.org/records/21715085", "https://zenodo.org/records/21241866", "https://zenodo.org/records/20593003", "https://zenodo.org/records/19963428", "https://zenodo.org/records/20100136", "https://zenodo.org/records/20100139", "https://zenodo.org/records/21786998", "https://zenodo.org/records/19863790", "https://zenodo.org/records/19863836", "https://zenodo.org/records/19863851"]}]</cat:value>
       <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
       <cat:note>Catalogue description events; these are not work publication dates or acquisition dates.</cat:note>
     </cat:assertion>
@@ -385,8 +381,20 @@
       <cat:note>PIRR project IDs and programme references identify research records, not publication versions or independent chapter deposits.</cat:note>
     </cat:assertion>
     <cat:assertion field="relationship_assertions" status="typed_evidence_projection">
-      <cat:value>[{"id": "urn:museum-of-one:assertion:3bd40f6440eb63034377e3d23be3b003153cfd9e815dd6ac9d74eb5359ab4463", "subject": "https://archive.museumofone.art/items/19864099.html#work", "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by", "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity", "scope": "work", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/publication-foundational-essays/", "precision": "page"}, "reviewed": "2026-11-04", "reviewer": null, "unknowns": ["reviewer"], "note": "The matching institutional publication record credits Dorian Vale as author."}, {"id": "urn:museum-of-one:assertion:d1ca756bc59a8357de71cb33c4cd56172c202222c4b7dde049b6bab8105ce4e1", "subject": "https://archive.museumofone.art/items/19864099.html#work", "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by", "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity", "scope": "work", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/publication-foundational-essays/", "precision": "page"}, "reviewed": "2026-11-04", "reviewer": null, "unknowns": ["reviewer"], "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."}, {"id": "urn:museum-of-one:assertion:7e93b90b240a3e2d48ae646fa6a1b79104be33a97e6eef058be5ef94178fad93", "subject": "https://www.museumofone.art/publication-foundational-essays/", "predicate": "https://archive.museumofone.art/metadata/relations.json#describes", "object": "https://doi.org/10.5281/zenodo.19864099", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "source_location": {"kind": "metadata_field", "field": "linked_zenodo_dois", "values": ["10.5281/zenodo.19864099"]}, "reviewed": "2026-11-04", "reviewer": null, "unknowns": ["reviewer"], "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."}]</cat:value>
+      <cat:value>[{"id": "urn:museum-of-one:assertion:3bd40f6440eb63034377e3d23be3b003153cfd9e815dd6ac9d74eb5359ab4463", "subject": "https://archive.museumofone.art/items/19864099.html#work", "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by", "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity", "scope": "work", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/publication-foundational-essays/", "precision": "named occurrence", "text_quote": "Dorian Vale"}, "reviewed": "2026-11-05", "reviewer": null, "unknowns": ["reviewer"], "note": "The matching institutional publication record credits Dorian Vale as author."}, {"id": "urn:museum-of-one:assertion:d1ca756bc59a8357de71cb33c4cd56172c202222c4b7dde049b6bab8105ce4e1", "subject": "https://archive.museumofone.art/items/19864099.html#work", "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by", "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity", "scope": "work", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/publication-foundational-essays/", "precision": "named occurrence", "text_quote": "Museum of One"}, "reviewed": "2026-11-05", "reviewer": null, "unknowns": ["reviewer"], "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."}, {"id": "urn:museum-of-one:assertion:7e93b90b240a3e2d48ae646fa6a1b79104be33a97e6eef058be5ef94178fad93", "subject": "https://www.museumofone.art/publication-foundational-essays/", "predicate": "https://archive.museumofone.art/metadata/relations.json#describes", "object": "https://doi.org/10.5281/zenodo.19864099", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/publication-foundational-essays/", "source_location": {"kind": "metadata_field", "field": "linked_zenodo_dois", "values": ["10.5281/zenodo.19864099"]}, "reviewed": "2026-11-04", "reviewer": null, "unknowns": ["reviewer"], "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."}]</cat:value>
       <cat:note>Stable, typed assertions retain source scope and explicit unknown review metadata.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="language" status="source_transcription">
+      <cat:value>en</cat:value>
+      <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
+      <cat:note>Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.</cat:note>
+      <cat:reviewed>2026-11-13</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_modified" status="source_transcription">
+      <cat:value>2026-11-13T16:28:56.162568+00:00</cat:value>
+      <cat:source_url>https://zenodo.org/records/19864099</cat:source_url>
+      <cat:note>Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.</cat:note>
+      <cat:reviewed>2026-11-13</cat:reviewed>
     </cat:assertion>
     <cat:assertion field="reading_copy" status="derived_file_inspection">
       <cat:value>{"id": "19864099", "title": "Post-Interpretive Criticism: Volume I - The Foundational Essays", "accession": "MOO-CAT-001", "pdf_url": "../assets/documents/19864099.pdf", "source_url": "https://zenodo.org/api/records/19864099/files/post-interprative-criticism-volume-i-STANDARD.pdf/content", "zenodo_url": "https://zenodo.org/records/19864099", "source_filename": "post-interprative-criticism-volume-i-STANDARD.pdf", "checksum": "md5:2cbd120db1c6358cb65702d5090d042a", "sha256": "cff270ffc96c98812c0ab708cd159c2c34cbd43f13f378696802a7f2a939ac3d", "bytes": 1044796, "page_count": 82, "verified_at": "2026-11-04", "checksum_match": true, "rights": {"label": "Creative Commons Attribution 4.0 International (CC BY 4.0)", "url": "https://creativecommons.org/licenses/by/4.0/"}, "role": "Local reading copy; original repository file retained unchanged"}</cat:value>

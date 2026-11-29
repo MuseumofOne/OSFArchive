@@ -122,6 +122,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -298,6 +342,50 @@
         "date_kind": "Catalogue description event; not a publication or acquisition date",
         "sources": [
           "metadata/osf-editions.json"
+        ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
         ]
       }
     ],
@@ -476,6 +564,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -653,6 +785,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -721,6 +897,59 @@
         "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.",
         "sources": [
           "https://zenodo.org/records/23430200"
+        ]
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "record_reviewed"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/6jnp5",
+          "https://osf.io/download/6jnp5/",
+          "https://api.osf.io/v2/custom_file_metadata_records/6jnp5/",
+          "https://philarchive.org/rec/VALATI-7",
+          "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+          "https://www.researchcatalogue.net/researches/4965790",
+          "https://doi.org/10.22501/rc.4965790",
+          "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/after-the-interpretation-changes-working-paper-2-v-1.0",
+          "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+          "https://archive.org/metadata/after-the-interpretation-changes-working-paper-2-v-1.0",
+          "https://hal.science/hal-05803957",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/8cgp5-p1p74",
+          "https://works.hcommons.org/api/records/8cgp5-p1p74",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/after-the-interpretation-changes/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
         ]
       },
       {
@@ -898,6 +1127,81 @@
         "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.",
         "sources": [
           "https://zenodo.org/records/23428974"
+        ]
+      },
+      {
+        "event_id": "repository-links-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile current typed repository relationships on the existing deposited edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+        "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+        "fields": [
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "source_review",
+          "record_reviewed",
+          "provenance.metadata_refresh"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/23428974",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/23428974-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "HAL is a bibliographic notice, not evidence of a hosted full-text copy. The existing Research Catalogue relation remains isVariantFormOf; no new DOI is registered."
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "record_reviewed"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/pd958",
+          "https://osf.io/download/pd958/",
+          "https://api.osf.io/v2/custom_file_metadata_records/pd958/",
+          "https://philarchive.org/rec/VALAED-3",
+          "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+          "https://www.researchcatalogue.net/researches/4965738",
+          "https://doi.org/10.22501/rc.4965738",
+          "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/answerability-working-paper-01-v-1-0",
+          "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+          "https://archive.org/metadata/answerability-working-paper-01-v-1-0",
+          "https://hal.science/hal-05803897",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/ft9g1-z8j46",
+          "https://works.hcommons.org/api/records/ft9g1-z8j46",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/answerability/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
         ]
       },
       {
@@ -1184,6 +1488,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -1360,6 +1708,50 @@
         "date_kind": "Catalogue description event; not a publication or acquisition date",
         "sources": [
           "metadata/osf-editions.json"
+        ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
         ]
       }
     ],
@@ -1538,6 +1930,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -1714,6 +2150,50 @@
         "date_kind": "Catalogue description event; not a publication or acquisition date",
         "sources": [
           "metadata/osf-editions.json"
+        ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
         ]
       }
     ],
@@ -1892,6 +2372,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -1922,7 +2446,7 @@
       },
       "arrangement": {
         "status": "local_editorial",
-        "grouping": "Theory & treatises",
+        "grouping": "Methodology",
         "statement": "A browsing grouping, not an original fonds or archival series."
       },
       "responsible_service": {
@@ -2069,6 +2593,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -2099,7 +2667,7 @@
       },
       "arrangement": {
         "status": "local_editorial",
-        "grouping": "Essays & research",
+        "grouping": "Methodology",
         "statement": "A browsing grouping, not an original fonds or archival series."
       },
       "responsible_service": {
@@ -2245,6 +2813,50 @@
         "date_kind": "Catalogue description event; not a publication or acquisition date",
         "sources": [
           "metadata/osf-editions.json"
+        ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
         ]
       }
     ],
@@ -2423,6 +3035,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -2599,6 +3255,50 @@
         "date_kind": "Catalogue description event; not a publication or acquisition date",
         "sources": [
           "metadata/osf-editions.json"
+        ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
         ]
       }
     ],
@@ -2777,6 +3477,50 @@
         "sources": [
           "metadata/osf-editions.json"
         ]
+      },
+      {
+        "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+        "date": "2026-11-13",
+        "action": "Reconcile current repository metadata after verified metadata-only corrections",
+        "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+        "fields": [
+          "alternate_identifiers",
+          "contributor_roles",
+          "creators",
+          "discrepancies",
+          "identifier_validation",
+          "isbn_applicability",
+          "language",
+          "record_reviewed",
+          "related_identifiers",
+          "relations",
+          "source_contributors",
+          "source_identifiers",
+          "source_journal",
+          "source_modified",
+          "source_resource_type",
+          "source_review",
+          "type"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+        "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+        "sources": [
+          "https://zenodo.org/records/19864099",
+          "https://zenodo.org/records/19864115",
+          "https://zenodo.org/records/23395654",
+          "https://zenodo.org/records/20383926",
+          "https://zenodo.org/records/21715085",
+          "https://zenodo.org/records/21241866",
+          "https://zenodo.org/records/20593003",
+          "https://zenodo.org/records/19963428",
+          "https://zenodo.org/records/20100136",
+          "https://zenodo.org/records/20100139",
+          "https://zenodo.org/records/21786998",
+          "https://zenodo.org/records/19863790",
+          "https://zenodo.org/records/19863836",
+          "https://zenodo.org/records/19863851"
+        ]
       }
     ],
     "archival_context": {
@@ -2827,6 +3571,1247 @@
         "verified_at": "2026-11-04",
         "source_checksum_match": true,
         "sha256": "19c917b77900de0fc1602c77d0ebd293a2b926a68e052ea36aca75623ed217c5",
+        "statement": "Access copy only; no ownership or physical custody transfer is implied."
+      }
+    }
+  },
+  {
+    "id": "24088563",
+    "reference": "MOO-CAT-017",
+    "description_history": [
+      {
+        "event_id": "rai-accession-2026-11-10",
+        "date": "2026-11-10",
+        "action": "Accessioned published RAI edition and checksum-verified reading copy",
+        "responsible_service": "Museum of One",
+        "method": "Public repository metadata, matching public institutional record and local PDF fixity verification",
+        "date_kind": "Local catalogue description event; not a publication date",
+        "sources": [
+          "https://zenodo.org/records/24088563",
+          "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/"
+        ]
+      },
+      {
+        "event_id": "rai-programme-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link the published RAI programme and its distinct outputs",
+        "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+        "fields": [
+          "research_programmes"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Review of the public methodology overview and working-paper series",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/relational-archival-investigation/",
+          "https://www.museumofone.art/research-working-papers/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "repository-links-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile current typed repository relationships on the existing deposited edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+        "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+        "fields": [
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "source_review",
+          "provenance.metadata_refresh"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24088563",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088563-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Publisher and HAL description links and incoming citations from the two RAI applications supplement the already recorded main-paper/supplement relationships. No author affiliation is inferred from any research subject."
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "osf_copy"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/wrbkx",
+          "https://osf.io/download/wrbkx/",
+          "https://api.osf.io/v2/custom_file_metadata_records/wrbkx/",
+          "https://philarchive.org/rec/VALRAI",
+          "https://www.academia.edu/180575730/Relational_Archival_Investigation_Identity_Chronology_and_Historical_Judgment_in_Korean_Experimental_Art",
+          "https://www.researchcatalogue.net/researches/5046531",
+          "https://doi.org/10.22501/rc.5046531",
+          "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046567",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+          "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/01_RAI_Main_Paper_Dorian_Vale.pdf",
+          "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+          "https://hal.science/hal-05858135",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/z8rjn-xcv08",
+          "https://works.hcommons.org/api/records/z8rjn-xcv08",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/z8rjn-xcv08/files/01_RAI_Main_Paper_Dorian_Vale.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, affiliation, repository identifiers and unchanged style blocks.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "upstream-publication-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the existing repository record after publication metadata alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+        "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+        "fields": [
+          "keywords",
+          "source_description_html",
+          "source_modified",
+          "related_identifiers",
+          "relations"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24088563",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088563-2026-11-11T141725Z.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+      },
+      {
+        "responsible_service": "Museum of One",
+        "method": "Automated file checksum and PDF inspection",
+        "date_kind": "Catalogue description event; not a publication or acquisition date",
+        "event_id": "access-copy-verification-2026-11-10",
+        "date": "2026-11-10",
+        "action": "Digital reading copy verified",
+        "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+        "sources": [
+          "https://zenodo.org/api/records/24088563/files/01_RAI_Main_Paper_Dorian_Vale.pdf/content"
+        ]
+      }
+    ],
+    "archival_context": {
+      "description_profile": "moo-description-policy-1.0",
+      "catalogue_snapshot_date": null,
+      "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+      "record_category": "Published library and repository material",
+      "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+      "source_repository": {
+        "name": "Zenodo",
+        "record_url": "https://zenodo.org/records/24088563"
+      },
+      "institutional_context_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+      "source_metadata_retrieved": "2026-11-10",
+      "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+      "source_snapshot": "source/24088563.json",
+      "source_filenames": [
+        "01_RAI_Main_Paper_Dorian_Vale.pdf"
+      ],
+      "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+      "custodial_history": {
+        "status": "not_documented",
+        "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+      },
+      "original_order": {
+        "status": "not_documented",
+        "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+      },
+      "arrangement": {
+        "status": "local_editorial",
+        "grouping": "Methodology",
+        "statement": "A browsing grouping, not an original fonds or archival series."
+      },
+      "responsible_service": {
+        "name": "Museum of One",
+        "service": "Museum of One Digital Archive Library",
+        "website": "https://www.museumofone.art/",
+        "email": "research@museumofone.art"
+      },
+      "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+      "policy_url": "policies.html",
+      "correction_email": "research@museumofone.art",
+      "access_copy": {
+        "role": "Local digital reading copy of the deposited file",
+        "source_url": "https://zenodo.org/api/records/24088563/files/01_RAI_Main_Paper_Dorian_Vale.pdf/content",
+        "source_filename": "01_RAI_Main_Paper_Dorian_Vale.pdf",
+        "local_path": "assets/documents/24088563.pdf",
+        "verified_at": "2026-11-10",
+        "source_checksum_match": true,
+        "sha256": "44df66915879ff3ee3127b17d98d960baf47d9d71685a1c0c3c89b2a1c4e6661",
+        "statement": "Access copy only; no ownership or physical custody transfer is implied."
+      }
+    }
+  },
+  {
+    "id": "24088574",
+    "reference": "MOO-CAT-018",
+    "description_history": [
+      {
+        "event_id": "rai-accession-2026-11-10",
+        "date": "2026-11-10",
+        "action": "Accessioned published RAI edition and checksum-verified reading copy",
+        "responsible_service": "Museum of One",
+        "method": "Public repository metadata, matching public institutional record and local PDF fixity verification",
+        "date_kind": "Local catalogue description event; not a publication date",
+        "sources": [
+          "https://zenodo.org/records/24088574",
+          "https://www.museumofone.art/rai-documentary-supplement/"
+        ]
+      },
+      {
+        "event_id": "rai-programme-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link the published RAI programme and its distinct outputs",
+        "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+        "fields": [
+          "research_programmes"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Review of the public methodology overview and working-paper series",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/relational-archival-investigation/",
+          "https://www.museumofone.art/research-working-papers/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "repository-links-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile current typed repository relationships on the existing deposited edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+        "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+        "fields": [
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "source_review",
+          "provenance.metadata_refresh"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24088574",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088574-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Publisher and HAL description links and incoming citations from the two RAI applications supplement the already recorded main-paper/supplement relationships. No author affiliation is inferred from any research subject."
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "osf_copy"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/b86dp",
+          "https://osf.io/download/b86dp/",
+          "https://api.osf.io/v2/custom_file_metadata_records/b86dp/",
+          "https://philarchive.org/rec/VALDEA-4",
+          "https://www.academia.edu/180576629/Documentary_Evidence_and_Source_Comparisons_Supplement_1_to_Relational_Archival_Investigation",
+          "https://www.researchcatalogue.net/researches/5046531",
+          "https://doi.org/10.22501/rc.5046531",
+          "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046575",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+          "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/02_RAI_Documentary_Supplement_Dorian_Vale.pdf",
+          "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+          "https://hal.science/hal-05858137",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/dwt9e-d5p24",
+          "https://works.hcommons.org/api/records/dwt9e-d5p24",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/dwt9e-d5p24/files/02_RAI_Documentary_Supplement_Dorian_Vale.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "upstream-publication-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the existing repository record after publication metadata alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+        "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+        "fields": [
+          "keywords",
+          "source_description_html",
+          "source_modified",
+          "related_identifiers",
+          "relations"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24088574",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088574-2026-11-11T140627Z.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, affiliation, repository identifiers and unchanged style blocks.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/rai-documentary-supplement/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+        ]
+      },
+      {
+        "responsible_service": "Museum of One",
+        "method": "Automated file checksum and PDF inspection",
+        "date_kind": "Catalogue description event; not a publication or acquisition date",
+        "event_id": "access-copy-verification-2026-11-10",
+        "date": "2026-11-10",
+        "action": "Digital reading copy verified",
+        "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+        "sources": [
+          "https://zenodo.org/api/records/24088574/files/02_RAI_Documentary_Supplement_Dorian_Vale.pdf/content"
+        ]
+      }
+    ],
+    "archival_context": {
+      "description_profile": "moo-description-policy-1.0",
+      "catalogue_snapshot_date": null,
+      "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+      "record_category": "Published library and repository material",
+      "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+      "source_repository": {
+        "name": "Zenodo",
+        "record_url": "https://zenodo.org/records/24088574"
+      },
+      "institutional_context_url": "https://www.museumofone.art/rai-documentary-supplement/",
+      "source_metadata_retrieved": "2026-11-10",
+      "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+      "source_snapshot": "source/24088574.json",
+      "source_filenames": [
+        "02_RAI_Documentary_Supplement_Dorian_Vale.pdf"
+      ],
+      "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+      "custodial_history": {
+        "status": "not_documented",
+        "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+      },
+      "original_order": {
+        "status": "not_documented",
+        "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+      },
+      "arrangement": {
+        "status": "local_editorial",
+        "grouping": "Methodology",
+        "statement": "A browsing grouping, not an original fonds or archival series."
+      },
+      "responsible_service": {
+        "name": "Museum of One",
+        "service": "Museum of One Digital Archive Library",
+        "website": "https://www.museumofone.art/",
+        "email": "research@museumofone.art"
+      },
+      "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+      "policy_url": "policies.html",
+      "correction_email": "research@museumofone.art",
+      "access_copy": {
+        "role": "Local digital reading copy of the deposited file",
+        "source_url": "https://zenodo.org/api/records/24088574/files/02_RAI_Documentary_Supplement_Dorian_Vale.pdf/content",
+        "source_filename": "02_RAI_Documentary_Supplement_Dorian_Vale.pdf",
+        "local_path": "assets/documents/24088574.pdf",
+        "verified_at": "2026-11-10",
+        "source_checksum_match": true,
+        "sha256": "c4358a5f6f736700bfdd298cb4bbaac372b954929723bad4c1eb06bb28c15a46",
+        "statement": "Access copy only; no ownership or physical custody transfer is implied."
+      }
+    }
+  },
+  {
+    "id": "24088573",
+    "reference": "MOO-CAT-019",
+    "description_history": [
+      {
+        "event_id": "rai-accession-2026-11-10",
+        "date": "2026-11-10",
+        "action": "Accessioned published RAI edition and checksum-verified reading copy",
+        "responsible_service": "Museum of One",
+        "method": "Public repository metadata, matching public institutional record and local PDF fixity verification",
+        "date_kind": "Local catalogue description event; not a publication date",
+        "sources": [
+          "https://zenodo.org/records/24088573",
+          "https://www.museumofone.art/rai-extended-case-studies/"
+        ]
+      },
+      {
+        "event_id": "rai-programme-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link the published RAI programme and its distinct outputs",
+        "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+        "fields": [
+          "research_programmes"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Review of the public methodology overview and working-paper series",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/relational-archival-investigation/",
+          "https://www.museumofone.art/research-working-papers/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "repository-links-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile current typed repository relationships on the existing deposited edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+        "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+        "fields": [
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "source_review",
+          "provenance.metadata_refresh"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24088573",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Publisher and HAL description links and incoming citations from the two RAI applications supplement the already recorded main-paper/supplement relationships. No author affiliation is inferred from any research subject."
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "osf_copy"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/x8tpa",
+          "https://osf.io/download/x8tpa/",
+          "https://api.osf.io/v2/custom_file_metadata_records/x8tpa/",
+          "https://philarchive.org/rec/VALECS-3",
+          "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+          "https://www.researchcatalogue.net/researches/5046531",
+          "https://doi.org/10.22501/rc.5046531",
+          "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+          "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+          "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+          "https://hal.science/hal-05858139",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/mr1rm-yh789",
+          "https://works.hcommons.org/api/records/mr1rm-yh789",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, affiliation, repository identifiers and unchanged style blocks.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/rai-extended-case-studies/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "upstream-publication-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the existing repository record after publication metadata alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+        "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+        "fields": [
+          "keywords",
+          "source_description_html",
+          "source_modified",
+          "related_identifiers",
+          "relations"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24088573",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11T141725Z.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+      },
+      {
+        "event_id": "rc-supplement2-copyright-metadata-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify correction of the existing Research Catalogue media copyright metadata",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Source-supported owner metadata correction and separate public Copyrights-table verification; existing file identity is retained.",
+        "date_kind": "Repository media metadata correction; not a new scholarly edition or uploaded file",
+        "fields": [
+          "provenance.repository_copy_review"
+        ],
+        "sources": [
+          "https://www.researchcatalogue.net/researches/5046531",
+          "https://www.researchcatalogue.net/view/5046531/5046530",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json"
+        ]
+      },
+      {
+        "responsible_service": "Museum of One",
+        "method": "Automated file checksum and PDF inspection",
+        "date_kind": "Catalogue description event; not a publication or acquisition date",
+        "event_id": "access-copy-verification-2026-11-10",
+        "date": "2026-11-10",
+        "action": "Digital reading copy verified",
+        "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+        "sources": [
+          "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content"
+        ]
+      }
+    ],
+    "archival_context": {
+      "description_profile": "moo-description-policy-1.0",
+      "catalogue_snapshot_date": null,
+      "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+      "record_category": "Published library and repository material",
+      "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+      "source_repository": {
+        "name": "Zenodo",
+        "record_url": "https://zenodo.org/records/24088573"
+      },
+      "institutional_context_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_metadata_retrieved": "2026-11-10",
+      "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+      "source_snapshot": "source/24088573.json",
+      "source_filenames": [
+        "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf"
+      ],
+      "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+      "custodial_history": {
+        "status": "not_documented",
+        "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+      },
+      "original_order": {
+        "status": "not_documented",
+        "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+      },
+      "arrangement": {
+        "status": "local_editorial",
+        "grouping": "Methodology",
+        "statement": "A browsing grouping, not an original fonds or archival series."
+      },
+      "responsible_service": {
+        "name": "Museum of One",
+        "service": "Museum of One Digital Archive Library",
+        "website": "https://www.museumofone.art/",
+        "email": "research@museumofone.art"
+      },
+      "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+      "policy_url": "policies.html",
+      "correction_email": "research@museumofone.art",
+      "access_copy": {
+        "role": "Local digital reading copy of the deposited file",
+        "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+        "source_filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+        "local_path": "assets/documents/24088573.pdf",
+        "verified_at": "2026-11-10",
+        "source_checksum_match": true,
+        "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+        "statement": "Access copy only; no ownership or physical custody transfer is implied."
+      }
+    }
+  },
+  {
+    "id": "24095308",
+    "reference": "MOO-CAT-020",
+    "description_history": [
+      {
+        "event_id": "working-paper-accession-24095308",
+        "date": "2026-11-11",
+        "action": "Accessioned working paper and checksum-verified reading copy",
+        "responsible_service": "Museum of One",
+        "method": "Checked the publisher record, repository metadata and PDF checksum",
+        "date_kind": "Local catalogue description event",
+        "sources": [
+          "https://zenodo.org/records/24095308",
+          "https://www.museumofone.art/when-documentation-becomes-the-work/"
+        ]
+      },
+      {
+        "event_id": "rai-programme-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link the published RAI programme and its distinct outputs",
+        "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+        "fields": [
+          "research_programmes"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Review of the public methodology overview and working-paper series",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/relational-archival-investigation/",
+          "https://www.museumofone.art/research-working-papers/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "repository-metadata-reconciliation-24095308-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile current repository metadata without changing the deposited edition",
+        "note": "Transcribed the current Museum of One and HAL isDescribedBy links and creator ORCID from the public Zenodo API. The historic source snapshot and deposited PDF remain unchanged. A dated current snapshot preserves the metadata used for this correction; no new deposit or version was created.",
+        "fields": [
+          "creators",
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "provenance.metadata_refresh"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public API metadata and file checksums with the original snapshot",
+        "date_kind": "Local catalogue metadata review; not a publication or acquisition date",
+        "sources": [
+          "https://zenodo.org/records/24095308",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "publication-author-publisher-context-24095308-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Connect existing author and publisher authority records",
+        "note": "Dorian Vale is the author and Museum of One the publisher. No subject artist, cited scholar, museum or archive is assigned a coauthor or institutional-affiliation role.",
+        "fields": [
+          "entity_links"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Reviewed public publication records and their matching edition DOI",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "osf_copy"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/mdtq3",
+          "https://osf.io/download/mdtq3/",
+          "https://api.osf.io/v2/custom_file_metadata_records/mdtq3/",
+          "https://philarchive.org/rec/VALWDB",
+          "https://www.academia.edu/180588843/When_Documentation_Becomes_the_Work_Photographs_Reperformance_and_the_Archival_Lives_of_Korean_Experimental_Art",
+          "https://www.researchcatalogue.net/researches/5047316",
+          "https://doi.org/10.22501/rc.5047316",
+          "https://www.researchcatalogue.net/view/5047316/5047317/document",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/when-documentation-becomes-the-work-working-paper-dorian-vale",
+          "https://archive.org/download/when-documentation-becomes-the-work-working-paper-dorian-vale/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+          "https://archive.org/metadata/when-documentation-becomes-the-work-working-paper-dorian-vale",
+          "https://hal.science/hal-05858316",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/g063c-mdq94",
+          "https://works.hcommons.org/api/records/g063c-mdq94",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/g063c-mdq94/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "upstream-publication-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the existing repository record after publication metadata alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+        "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+        "fields": [
+          "keywords",
+          "source_description_html",
+          "source_modified",
+          "related_identifiers",
+          "relations"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24095308",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095308-2026-11-11T142317Z.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/when-documentation-becomes-the-work/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+        ]
+      },
+      {
+        "responsible_service": "Museum of One",
+        "method": "Automated file checksum and PDF inspection",
+        "date_kind": "Catalogue description event; not a publication or acquisition date",
+        "event_id": "access-copy-verification-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Digital reading copy verified",
+        "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+        "sources": [
+          "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content"
+        ]
+      }
+    ],
+    "archival_context": {
+      "description_profile": "moo-description-policy-1.0",
+      "catalogue_snapshot_date": null,
+      "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+      "record_category": "Published library and repository material",
+      "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+      "source_repository": {
+        "name": "Zenodo",
+        "record_url": "https://zenodo.org/records/24095308"
+      },
+      "institutional_context_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_metadata_retrieved": "2026-11-10",
+      "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+      "source_snapshot": "source/24095308.json",
+      "source_filenames": [
+        "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf"
+      ],
+      "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+      "custodial_history": {
+        "status": "not_documented",
+        "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+      },
+      "original_order": {
+        "status": "not_documented",
+        "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+      },
+      "arrangement": {
+        "status": "local_editorial",
+        "grouping": "Methodology",
+        "statement": "A browsing grouping, not an original fonds or archival series."
+      },
+      "responsible_service": {
+        "name": "Museum of One",
+        "service": "Museum of One Digital Archive Library",
+        "website": "https://www.museumofone.art/",
+        "email": "research@museumofone.art"
+      },
+      "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+      "policy_url": "policies.html",
+      "correction_email": "research@museumofone.art",
+      "access_copy": {
+        "role": "Local digital reading copy of the deposited file",
+        "source_url": "https://zenodo.org/api/records/24095308/files/When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf/content",
+        "source_filename": "When_Documentation_Becomes_the_Work_Version_2_Dorian_Vale.pdf",
+        "local_path": "assets/documents/24095308.pdf",
+        "verified_at": "2026-11-11",
+        "source_checksum_match": true,
+        "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+        "statement": "Access copy only; no ownership or physical custody transfer is implied."
+      }
+    }
+  },
+  {
+    "id": "24095953",
+    "reference": "MOO-CAT-021",
+    "description_history": [
+      {
+        "event_id": "working-paper-accession-24095953",
+        "date": "2026-11-11",
+        "action": "Accessioned working paper and checksum-verified reading copy",
+        "responsible_service": "Museum of One",
+        "method": "Checked the publisher record, repository metadata and PDF checksum",
+        "date_kind": "Local catalogue description event",
+        "sources": [
+          "https://zenodo.org/records/24095953",
+          "https://www.museumofone.art/titles-dates-and-reconstructed-works/"
+        ]
+      },
+      {
+        "event_id": "rai-programme-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link the published RAI programme and its distinct outputs",
+        "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+        "fields": [
+          "research_programmes"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Review of the public methodology overview and working-paper series",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/relational-archival-investigation/",
+          "https://www.museumofone.art/research-working-papers/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "repository-metadata-reconciliation-24095953-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile current repository metadata without changing the deposited edition",
+        "note": "Transcribed the current Museum of One and HAL isDescribedBy links and creator ORCID from the public Zenodo API. The historic source snapshot and deposited PDF remain unchanged. A dated current snapshot preserves the metadata used for this correction; no new deposit or version was created.",
+        "fields": [
+          "creators",
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "provenance.metadata_refresh"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public API metadata and file checksums with the original snapshot",
+        "date_kind": "Local catalogue metadata review; not a publication or acquisition date",
+        "sources": [
+          "https://zenodo.org/records/24095953",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095953-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "publication-author-publisher-context-24095953-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Connect existing author and publisher authority records",
+        "note": "Dorian Vale is the author and Museum of One the publisher. No subject artist, cited scholar, museum or archive is assigned a coauthor or institutional-affiliation role.",
+        "fields": [
+          "entity_links"
+        ],
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Reviewed public publication records and their matching edition DOI",
+        "date_kind": "Local catalogue description event; not a publication or acquisition date",
+        "sources": [
+          "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "source_review",
+          "provenance.repository_copy_review",
+          "osf_copy"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://osf.io/zhnre/files/g9zru",
+          "https://osf.io/download/g9zru/",
+          "https://api.osf.io/v2/custom_file_metadata_records/g9zru/",
+          "https://philarchive.org/rec/VALTDA-2",
+          "https://www.academia.edu/180614856/Titles_Dates_and_Reconstructed_Works_Four_Documentary_Histories_of_Korean_Experimental_Art",
+          "https://www.researchcatalogue.net/researches/5047700",
+          "https://doi.org/10.22501/rc.5047700",
+          "https://www.researchcatalogue.net/view/5047700/5047701/document",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/titles-dates-and-reconstructed-works-working-paper-dorian-vale",
+          "https://archive.org/download/titles-dates-and-reconstructed-works-working-paper-dorian-vale/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf",
+          "https://archive.org/metadata/titles-dates-and-reconstructed-works-working-paper-dorian-vale",
+          "https://hal.science/hal-05858731",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "https://works.hcommons.org/records/t9j11-4s168",
+          "https://works.hcommons.org/api/records/t9j11-4s168",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+          "https://works.hcommons.org/api/records/t9j11-4s168/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "upstream-publication-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the existing repository record after publication metadata alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+        "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+        "fields": [
+          "keywords",
+          "source_description_html",
+          "source_modified",
+          "related_identifiers",
+          "relations"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24095953",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24095953-2026-11-11T143158Z.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+        ],
+        "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+        ]
+      },
+      {
+        "responsible_service": "Museum of One",
+        "method": "Automated file checksum and PDF inspection",
+        "date_kind": "Catalogue description event; not a publication or acquisition date",
+        "event_id": "access-copy-verification-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Digital reading copy verified",
+        "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+        "sources": [
+          "https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content"
+        ]
+      }
+    ],
+    "archival_context": {
+      "description_profile": "moo-description-policy-1.0",
+      "catalogue_snapshot_date": null,
+      "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+      "record_category": "Published library and repository material",
+      "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+      "source_repository": {
+        "name": "Zenodo",
+        "record_url": "https://zenodo.org/records/24095953"
+      },
+      "institutional_context_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+      "source_metadata_retrieved": "2026-11-10",
+      "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+      "source_snapshot": "source/24095953.json",
+      "source_filenames": [
+        "Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf"
+      ],
+      "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+      "custodial_history": {
+        "status": "not_documented",
+        "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+      },
+      "original_order": {
+        "status": "not_documented",
+        "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+      },
+      "arrangement": {
+        "status": "local_editorial",
+        "grouping": "Methodology",
+        "statement": "A browsing grouping, not an original fonds or archival series."
+      },
+      "responsible_service": {
+        "name": "Museum of One",
+        "service": "Museum of One Digital Archive Library",
+        "website": "https://www.museumofone.art/",
+        "email": "research@museumofone.art"
+      },
+      "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+      "policy_url": "policies.html",
+      "correction_email": "research@museumofone.art",
+      "access_copy": {
+        "role": "Local digital reading copy of the deposited file",
+        "source_url": "https://zenodo.org/api/records/24095953/files/Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf/content",
+        "source_filename": "Titles_Dates_and_Reconstructed_Works_Working_Paper_Dorian_Vale.pdf",
+        "local_path": "assets/documents/24095953.pdf",
+        "verified_at": "2026-11-11",
+        "source_checksum_match": true,
+        "sha256": "69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60",
+        "statement": "Access copy only; no ownership or physical custody transfer is implied."
+      }
+    }
+  },
+  {
+    "id": "24130993",
+    "reference": "MOO-CAT-022",
+    "description_history": [
+      {
+        "event_id": "research-dialogue-accession-24130993",
+        "date": "2026-11-11",
+        "action": "Accession an existing published research dialogue and checksum-verified reading copy",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the live publisher page, Zenodo and DataCite metadata, HAL notice and Internet Archive file manifest; checked PDF authorship, edition statement, rights and hashes",
+        "date_kind": "Local catalogue description event; not a first-publication or acquisition date",
+        "sources": [
+          "https://zenodo.org/records/24130993",
+          "https://api.datacite.org/dois/10.5281/zenodo.24130993",
+          "https://www.museumofone.art/when-interpretation-becomes-authority/",
+          "https://www.museumofone.art/research-critical-language/",
+          "https://hal.science/hal-05860223",
+          "https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/dialogue-accession-24130993-2026-11-11.json"
+        ],
+        "note": "Dorian Vale is the sole editorial author. Alexander Viktorovich Markov is a source-listed Other contributor and scholarly correspondent, not a coauthor. Museum of One is the publisher and source-qualified author affiliation. The October 2026 edition, November repository release, version 1.0 and existing DOI remain distinct. The programme retains its In development stage while its current body states Ongoing inquiry · Published editorial dialogue; the selected published output does not imply a completed joint publication."
+      },
+      {
+        "event_id": "dialogue-repository-metadata-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the published metadata update on the existing dialogue edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared live Zenodo and DataCite metadata, the final publisher backlink and structured record, initial source snapshots and the fixed reading-copy manifest",
+        "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+        "fields": [
+          "creators",
+          "keywords",
+          "discrepancies",
+          "related_identifiers",
+          "source_modified",
+          "source_description_html",
+          "institutional_metadata",
+          "relations",
+          "field_assertions",
+          "source_datacite_titles",
+          "subtitle",
+          "source_datacite_rights",
+          "provenance.metadata_refresh"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24130993",
+          "https://api.datacite.org/dois/10.5281/zenodo.24130993",
+          "https://www.museumofone.art/when-interpretation-becomes-authority/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-datacite-refresh-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/dialogue-metadata-review-2026-11-11.json"
+        ],
+        "note": "The resolved missing-affiliation discrepancy is removed. Vale remains sole editorial author; Markov remains an Other contributor with no affiliation supplied. The continuing inquiry is not represented as a completed joint publication. Original source evidence remains unchanged."
+      },
+      {
+        "event_id": "cross-repository-access-reconciliation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link independently verified repository access records for the existing edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+        "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+        "fields": [
+          "relations",
+          "field_assertions",
+          "provenance.repository_copy_review",
+          "osf_copy"
+        ],
+        "sources": [
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://api.osf.io/v2/files/6af46b127d10b80745eb3043/",
+          "https://api.osf.io/v2/custom_file_metadata_records/3zk8h/",
+          "https://osf.io/zhnre/files/3zk8h",
+          "https://osf.io/download/3zk8h/",
+          "https://philarchive.org/rec/VALWIB",
+          "https://www.academia.edu/180717928/When_Interpretation_Becomes_Authority",
+          "https://www.researchcatalogue.net/researches/5056088",
+          "https://doi.org/10.22501/rc.5056088",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+          "https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0",
+          "https://archive.org/download/when-interpretation-becomes-authority-dialogue-v-1.0/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf",
+          "https://archive.org/metadata/when-interpretation-becomes-authority-dialogue-v-1.0",
+          "https://www.researchcatalogue.net/researches/5058205",
+          "https://doi.org/10.22501/rc.5058205",
+          "https://hal.science/hal-05860223",
+          "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json"
+        ],
+        "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+      },
+      {
+        "event_id": "corrected-rc-representation-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Link the corrected full-text Research Catalogue representation and preserve its explicit repository lineage",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Verified public corrected exposition, active DOI resolution, all source paragraphs, page divisions and references against the unchanged canonical PDF.",
+        "date_kind": "Repository representation correction; not a new canonical Zenodo edition or article publication date",
+        "fields": [
+          "relations",
+          "provenance.repository_copy_review"
+        ],
+        "sources": [
+          "https://www.researchcatalogue.net/researches/5058205",
+          "https://www.researchcatalogue.net/view/5058205/5058204",
+          "https://doi.org/10.22501/rc.5058205",
+          "https://doi.org/10.22501/rc.5056088",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "publisher-record-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify current publisher access links and scholarly metadata for the editorial research dialogue",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Fresh public HTTP retrieval; checked live body links, canonical DOI, sole editorial author, contributor role, Museum of One affiliation/publisher, edition statement and representation-specific structured metadata.",
+        "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+        "fields": [
+          "institutional_metadata",
+          "provenance.institutional_metadata_review"
+        ],
+        "sources": [
+          "https://www.museumofone.art/when-interpretation-becomes-authority/",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+        ]
+      },
+      {
+        "event_id": "upstream-publication-alignment-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Reconcile the existing repository record after publication metadata alignment",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+        "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+        "fields": [
+          "source_description_html",
+          "source_modified",
+          "related_identifiers",
+          "relations"
+        ],
+        "sources": [
+          "https://zenodo.org/api/records/24130993",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-2026-11-11T142748Z.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-zenodo-after-kc-2026-11-11T180635Z.json"
+        ],
+        "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+      },
+      {
+        "event_id": "kcworks-dialogue-copy-verification-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Verify the newly available KCWorks copy of the existing canonical dialogue edition",
+        "responsible_service": "Museum of One Digital Archive Library",
+        "method": "Unauthenticated public API and PDF retrieval; checked every typed relation, sole author and separate contributor roles, author affiliation, publisher, rights, reused DOI and exact file size/MD5/SHA-256.",
+        "date_kind": "Repository access-copy publication and local metadata review; not a new canonical edition",
+        "fields": [
+          "relations",
+          "provenance.repository_copy_review",
+          "field_assertions"
+        ],
+        "sources": [
+          "https://works.hcommons.org/records/z0ptj-3rt53",
+          "https://works.hcommons.org/api/records/z0ptj-3rt53",
+          "https://works.hcommons.org/api/records/z0ptj-3rt53/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content",
+          "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-kcworks-copy-review-2026-11-11.json"
+        ]
+      },
+      {
+        "responsible_service": "Museum of One",
+        "method": "Automated file checksum and PDF inspection",
+        "date_kind": "Catalogue description event; not a publication or acquisition date",
+        "event_id": "access-copy-verification-2026-11-11",
+        "date": "2026-11-11",
+        "action": "Digital reading copy verified",
+        "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+        "sources": [
+          "https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content"
+        ]
+      }
+    ],
+    "archival_context": {
+      "description_profile": "moo-description-policy-1.0",
+      "catalogue_snapshot_date": null,
+      "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+      "record_category": "Published library and repository material",
+      "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+      "source_repository": {
+        "name": "Zenodo",
+        "record_url": "https://zenodo.org/records/24130993"
+      },
+      "institutional_context_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "source_metadata_retrieved": "2026-11-11",
+      "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+      "source_snapshot": "source/24130993.json",
+      "source_filenames": [
+        "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf"
+      ],
+      "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+      "custodial_history": {
+        "status": "not_documented",
+        "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+      },
+      "original_order": {
+        "status": "not_documented",
+        "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+      },
+      "arrangement": {
+        "status": "local_editorial",
+        "grouping": "Essays & research",
+        "statement": "A browsing grouping, not an original fonds or archival series."
+      },
+      "responsible_service": {
+        "name": "Museum of One",
+        "service": "Museum of One Digital Archive Library",
+        "website": "https://www.museumofone.art/",
+        "email": "research@museumofone.art"
+      },
+      "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+      "policy_url": "policies.html",
+      "correction_email": "research@museumofone.art",
+      "access_copy": {
+        "role": "Local digital reading copy of the deposited file",
+        "source_url": "https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content",
+        "source_filename": "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf",
+        "local_path": "assets/documents/24130993.pdf",
+        "verified_at": "2026-11-11",
+        "source_checksum_match": true,
+        "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4",
         "statement": "Access copy only; no ownership or physical custody transfer is implied."
       }
     }

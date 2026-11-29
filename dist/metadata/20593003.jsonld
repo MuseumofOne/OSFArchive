@@ -21,7 +21,7 @@
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.20593003"
       },
-      "lastReviewed": "2026-11-04",
+      "lastReviewed": "2026-11-13",
       "breadcrumb": {
         "@id": "https://archive.museumofone.art/items/20593003.html#breadcrumb"
       }
@@ -64,7 +64,7 @@
         "propertyID": "Local catalogue identifier",
         "value": "MOO-CAT-009"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-11-13",
       "isBasedOn": [
         {
           "@id": "https://zenodo.org/records/20593003"
@@ -257,6 +257,7 @@
         "value": "10.5281/zenodo.20593003"
       },
       "datePublished": "2026-06-08",
+      "inLanguage": "en",
       "keywords": [
         "Post-Interpretive Criticism",
         "Stillmark Theory",
@@ -375,7 +376,7 @@
         "@id": "https://zenodo.org/#repository"
       },
       "dateCreated": "2026-06-08T11:37:51.610402+00:00",
-      "dateModified": "2026-06-08T11:37:51.823356+00:00"
+      "dateModified": "2026-11-13T16:27:01.430597+00:00"
     },
     {
       "@type": "Organization",

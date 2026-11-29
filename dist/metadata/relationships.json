@@ -12,9 +12,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-foundational-essays/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -32,9 +33,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-foundational-essays/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -74,9 +76,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-essays-from-field/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -94,9 +97,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-essays-from-field/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -136,9 +140,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-threads-of-sand/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -156,9 +161,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-threads-of-sand/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -198,9 +204,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -218,9 +225,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -260,9 +268,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -280,9 +289,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -300,9 +310,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Simon Maris"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -320,9 +331,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Alexander Viktorovich Markov"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -340,9 +352,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Isabella"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -364,7 +377,7 @@
           "10.5281/zenodo.23430200"
         ]
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-11",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -382,9 +395,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -402,9 +416,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -422,9 +437,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Shiraga Kazuo"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -442,9 +458,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Reiko Tomii"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -462,9 +479,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Namiko Kunimoto"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -482,9 +500,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Challenging Mud"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -506,7 +525,7 @@
           "10.5281/zenodo.23428974"
         ]
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-11",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -524,9 +543,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -544,9 +564,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -564,9 +585,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Eva Hesse"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -584,9 +606,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Felix Gonzalez-Torres"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -604,9 +627,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Expanded Expansion"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -666,9 +690,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -686,9 +711,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -706,9 +732,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Hassan Sharif"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -746,9 +773,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Plastic Funnel and Aluminium Foil"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -788,9 +816,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -808,9 +837,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -828,9 +858,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "El Anatsui"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -890,9 +921,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -910,9 +942,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -930,9 +963,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Harald Szeemann"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -950,9 +984,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Okwui Enwezor"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -970,9 +1005,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "When Attitudes Become Form"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -990,9 +1026,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Documenta 11"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1032,9 +1069,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1052,9 +1090,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1097,9 +1136,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1117,9 +1157,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1162,9 +1203,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1182,9 +1224,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1224,9 +1267,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1244,9 +1288,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1264,9 +1309,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Marina Abramović"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1306,9 +1352,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1326,9 +1373,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1346,9 +1394,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Doris Salcedo"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1366,9 +1415,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Zarina Hashmi"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1386,9 +1436,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Teresa Margolles"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1406,9 +1457,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Marina Abramović"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1426,9 +1478,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Christian Boltanski"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1446,9 +1499,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Araya Rasdjarmrearnsook"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1466,9 +1520,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Ana Mendieta"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1486,9 +1541,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Atrabiliarios"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1506,9 +1562,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Home Is a Foreign Place"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1526,9 +1583,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "En el aire"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1546,9 +1604,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "The Artist Is Present"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1566,9 +1625,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Reserve of Dead Swiss"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1586,9 +1646,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "The Class"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1606,9 +1667,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Silueta Series"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1648,9 +1710,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1668,9 +1731,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1693,6 +1757,756 @@
         ]
       },
       "reviewed": "2026-11-04",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:97114e038b6e272cdb7ef71a152ae48d09999ed8d2139bbdccbc0266b282d56f",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:42eff3ba7ac94c58e49143b1c32b235f0e309e71dc1964901ae0fec0e691e34b",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:0be7ae828da874bf0ef70a7265c06355d8f2b271c831785bedce9cce448be2f7",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/lee-kang-so.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=7",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          11,
+          12,
+          15,
+          16
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:09a8008a137934e0177f04570210347deb9287ad42907d80331a1ac045526804",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/park-suk-won.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=7",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          9,
+          15
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:7d4cd69e6ba3bc02c0f8d3a15e7bafb2352edde315e7cd19ce5ac693d3ccfd6f",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=6",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          6,
+          7,
+          8,
+          11,
+          14,
+          15,
+          16
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:cae5c6b03d1505ffa0536e103587a0979ca2c229bbb81f3115e5c3ee2f47c763",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-youngjin.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=2",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          2,
+          7,
+          8,
+          15,
+          16
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:de6521a35730d87a9cc607dbb3f12ae1380ae05b71a4a25e7878ac4f82c86c6d",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=3",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          3,
+          6,
+          10,
+          14,
+          16
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:fa58ab4290673eb723bb0e2e74bdb6d1cd78d8d14ea95a638bca5f5cc46e8edb",
+      "subject": "https://doi.org/10.5281/zenodo.24088563",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=3",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          3,
+          6,
+          10,
+          11,
+          13,
+          14,
+          16
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:cdbb544cbb2706e4dd15cf25e735c43766bef80a05fe82ef7c51e06fa814dbc5",
+      "subject": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24088563",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24088563"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:9ead4b91f2393f3e4278869642b98b644d3bffbee7f800840a73980450449a67",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-documentary-supplement/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-documentary-supplement/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:68cdf03991b0b5805bfa9f97dda4d2f5aa40e4eb123993772fe441488f066b33",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-documentary-supplement/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-documentary-supplement/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:e882fcaf05f778781b2b5187604ce4e29e32e24fabad7a46c6eb35fbbf8a44c0",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/lee-kang-so.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=2",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:228bfee6e80829880d16736760aa4424629af1a4c524c98251377eb2bacc95a4",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/park-suk-won.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          3,
+          4,
+          10
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:89426d71dfe54e374e786b07ec9a00cee2c9b4bda00a51a73fc507188e23ce24",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          3,
+          5,
+          8,
+          10,
+          11
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:25cf988e171459c6c52853732ef9b2b0cea6b738273621ebd836cbee6d8daf4b",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-youngjin.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          3,
+          5,
+          10
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:46da311129abd30af781d3d4d6a40aed1aa83e245937584c1dce59b5efaf81e4",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=7",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          11
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:9e889807824891520c92650d5cf6f0ac18808e72e135b102171009b69a347453",
+      "subject": "https://doi.org/10.5281/zenodo.24088574",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=7",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          11
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:b37053bd586a38078dcb8438327f08ad8dcc02725c565e205bfc2002ee6ef0f2",
+      "subject": "https://www.museumofone.art/rai-documentary-supplement/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24088574",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-documentary-supplement/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24088574"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:37af9c062b2f17607445d32962e1cb80177d257084bbba7195f46414ac91a4f1",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:9cfd4a81f1ade0f4fd7e66d81a0c39b23b952dcd651740712dbb5cabbc9a793e",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:f5a9ab22c451141bdc9d33f2cc90f713b96718f64fff043bc7c1598c62ad725f",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          5,
+          6,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:3ed24189d7468ea971d603c08d5e864f13387b812002ef7207d16eb27e445e22",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-youngjin.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:aca92d8afdb04d3b83d68acb9c638fc5826e1bc4a4993d47e4587c08b8833ef7",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          2,
+          3,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:8399e64e89af90558e43137d78b74f1cf4d5ed56b6bd19dec479adb8647ab760",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          4,
+          5,
+          6,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:3da4b0ff267ce15e5076ac495005e7d577f0812de0ac4e9b1a9806815fac1dcd",
+      "subject": "https://www.museumofone.art/rai-extended-case-studies/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24088573",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24088573"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:7df00ad0ce8011c1d9e978e497df8cd6caf7bd4a08e9a4154da2e5ecb7bcf888",
+      "subject": "https://doi.org/10.5281/zenodo.24095308",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:ca9ee3f2a0d12787d8fa1e78d37a1737f7b087d65b439d1094c221a6b8855f1f",
+      "subject": "https://doi.org/10.5281/zenodo.24095308",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:bdbdc832d73f226470e81e2103513e711d16360ae017130b350a0754230cda27",
+      "subject": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24095308",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24095308"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:d3b7df51e8518a828bcc34e38e47d1890929e8b54f29300355dbb6b1860c1142",
+      "subject": "https://doi.org/10.5281/zenodo.24095953",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:9f1db16e64fdf14fc4204f7172c7ee9701db3b21db3a9d0148155aa5fceea57b",
+      "subject": "https://doi.org/10.5281/zenodo.24095953",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:2c69c2429a9d5e85ce7bf29299d6d20cd17f68837ee7a3e383069a8e29d03f2e",
+      "subject": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24095953",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24095953"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:6198e20345b8f339e7f4f7a65069d89a4b75645ba38b7582a096a874b6fc83e6",
+      "subject": "https://doi.org/10.5281/zenodo.24130993",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "The PDF and publisher record identify Dorian Vale as the sole editorial author. Selection, arrangement, framing and wording are his responsibility."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:2646ff42530a1de8fb033d7269d3992373ce7f32f43d1bf8743f3112d649e31f",
+      "subject": "https://doi.org/10.5281/zenodo.24130993",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "DataCite, the deposited PDF and the publisher page identify Museum of One as publisher. The publisher page also states Vale’s affiliation; no subject institution is assigned an affiliation role."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:f3475ff72ee345f1158747987966d0ac0ca55f3e084b1e25ba528bff01384f79",
+      "subject": "https://doi.org/10.5281/zenodo.24130993",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#has-scholarly-correspondent",
+      "object": "https://archive.museumofone.art/entities/alexander-viktorovich-markov.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Alexander Viktorovich Markov is the scholarly interlocutor and intellectual contributor whose positions are paraphrased in Vale’s editorial account. The original repository metadata retains his contributor type Other. He is not a coauthor or editor of this publication."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:c60120978893529964735d4f53b88b5badc9df3bf5a77680066b08a472b2d81e",
+      "subject": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24130993",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24130993"
+        ]
+      },
+      "reviewed": "2026-11-11",
       "reviewer": null,
       "unknowns": [
         "reviewer"

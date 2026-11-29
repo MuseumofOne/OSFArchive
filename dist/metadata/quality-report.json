@@ -1,7 +1,7 @@
 {
   "profile_version": "3.0.0",
   "scope": "Local source/profile and generated-output validation. No live registry or indexing verification.",
-  "records": 16,
+  "records": 22,
   "passed": true,
   "checks": {
     "profile": {
@@ -18,15 +18,15 @@
   },
   "dimensions": {
     "institutional_match_scope": {
-      "exact_edition": 7,
+      "exact_edition": 13,
       "version_family": 6,
       "work": 3
     },
-    "typed_relationships": 99,
-    "relationships_with_evidence": 99,
-    "relationships_with_review_date": 83,
-    "relationships_with_named_reviewer": 0,
-    "relationships_with_passage_locator": 0,
+    "typed_relationships": 134,
+    "relationships_with_evidence": 134,
+    "relationships_with_review_date": 118,
+    "relationships_with_named_reviewer": 16,
+    "relationships_with_passage_locator": 16,
     "title_level_isbn_format_unresolved": [
       "19864099",
       "19864115",
@@ -49,8 +49,30 @@
       "21786998",
       "19863790",
       "19863836",
-      "19863851"
+      "19863851",
+      "24088563",
+      "24088574",
+      "24088573",
+      "24095308",
+      "24095953",
+      "24130993"
     ]
   },
-  "interpretation": "Unknown or qualified values remain explicit. Structural success does not establish external authority assignment, factual certainty, or search-engine inclusion."
+  "interpretation": "Unknown or qualified values remain explicit. Structural success does not establish external authority assignment, factual certainty, or search-engine inclusion.",
+  "website_mirror": {
+    "records_checked": 133,
+    "classified_website_records": 100,
+    "source_declared_work_languages": 16,
+    "source_declared_document_languages": 133,
+    "language_unresolved": [],
+    "classified_without_subjects": [],
+    "classified_with_editorial_subjects": 24,
+    "date_issues": [],
+    "edition_relationship_issues": [],
+    "edition_relationship_counts": {
+      "exact_edition": 13,
+      "version_family": 6,
+      "work": 3
+    }
+  }
 }

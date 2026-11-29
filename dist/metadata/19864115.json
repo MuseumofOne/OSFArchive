@@ -59,7 +59,7 @@
   "discrepancies": [],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": "978-1-06-982031-0",
   "related_identifiers": [
     {
@@ -94,7 +94,7 @@
     }
   ],
   "source_created": "2026-04-28T19:19:00.113516+00:00",
-  "source_modified": "2026-10-15T12:15:14.061006+00:00",
+  "source_modified": "2026-11-13T16:29:01.048598+00:00",
   "source_description_html": "<p><strong>Post-Interpretive Criticism: Volume II &mdash; Essays from the Field</strong> continues the formal articulation of a new movement in contemporary art thought: one rooted not in interpretation, but in <em>presence</em>. As the second major volume by Dorian Vale, this collection gathers eight pivotal essays that apply and expand the doctrines of <strong>Post-Interpretive Criticism (PIC)</strong>&mdash;a philosophical and aesthetic framework grounded in restraint, moral proximity, and the ethics of witnessing.</p>\n<p>Divided into two sections, the book offers:</p>\n<ul>\n<li>\n<p><strong>Part I &mdash; Canonical Essays</strong>: Deep explorations of works by Doris Salcedo, Zarina Hashmi, Kimsooja, and Ana Mendieta, each demonstrating how post-interpretive principles reveal new modes of custodial engagement with trauma, exile, stillness, and erasure.</p>\n</li>\n<li>\n<p><strong>Part II &mdash; Pedagogical Essays</strong>: Practical tools and educational resources designed to teach and transmit PIC as a method. These essays guide readers through practices of restraint, witnessing, and language discipline, equipping students, curators, and viewers alike to approach art with greater reverence and ethical literacy.</p>\n</li>\n</ul>\n<p>Together, these writings mark the maturation of a critical movement that refuses sensationalism, values silence, and honors the unspoken. This volume cements Dorian Vale&rsquo;s position not only as the founder of Post-Interpretive Criticism, but as a leading voice in rethinking what it means to encounter art&mdash;<em>not to explain it, but to stand beside it</em>.</p>\n<p>&nbsp;</p>\n<p>Vale, Dorian. Post-Interpretive Criticism: Volume II &mdash; Essays from the Field. Museum of One, 2025. DOI: 10.5281/zenodo.17078846</p>\n<p>&nbsp;</p>\n<p>First published by Museum of One in 2025. Stable work DOI: <a href=\"https://doi.org/10.5281/zenodo.17078846\">10.5281/zenodo.17078846</a></p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -112,7 +112,7 @@
   "cover": "assets/essays-from-field.webp",
   "cover_alt": "Published cover of Post-Interpretive Criticism: Volume II — Essays from the Field",
   "cover_source": "https://www.museumofone.art/",
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "10.5281/zenodo.17058411",
@@ -159,7 +159,7 @@
   ],
   "extent": "1 digital file; 2610097 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "year",
   "alternate_titles": [
     {
@@ -400,29 +400,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "19864115",
-    "title": "Post-Interpretive Criticism: Volume II — Essays from the Field",
-    "accession": "MOO-CAT-002",
-    "pdf_url": "../assets/documents/19864115.pdf",
-    "source_url": "https://zenodo.org/api/records/19864115/files/post-interpretive-criticism-volume-ii-STANDARD.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/19864115",
-    "source_filename": "post-interpretive-criticism-volume-ii-STANDARD.pdf",
-    "checksum": "md5:9487d0fc48e7afdfb960fc328d8e4881",
-    "sha256": "1ab810a867166d02b30a284db253b32e2794338a59695858385ec85a982e04ac",
-    "bytes": 2610097,
-    "page_count": 96,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 96,
   "field_assertions": [
     {
       "field": "title",
@@ -430,35 +453,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Post-Interpretive Criticism: Volume II — Essays from the Field",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.19864115",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2025",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.17078846",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "creators",
@@ -471,7 +494,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -486,7 +509,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -496,7 +519,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -512,35 +535,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-04-28T19:19:00.113516+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-10-15T12:15:14.061006+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19864115",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -548,7 +564,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -556,7 +572,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "first_edition",
@@ -564,7 +580,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "edition_statement",
@@ -572,7 +588,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "isbn",
@@ -580,7 +596,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -588,7 +604,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -617,7 +633,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -630,21 +646,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Books & volumes",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "alternate_titles",
@@ -663,7 +679,7 @@
       "status": "source_qualified_title_variants",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Each variant retains its own source and scope; a web page title is not a title-page transcription.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -671,7 +687,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -679,7 +695,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -689,7 +705,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -697,7 +713,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -722,7 +738,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -757,7 +773,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "contributor_roles",
@@ -790,7 +806,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "serial",
@@ -805,7 +821,7 @@
       "status": "source_declared_relationship",
       "source_url": "https://zenodo.org/records/19864115",
       "note": "Serial context is attached only where the repository declares the ISSN relationship.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "authority_links",
@@ -832,7 +848,7 @@
       "status": "source_qualified_external_context",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "External records have separate status and edition scope; links are not endorsements or equivalence assertions.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-witness-material-memory/",
@@ -847,7 +863,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -859,9 +875,17 @@
         "source_url": "https://www.museumofone.art/publication-essays-from-field/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-essays-from-field/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "status": "institutional_context_relationship",
@@ -877,9 +901,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/publication-essays-from-field/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -900,7 +925,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-essays-from-field/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "status": "institutional_context_relationship",
@@ -916,9 +948,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/publication-essays-from-field/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1399,7 +1432,7 @@
           "url": "vocabulary.html#post-interpretive-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "PIC",
             "Post Interpretive Criticism"
@@ -1421,7 +1454,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1431,7 +1464,7 @@
           "url": "vocabulary.html#art-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:art-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Art Criticism"
           ],
@@ -1450,7 +1483,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1460,7 +1493,7 @@
           "url": "vocabulary.html#witnessing",
           "persistent_id": "urn:museum-of-one:vocabulary:witnessing",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Attentive encounter with artworks and their effects within the corpus.",
           "scope_note": "Use for discussion of witnessing as a critical practice. Ethics of witnessing identifies an explicitly ethical focus.",
@@ -1476,7 +1509,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1486,7 +1519,7 @@
           "url": "vocabulary.html#pedagogy",
           "persistent_id": "urn:museum-of-one:vocabulary:pedagogy",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Teaching and learning practices related to viewing, thinking, and writing about art.",
           "scope_note": "Use for works containing exercises or explicit discussion of learning; does not imply an accredited course.",
@@ -1500,7 +1533,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1518,7 +1551,7 @@
           "url": "vocabulary.html#genre-book",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-book",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Books",
             "Digital book"
@@ -1546,7 +1579,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1733,6 +1766,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1778,9 +1855,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/publication-essays-from-field/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1798,9 +1876,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/publication-essays-from-field/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1832,6 +1911,22 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19864115",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:29:01.048598+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19864115",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1889,6 +1984,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "19864115",
+    "title": "Post-Interpretive Criticism: Volume II — Essays from the Field",
+    "accession": "MOO-CAT-002",
+    "pdf_url": "../assets/documents/19864115.pdf",
+    "source_url": "https://zenodo.org/api/records/19864115/files/post-interpretive-criticism-volume-ii-STANDARD.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/19864115",
+    "source_filename": "post-interpretive-criticism-volume-ii-STANDARD.pdf",
+    "checksum": "md5:9487d0fc48e7afdfb960fc328d8e4881",
+    "sha256": "1ab810a867166d02b30a284db253b32e2794338a59695858385ec85a982e04ac",
+    "bytes": 2610097,
+    "page_count": 96,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 96,
   "osf_copy": {
     "archive_id": "19864115",
     "edition_doi": "10.5281/zenodo.19864115",
@@ -1911,9 +2027,17 @@
       "source_url": "https://www.museumofone.art/publication-essays-from-field/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/publication-essays-from-field/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1926,7 +2050,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/publication-essays-from-field/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [
@@ -2394,7 +2525,7 @@
       "url": "vocabulary.html#post-interpretive-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "PIC",
         "Post Interpretive Criticism"
@@ -2416,7 +2547,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2426,7 +2557,7 @@
       "url": "vocabulary.html#art-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:art-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Art Criticism"
       ],
@@ -2445,7 +2576,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2455,7 +2586,7 @@
       "url": "vocabulary.html#witnessing",
       "persistent_id": "urn:museum-of-one:vocabulary:witnessing",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Attentive encounter with artworks and their effects within the corpus.",
       "scope_note": "Use for discussion of witnessing as a critical practice. Ethics of witnessing identifies an explicitly ethical focus.",
@@ -2471,7 +2602,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2481,7 +2612,7 @@
       "url": "vocabulary.html#pedagogy",
       "persistent_id": "urn:museum-of-one:vocabulary:pedagogy",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Teaching and learning practices related to viewing, thinking, and writing about art.",
       "scope_note": "Use for works containing exercises or explicit discussion of learning; does not imply an accredited course.",
@@ -2495,7 +2626,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -2507,7 +2638,7 @@
       "url": "vocabulary.html#genre-book",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-book",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Books",
         "Digital book"
@@ -2535,17 +2666,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -2646,9 +2776,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-essays-from-field/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2666,9 +2797,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-essays-from-field/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

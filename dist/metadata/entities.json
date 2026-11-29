@@ -4,7 +4,8 @@
     "label": "Dorian Vale",
     "type": "Person",
     "variants": [
-      "Vale, Dorian"
+      "Vale, Dorian",
+      "Tarique"
     ],
     "identifiers": [
       {
@@ -17,7 +18,7 @@
         "status": "public_registry_profile_inspected"
       }
     ],
-    "summary": "Author of the selected publications in this catalogue.",
+    "summary": "Dorian Vale, the publishing name of Tarique, writes on Post-Interpretive Criticism, aesthetic experience and the ethics of art writing. This archive connects his books, field essays, methods and research working papers published by Museum of One.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -104,6 +105,36 @@
         "url": "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person",
         "label": "ORCID public person record",
         "note": "Credit name and Museum of One website URL inspected on 4 November 2026; minimal observation retained in the authority review receipt."
+      },
+      {
+        "url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "Published institutional record credits Dorian Vale and Museum of One."
+      },
+      {
+        "url": "https://www.museumofone.art/rai-documentary-supplement/",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "Published institutional record credits Dorian Vale and Museum of One."
+      },
+      {
+        "url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "label": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "note": "Published institutional record credits Dorian Vale and Museum of One."
+      },
+      {
+        "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "label": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+        "note": "Public institutional record identifies the publication author, publisher and selected edition DOI."
+      },
+      {
+        "url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+        "label": "Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art",
+        "note": "Public institutional record identifies the publication author, publisher and selected edition DOI."
+      },
+      {
+        "url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "label": "When Interpretation Becomes Authority",
+        "note": "The PDF and publisher record identify Dorian Vale as the sole editorial author. Selection, arrangement, framing and wording are his responsibility."
       }
     ],
     "record_links": [
@@ -111,99 +142,260 @@
         "record_id": "19864099",
         "relation": "author",
         "source_url": "https://www.museumofone.art/publication-foundational-essays/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-foundational-essays/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19864115",
         "relation": "author",
         "source_url": "https://www.museumofone.art/publication-essays-from-field/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-essays-from-field/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "23395654",
         "relation": "author",
         "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-threads-of-sand/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20383926",
         "relation": "author",
         "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "23430200",
         "relation": "author",
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "23428974",
         "relation": "author",
         "source_url": "https://www.museumofone.art/answerability/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "21715085",
         "relation": "author",
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "21241866",
         "relation": "author",
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20593003",
         "relation": "author",
         "source_url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19963428",
         "relation": "author",
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20100136",
         "relation": "author",
         "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20100139",
         "relation": "author",
         "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "21786998",
         "relation": "author",
         "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863790",
         "relation": "author",
         "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863836",
         "relation": "author",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863851",
         "relation": "author",
         "source_url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
-        "note": "The matching institutional publication record credits Dorian Vale as author."
+        "note": "The matching institutional publication record credits Dorian Vale as author.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
+      },
+      {
+        "record_id": "24088563",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/rai-documentary-supplement/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      {
+        "record_id": "24088573",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      {
+        "record_id": "24095308",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
+      },
+      {
+        "record_id": "24095953",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+        "note": "The public Museum of One publication record identifies Dorian Vale as author and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
+      },
+      {
+        "record_id": "24130993",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "note": "The PDF and publisher record identify Dorian Vale as the sole editorial author. Selection, arrangement, framing and wording are his responsibility.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-11"
   },
   {
     "id": "museum-of-one",
@@ -221,7 +413,7 @@
         "source_url": "https://www.museumofone.art/"
       }
     ],
-    "summary": "Publishing institution and source of contextual publication records for this selected archive.",
+    "summary": "Museum of One publishes the books, essays and research working papers described here and maintains their catalogue and contextual research records. Its Digital Archive Library connects public editions with their sources, subjects and research programmes.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -303,6 +495,36 @@
         "url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
         "label": "Language as Custody",
         "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+      },
+      {
+        "url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "Published institutional record credits Dorian Vale and Museum of One."
+      },
+      {
+        "url": "https://www.museumofone.art/rai-documentary-supplement/",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "Published institutional record credits Dorian Vale and Museum of One."
+      },
+      {
+        "url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "label": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "note": "Published institutional record credits Dorian Vale and Museum of One."
+      },
+      {
+        "url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "label": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+        "note": "Public institutional record identifies the publication author, publisher and selected edition DOI."
+      },
+      {
+        "url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+        "label": "Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art",
+        "note": "Public institutional record identifies the publication author, publisher and selected edition DOI."
+      },
+      {
+        "url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "label": "When Interpretation Becomes Authority",
+        "note": "DataCite, the deposited PDF and the publisher page identify Museum of One as publisher. The publisher page also states Vale’s affiliation; no subject institution is assigned an affiliation role."
       }
     ],
     "record_links": [
@@ -310,99 +532,260 @@
         "record_id": "19864099",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/publication-foundational-essays/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-foundational-essays/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19864115",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/publication-essays-from-field/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-essays-from-field/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "23395654",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-threads-of-sand/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20383926",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "23430200",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "23428974",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/answerability/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "21715085",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "21241866",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20593003",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19963428",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20100136",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "20100139",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "21786998",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863790",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863836",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863851",
         "relation": "publisher",
         "source_url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
-        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record."
+        "note": "The institutional work page identifies Museum of One as publisher of the web publication; repository edition details remain in the item record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
+      },
+      {
+        "record_id": "24088563",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/rai-documentary-supplement/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      {
+        "record_id": "24088573",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      {
+        "record_id": "24095308",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+        "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
+      },
+      {
+        "record_id": "24095953",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+        "note": "The public Museum of One publication record identifies Museum of One as publisher and links the selected edition DOI. Research subjects and holding institutions are not publication affiliations.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
+      },
+      {
+        "record_id": "24130993",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "note": "DataCite, the deposited PDF and the publisher page identify Museum of One as publisher. The publisher page also states Vale’s affiliation; no subject institution is assigned an affiliation role.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-11"
   },
   {
     "id": "hassan-sharif",
@@ -410,7 +793,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay studies Sharif’s Objects and captions Shopping Bags and Plastic Funnel and Aluminium Foil.",
+    "summary": "Hassan Sharif’s accumulations of ordinary materials are examined in Hassan Sharif’s Objects through repetition, labour, consumption and material fragility. Shopping Bags and Plastic Funnel and Aluminium Foil provide specific points of reference.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -424,9 +807,17 @@
         "record_id": "21241866",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "note": "The essay studies Sharif’s Objects and captions Shopping Bags and Plastic Funnel and Aluminium Foil."
+        "note": "The essay studies Sharif’s Objects and captions Shopping Bags and Plastic Funnel and Aluminium Foil.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Hassan Sharif"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "el-anatsui",
@@ -434,7 +825,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay studies the Man’s Cloth series and captions Old Man’s Cloth.",
+    "summary": "El Anatsui’s Man’s Cloth series brings discarded bottle caps, collective labour and historical memory into an inquiry about critical witnessing and reparation. Old Man’s Cloth is the named work reproduced in the essay.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -448,9 +839,17 @@
         "record_id": "20593003",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
-        "note": "The essay studies the Man’s Cloth series and captions Old Man’s Cloth."
+        "note": "The essay studies the Man’s Cloth series and captions Old Man’s Cloth.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
+          "precision": "named occurrence",
+          "text_quote": "El Anatsui"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "doris-salcedo",
@@ -458,7 +857,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses Atrabiliarios as a case of the continuing effect of an encounter.",
+    "summary": "Doris Salcedo’s Atrabiliarios appears in The Afterlife of the Work, where Dorian Vale examines how an encounter with art continues through memory and responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -472,9 +871,17 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses Atrabiliarios as a case of the continuing effect of an encounter."
+        "note": "The essay discusses Atrabiliarios as a case of the continuing effect of an encounter.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Doris Salcedo"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "zarina-hashmi",
@@ -482,7 +889,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses Home Is a Foreign Place.",
+    "summary": "Zarina Hashmi’s Home Is a Foreign Place is discussed in The Afterlife of the Work, where Dorian Vale examines how an encounter with art persists through memory, response and continuing responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -496,9 +903,17 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses Home Is a Foreign Place."
+        "note": "The essay discusses Home Is a Foreign Place.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Zarina Hashmi"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "teresa-margolles",
@@ -506,7 +921,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses En el aire.",
+    "summary": "Teresa Margolles appears in The Afterlife of the Work through En el aire. The essay considers the lasting effects of the viewer’s encounter and responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -520,9 +935,17 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses En el aire."
+        "note": "The essay discusses En el aire.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Teresa Margolles"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "marina-abramovic",
@@ -530,7 +953,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses the performance The Artist Is Present.",
+    "summary": "Marina Abramović appears in The Afterlife of the Work through The Artist Is Present. The essay considers the lasting effects of the viewer’s encounter and responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -549,15 +972,30 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses the performance The Artist Is Present."
+        "note": "The essay discusses the performance The Artist Is Present.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Marina Abramović"
+        },
+        "reviewed": "2026-11-05"
       },
       {
         "record_id": "19863790",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "note": "The essay discusses The Artist Is Present in its argument about moral proximity."
+        "note": "The essay discusses The Artist Is Present in its argument about moral proximity.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Marina Abramović"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "christian-boltanski",
@@ -565,7 +1003,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses Reserve of Dead Swiss.",
+    "summary": "Christian Boltanski appears in The Afterlife of the Work through Reserve of Dead Swiss. The essay considers the lasting effects of the viewer’s encounter and responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -579,9 +1017,17 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses Reserve of Dead Swiss."
+        "note": "The essay discusses Reserve of Dead Swiss.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Christian Boltanski"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "araya-rasdjarmrearnsook",
@@ -589,7 +1035,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses The Class.",
+    "summary": "Araya Rasdjarmrearnsook appears in The Afterlife of the Work through The Class. The essay considers the lasting effects of the viewer’s encounter and responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -603,9 +1049,17 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses The Class."
+        "note": "The essay discusses The Class.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Araya Rasdjarmrearnsook"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "ana-mendieta",
@@ -613,7 +1067,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses the Silueta Series.",
+    "summary": "Ana Mendieta appears in The Afterlife of the Work through Silueta Series. The essay considers the lasting effects of the viewer’s encounter and responsibility.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -627,9 +1081,17 @@
         "record_id": "19863836",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay discusses the Silueta Series."
+        "note": "The essay discusses the Silueta Series.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Ana Mendieta"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "eva-hesse",
@@ -637,7 +1099,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly names Expanded Expansion and its materials.",
+    "summary": "Eva Hesse appears in Art That Falls Apart through Expanded Expansion. The essay considers material instability and the ethics of witnessing.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -651,9 +1113,17 @@
         "record_id": "21715085",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "note": "The essay explicitly names Expanded Expansion and its materials."
+        "note": "The essay explicitly names Expanded Expansion and its materials.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Eva Hesse"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "felix-gonzalez-torres",
@@ -661,7 +1131,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay discusses “Untitled” (Portrait of Ross in L.A.).",
+    "summary": "Felix Gonzalez-Torres appears in Art That Falls Apart through “Untitled” (Portrait of Ross in L.A.). The essay considers material instability and the ethics of witnessing.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -675,9 +1145,17 @@
         "record_id": "21715085",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "note": "The essay discusses “Untitled” (Portrait of Ross in L.A.)."
+        "note": "The essay discusses “Untitled” (Portrait of Ross in L.A.).",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Felix Gonzalez-Torres"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "simon-maris",
@@ -685,7 +1163,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The abstract identifies Simon Maris as the artist of the portrait now titled Isabella.",
+    "summary": "Dorian Vale’s After the Interpretation Changes examines the circulation of descriptions of Simon Maris’s portrait Isabella, distinguishing title correction, later identification and historical evidence.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -699,25 +1177,45 @@
         "record_id": "23430200",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "note": "The abstract identifies Simon Maris as the artist of the portrait now titled Isabella."
+        "note": "The abstract identifies Simon Maris as the artist of the portrait now titled Isabella.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Simon Maris"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "shiraga-kazuo",
     "label": "Shiraga Kazuo",
     "type": "Person",
     "variants": [
-      "Kazuo Shiraga"
+      "Kazuo Shiraga",
+      "白髪一雄"
     ],
     "identifiers": [],
-    "summary": "The abstract identifies Shiraga Kazuo’s Challenging Mud as the principal case.",
+    "summary": "Dorian Vale’s Answerability examines Shiraga Kazuo’s Challenging Mud through artistic preparation, exhibition and documentary evidence, engaging the scholarship of Reiko Tomii and Namiko Kunimoto.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
         "url": "https://www.museumofone.art/answerability/",
         "label": "Answerability",
         "note": "The abstract identifies Shiraga Kazuo’s Challenging Mud as the principal case."
+      },
+      {
+        "url": "https://www.moma.org/artists/38972-kazuo-shiraga",
+        "label": "MoMA — Kazuo Shiraga",
+        "note": "Museum source corroborates the artist name and attribution of Challenging Mud; no equivalence of executions is inferred."
+      },
+      {
+        "url": "https://artplatform.go.jp/artists/A1478",
+        "label": "Art Platform Japan — Dictionary of Artists in Japan, Shiraga Kazuo",
+        "note": "The national artist dictionary explicitly identifies 白髪一雄 as the Japanese display name for Shiraga Kazuo; this source supports the name variant only.",
+        "reviewed": "2026-11-13"
       }
     ],
     "record_links": [
@@ -725,9 +1223,17 @@
         "record_id": "23428974",
         "relation": "artist discussed",
         "source_url": "https://www.museumofone.art/answerability/",
-        "note": "The abstract identifies Shiraga Kazuo’s Challenging Mud as the principal case."
+        "note": "The abstract identifies Shiraga Kazuo’s Challenging Mud as the principal case.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Shiraga Kazuo"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "reiko-tomii",
@@ -735,7 +1241,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The paper engages Tomii’s scholarship and records discussion and feedback. The source explicitly states that Tomii is not a coauthor and that no blanket endorsement or formal peer review is implied.",
+    "summary": "Reiko Tomii’s scholarship on operation in postwar Japanese art informs Answerability, Dorian Vale’s independently authored study of exhibition and historical evidence. Documented discussion and feedback are acknowledged separately from authorship, endorsement and formal peer review.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -749,9 +1255,17 @@
         "record_id": "23428974",
         "relation": "scholar discussed",
         "source_url": "https://www.museumofone.art/answerability/",
-        "note": "The paper engages Tomii’s scholarship and records discussion and feedback. The source explicitly states that Tomii is not a coauthor and that no blanket endorsement or formal peer review is implied."
+        "note": "The paper engages Tomii’s scholarship and records discussion and feedback. The source explicitly states that Tomii is not a coauthor and that no blanket endorsement or formal peer review is implied.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Reiko Tomii"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "namiko-kunimoto",
@@ -759,7 +1273,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The abstract identifies Kunimoto’s analysis as scholarship read alongside Tomii’s work; no coauthorship is asserted.",
+    "summary": "Answerability reads Namiko Kunimoto’s analysis of action, object, agency and selfhood alongside Reiko Tomii’s scholarship in its examination of Shiraga Kazuo’s Challenging Mud.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -773,25 +1287,39 @@
         "record_id": "23428974",
         "relation": "scholar discussed",
         "source_url": "https://www.museumofone.art/answerability/",
-        "note": "The abstract identifies Kunimoto’s analysis as scholarship read alongside Tomii’s work; no coauthorship is asserted."
+        "note": "The abstract identifies Kunimoto’s analysis as scholarship read alongside Tomii’s work; no coauthorship is asserted.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Namiko Kunimoto"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "alexander-viktorovich-markov",
     "label": "Alexander Viktorovich Markov",
     "type": "Person",
     "variants": [
-      "Alexander V. Markov"
+      "Alexander V. Markov",
+      "Александр Викторович Марков"
     ],
     "identifiers": [],
-    "summary": "The source records scholarly correspondence and a critical response. It explicitly states that Markov is not a coauthor and that this is not formal peer review or agreement with every proposal.",
+    "summary": "Alexander Viktorovich Markov is the scholarly correspondent and intellectual contributor in Dorian Vale’s editorial research dialogue When Interpretation Becomes Authority. His correspondence and critical response also inform the research context of Vale’s separately authored After the Interpretation Changes. The publication records distinguish these contributions from coauthorship, formal peer review and agreement with every proposal.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
         "label": "After the Interpretation Changes",
         "note": "The source records scholarly correspondence and a critical response. It explicitly states that Markov is not a coauthor and that this is not formal peer review or agreement with every proposal."
+      },
+      {
+        "url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "label": "When Interpretation Becomes Authority",
+        "note": "Alexander Viktorovich Markov is the scholarly interlocutor and intellectual contributor whose positions are paraphrased in Vale’s editorial account. The original repository metadata retains his contributor type Other. He is not a coauthor or editor of this publication."
       }
     ],
     "record_links": [
@@ -799,9 +1327,25 @@
         "record_id": "23430200",
         "relation": "scholarly correspondent",
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "note": "The source records scholarly correspondence and a critical response. It explicitly states that Markov is not a coauthor and that this is not formal peer review or agreement with every proposal."
+        "note": "The source records scholarly correspondence and a critical response. It explicitly states that Markov is not a coauthor and that this is not formal peer review or agreement with every proposal.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Alexander Viktorovich Markov"
+        },
+        "reviewed": "2026-11-05"
+      },
+      {
+        "record_id": "24130993",
+        "relation": "scholarly correspondent",
+        "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+        "note": "Alexander Viktorovich Markov is the scholarly interlocutor and intellectual contributor whose positions are paraphrased in Vale’s editorial account. The original repository metadata retains his contributor type Other. He is not a coauthor or editor of this publication.",
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-11"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-11"
   },
   {
     "id": "harald-szeemann",
@@ -809,7 +1353,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay connects Szeemann with When Attitudes Become Form; this is critical discussion, not an institutional affiliation.",
+    "summary": "The Curator’s Shadow examines Harald Szeemann in connection with When Attitudes Become Form, asking how curatorial decisions shape the encounter with art and claims of neutrality.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -823,9 +1367,17 @@
         "record_id": "19963428",
         "relation": "curator discussed",
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "note": "The essay connects Szeemann with When Attitudes Become Form; this is critical discussion, not an institutional affiliation."
+        "note": "The essay connects Szeemann with When Attitudes Become Form; this is critical discussion, not an institutional affiliation.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Harald Szeemann"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "okwui-enwezor",
@@ -833,7 +1385,7 @@
     "type": "Person",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay connects Enwezor with Documenta 11; this is critical discussion, not an institutional affiliation.",
+    "summary": "The Curator’s Shadow discusses Okwui Enwezor and Documenta 11 as part of its examination of curatorial authorship, exhibition context and the limits of neutrality.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -847,9 +1399,17 @@
         "record_id": "19963428",
         "relation": "curator discussed",
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "note": "The essay connects Enwezor with Documenta 11; this is critical discussion, not an institutional affiliation."
+        "note": "The essay connects Enwezor with Documenta 11; this is critical discussion, not an institutional affiliation.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Okwui Enwezor"
+        },
+        "reviewed": "2026-11-05"
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "shopping-bags",
@@ -857,7 +1417,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "Named in the image caption as a work by Hassan Sharif.",
+    "summary": "Shopping Bags, by Hassan Sharif, is discussed in Hassan Sharif’s Objects. The essay examines the work through ordinary materials, repetition and labour.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -881,7 +1441,8 @@
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "plastic-funnel-and-aluminium-foil",
@@ -889,7 +1450,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "Named in the image caption as a work by Hassan Sharif.",
+    "summary": "Plastic Funnel and Aluminium Foil, by Hassan Sharif, is discussed in Hassan Sharif’s Objects. The essay examines the work through ordinary materials, repetition and labour.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -903,7 +1464,14 @@
         "record_id": "21241866",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "note": "Named in the image caption as a work by Hassan Sharif."
+        "note": "Named in the image caption as a work by Hassan Sharif.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Plastic Funnel and Aluminium Foil"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -913,7 +1481,8 @@
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "old-mans-cloth",
@@ -921,7 +1490,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "Named in the image caption as a work by El Anatsui.",
+    "summary": "Old Man’s Cloth, by El Anatsui, is discussed in El Anatsui’s Man’s Cloth Series. The essay examines the work through discarded materials, historical memory and reparation.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -945,7 +1514,8 @@
         "source_url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "atrabiliarios",
@@ -953,7 +1523,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the installation to Doris Salcedo.",
+    "summary": "Atrabiliarios, by Doris Salcedo, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -967,7 +1537,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes the installation to Doris Salcedo."
+        "note": "The essay explicitly attributes the installation to Doris Salcedo.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Atrabiliarios"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -977,7 +1554,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "home-is-a-foreign-place",
@@ -985,7 +1563,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the woodcut portfolio to Zarina Hashmi.",
+    "summary": "Home Is a Foreign Place, by Zarina Hashmi, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -999,7 +1577,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes the woodcut portfolio to Zarina Hashmi."
+        "note": "The essay explicitly attributes the woodcut portfolio to Zarina Hashmi.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Home Is a Foreign Place"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1009,7 +1594,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "en-el-aire",
@@ -1017,7 +1603,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the installation to Teresa Margolles.",
+    "summary": "En el aire, by Teresa Margolles, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1031,7 +1617,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes the installation to Teresa Margolles."
+        "note": "The essay explicitly attributes the installation to Teresa Margolles.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "En el aire"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1041,7 +1634,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "the-artist-is-present",
@@ -1049,7 +1643,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the performance to Marina Abramović.",
+    "summary": "The Artist Is Present, by Marina Abramović, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1063,7 +1657,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes the performance to Marina Abramović."
+        "note": "The essay explicitly attributes the performance to Marina Abramović.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "The Artist Is Present"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1073,7 +1674,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "reserve-of-dead-swiss",
@@ -1081,7 +1683,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the work to Christian Boltanski.",
+    "summary": "Reserve of Dead Swiss, by Christian Boltanski, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1095,7 +1697,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes the work to Christian Boltanski."
+        "note": "The essay explicitly attributes the work to Christian Boltanski.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Reserve of Dead Swiss"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1105,7 +1714,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "the-class",
@@ -1113,7 +1723,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the work to Araya Rasdjarmrearnsook.",
+    "summary": "The Class, by Araya Rasdjarmrearnsook, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1127,7 +1737,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes the work to Araya Rasdjarmrearnsook."
+        "note": "The essay explicitly attributes the work to Araya Rasdjarmrearnsook.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "The Class"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1137,7 +1754,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "silueta-series",
@@ -1145,7 +1763,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes this series to Ana Mendieta. This is a series-level contextual record.",
+    "summary": "Silueta Series, by Ana Mendieta, is discussed in The Afterlife of the Work. The essay examines the work through the continuing effects of an encounter on the viewer.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1159,7 +1777,14 @@
         "record_id": "19863836",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
-        "note": "The essay explicitly attributes this series to Ana Mendieta. This is a series-level contextual record."
+        "note": "The essay explicitly attributes this series to Ana Mendieta. This is a series-level contextual record.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Silueta Series"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1169,7 +1794,8 @@
         "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "expanded-expansion",
@@ -1177,7 +1803,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the work to Eva Hesse.",
+    "summary": "Expanded Expansion, by Eva Hesse, is discussed in Art That Falls Apart. The essay examines the work through material change and the responsibilities of witnessing.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1191,7 +1817,14 @@
         "record_id": "21715085",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "note": "The essay explicitly attributes the work to Eva Hesse."
+        "note": "The essay explicitly attributes the work to Eva Hesse.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Expanded Expansion"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1201,7 +1834,8 @@
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "untitled-portrait-of-ross-in-la",
@@ -1209,7 +1843,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay explicitly attributes the work to Felix Gonzalez-Torres.",
+    "summary": "“Untitled” (Portrait of Ross in L.A.), by Felix Gonzalez-Torres, is discussed in Art That Falls Apart. The essay examines the work through material change and the responsibilities of witnessing.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1233,7 +1867,8 @@
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "isabella",
@@ -1241,7 +1876,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The abstract identifies the current title and artist. The changing catalogue title is the subject of the paper; historic terminology is not adopted as the preferred label.",
+    "summary": "Simon Maris’s portrait Isabella is the central case in After the Interpretation Changes, which traces title correction and later identification across catalogue descriptions and repository records.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1255,7 +1890,14 @@
         "record_id": "23430200",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "note": "The abstract identifies the current title and artist. The changing catalogue title is the subject of the paper; historic terminology is not adopted as the preferred label."
+        "note": "The abstract identifies the current title and artist. The changing catalogue title is the subject of the paper; historic terminology is not adopted as the preferred label.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Isabella"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1265,7 +1907,8 @@
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "challenging-mud",
@@ -1273,7 +1916,7 @@
     "type": "Artwork",
     "variants": [],
     "identifiers": [],
-    "summary": "The abstract identifies the title and artist. Different executions and the relationship between action and displayed result are examined in the paper; this record does not merge those events into a single documented object.",
+    "summary": "Shiraga Kazuo’s Challenging Mud is the principal case in Answerability. The paper examines preparation, action and anticipated display while distinguishing different executions and the evidence supporting each historical claim.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1287,7 +1930,14 @@
         "record_id": "23428974",
         "relation": "artwork discussed",
         "source_url": "https://www.museumofone.art/answerability/",
-        "note": "The abstract identifies the title and artist. Different executions and the relationship between action and displayed result are examined in the paper; this record does not merge those events into a single documented object."
+        "note": "The abstract identifies the title and artist. Different executions and the relationship between action and displayed result are examined in the paper; this record does not merge those events into a single documented object.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Challenging Mud"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1297,7 +1947,8 @@
         "source_url": "https://www.museumofone.art/answerability/",
         "note": "Creator attribution stated in the linked essay or image caption."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "when-attitudes-become-form",
@@ -1305,7 +1956,7 @@
     "type": "Exhibition",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay names this exhibition in its discussion of Harald Szeemann and curatorial authorship.",
+    "summary": "When Attitudes Become Form provides a case for examining Harald Szeemann’s curatorial authorship in The Curator’s Shadow, an essay on how exhibition decisions condition encounters with art.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1319,7 +1970,14 @@
         "record_id": "19963428",
         "relation": "exhibition discussed",
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "note": "The essay names this exhibition in its discussion of Harald Szeemann and curatorial authorship."
+        "note": "The essay names this exhibition in its discussion of Harald Szeemann and curatorial authorship.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "When Attitudes Become Form"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1329,7 +1987,8 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The essay names this exhibition in its discussion of Harald Szeemann and curatorial authorship."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
   },
   {
     "id": "documenta-11",
@@ -1337,7 +1996,7 @@
     "type": "Exhibition",
     "variants": [],
     "identifiers": [],
-    "summary": "The essay names this exhibition in its discussion of Okwui Enwezor and curatorial context.",
+    "summary": "Documenta 11 appears in The Curator’s Shadow through its discussion of Okwui Enwezor, exhibition context and curatorial authorship.",
     "authority_status": "Locally maintained, source-qualified contextual record",
     "sources": [
       {
@@ -1351,7 +2010,14 @@
         "record_id": "19963428",
         "relation": "exhibition discussed",
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "note": "The essay names this exhibition in its discussion of Okwui Enwezor and curatorial context."
+        "note": "The essay names this exhibition in its discussion of Okwui Enwezor and curatorial context.",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Documenta 11"
+        },
+        "reviewed": "2026-11-05"
       }
     ],
     "relationships": [
@@ -1361,6 +2027,646 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The essay names this exhibition in its discussion of Okwui Enwezor and curatorial context."
       }
-    ]
+    ],
+    "description_reviewed": "2026-11-05"
+  },
+  {
+    "id": "dong-yeon-koh",
+    "label": "Dong-Yeon Koh",
+    "type": "Person",
+    "variants": [
+      "Koh Dongyeon",
+      "Koh, Dong-Yeon"
+    ],
+    "identifiers": [],
+    "summary": "Dong-Yeon Koh and Dorian Vale discuss interpretation, aesthetic experience, anonymity and the critical subject in The Conversation, originally hosted on Koh’s website. Their developing book, Between Image and Interpretation: On Restraint, is recorded separately from the published exchange.",
+    "authority_status": "Locally maintained, source-qualified contextual record",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/dong-yeon-koh/",
+        "label": "Public exchange and programme record",
+        "note": "Public status and contribution scope reviewed 5 November 2026."
+      },
+      {
+        "url": "https://www.dongyeonkoh.com/conversation",
+        "label": "The Conversation — original host",
+        "note": "Original conversation host; contributions remain attributed individually."
+      }
+    ],
+    "record_links": [],
+    "web_links": [
+      {
+        "url": "https://www.museumofone.art/dong-yeon-koh/",
+        "relation": "dialogue participant",
+        "source_url": "https://www.museumofone.art/dong-yeon-koh/",
+        "note": "Dong-Yeon Koh and Dorian Vale discuss interpretation, aesthetic experience, anonymity and the critical subject in The Conversation, originally hosted on Koh’s website. Their developing book, Between Image and Interpretation: On Restraint, is recorded separately from the published exchange.",
+        "reviewed": "2026-11-05",
+        "status": "published conversation; book in development"
+      }
+    ],
+    "description_reviewed": "2026-11-05"
+  },
+  {
+    "id": "paul-gladston",
+    "label": "Paul Gladston",
+    "type": "Person",
+    "variants": [],
+    "identifiers": [],
+    "summary": "Paul Gladston and Dorian Vale are developing a written dialogue on witnessing, Chinese aesthetics, critical polylogue and curatorial afterlives. The public programme records returned responses and a planned follow-up; the conversation manuscript remains unpublished.",
+    "authority_status": "Locally maintained, source-qualified contextual record",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/paul-gladston/",
+        "label": "Public exchange and programme record",
+        "note": "Public status and contribution scope reviewed 5 November 2026."
+      },
+      {
+        "url": "https://www.unsw.edu.au/staff/paul-gladston",
+        "label": "UNSW — Paul Gladston",
+        "note": "Identity source only. The Museum of One exchange is an individual scholarly dialogue."
+      }
+    ],
+    "record_links": [],
+    "web_links": [
+      {
+        "url": "https://www.museumofone.art/paul-gladston/",
+        "relation": "dialogue participant",
+        "source_url": "https://www.museumofone.art/paul-gladston/",
+        "note": "Paul Gladston and Dorian Vale are developing a written dialogue on witnessing, Chinese aesthetics, critical polylogue and curatorial afterlives. The public programme records returned responses and a planned follow-up; the conversation manuscript remains unpublished.",
+        "reviewed": "2026-11-05",
+        "status": "in development"
+      }
+    ],
+    "description_reviewed": "2026-11-05"
+  },
+  {
+    "id": "lee-kang-so",
+    "label": "Lee Kang-so",
+    "type": "Person",
+    "variants": [
+      "이강소"
+    ],
+    "identifiers": [],
+    "summary": "Artist discussed in the published RAI research documents. ",
+    "authority_status": "Local contextual authority; no unverified external identifier assigned",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=7",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "PDF file pages 7, 11, 12, 15, 16. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=2",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "PDF file pages 2, 3, 4, 8, 9, 10, 11. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    ],
+    "record_links": [
+      {
+        "record_id": "24088563",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=7",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            11,
+            12,
+            15,
+            16
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=2",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            2,
+            3,
+            4,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      }
+    ],
+    "relationships": [],
+    "name_source": "English/Hangul pairing retained from the previously verified public RAI artist indexes; PDF locators independently checked for the English label."
+  },
+  {
+    "id": "park-suk-won",
+    "label": "Park Suk-won",
+    "type": "Person",
+    "variants": [
+      "박석원"
+    ],
+    "identifiers": [],
+    "summary": "Artist discussed in the published RAI research documents. ",
+    "authority_status": "Local contextual authority; no unverified external identifier assigned",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=7",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "PDF file pages 7, 9, 15. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "PDF file pages 3, 4, 10. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    ],
+    "record_links": [
+      {
+        "record_id": "24088563",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=7",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            9,
+            15
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            3,
+            4,
+            10
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      }
+    ],
+    "relationships": [],
+    "name_source": "English/Hangul pairing retained from the previously verified public RAI artist indexes; PDF locators independently checked for the English label."
+  },
+  {
+    "id": "sung-neung-kyung",
+    "label": "Sung Neung Kyung",
+    "type": "Person",
+    "variants": [
+      "성능경"
+    ],
+    "identifiers": [],
+    "summary": "Artist discussed in the published RAI research documents. ",
+    "authority_status": "Local contextual authority; no unverified external identifier assigned",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=6",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "PDF file pages 6, 7, 8, 11, 14, 15, 16. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "PDF file pages 3, 5, 8, 10, 11. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+        "label": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "note": "PDF file pages 5, 6, 7, 9. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    ],
+    "record_links": [
+      {
+        "record_id": "24088563",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=6",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            6,
+            7,
+            8,
+            11,
+            14,
+            15,
+            16
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            3,
+            5,
+            8,
+            10,
+            11
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088573",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      }
+    ],
+    "relationships": [],
+    "name_source": "English/Hangul pairing retained from the previously verified public RAI artist indexes; PDF locators independently checked for the English label."
+  },
+  {
+    "id": "kim-youngjin",
+    "label": "Kim Youngjin",
+    "type": "Person",
+    "variants": [
+      "김영진"
+    ],
+    "identifiers": [],
+    "summary": "Artist discussed in the published RAI research documents. MMCA explicitly identifies this artist as KIM Youngjin b / 김영진 b; do not merge other people sharing this name.",
+    "authority_status": "Local contextual authority; no unverified external identifier assigned",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=2",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "PDF file pages 2, 7, 8, 15, 16. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "PDF file pages 3, 5, 10. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+        "label": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "note": "PDF file pages 7, 8, 9. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    ],
+    "record_links": [
+      {
+        "record_id": "24088563",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=2",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            2,
+            7,
+            8,
+            15,
+            16
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=3",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            3,
+            5,
+            10
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088573",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            8,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      }
+    ],
+    "relationships": [],
+    "name_source": "English/Hangul pairing retained from the previously verified public RAI artist indexes; PDF locators independently checked for the English label."
+  },
+  {
+    "id": "kim-yong-ik",
+    "label": "Kim Yong-Ik",
+    "type": "Person",
+    "variants": [
+      "김용익"
+    ],
+    "identifiers": [],
+    "summary": "Artist discussed in the published RAI research documents. ",
+    "authority_status": "Local contextual authority; no unverified external identifier assigned",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=3",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "PDF file pages 3, 6, 10, 14, 16. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=7",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "PDF file pages 7, 11. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+        "label": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "note": "PDF file pages 2, 3, 7, 9. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    ],
+    "record_links": [
+      {
+        "record_id": "24088563",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=3",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            3,
+            6,
+            10,
+            14,
+            16
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=7",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            11
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088573",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      }
+    ],
+    "relationships": [],
+    "name_source": "English/Hangul pairing retained from the previously verified public RAI artist indexes; PDF locators independently checked for the English label."
+  },
+  {
+    "id": "rim-dong-sik",
+    "label": "Rim Dong Sik",
+    "type": "Person",
+    "variants": [
+      "임동식"
+    ],
+    "identifiers": [],
+    "summary": "Artist discussed in the published RAI research documents. ",
+    "authority_status": "Local contextual authority; no unverified external identifier assigned",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=3",
+        "label": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+        "note": "PDF file pages 3, 6, 10, 11, 13, 14, 16. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=7",
+        "label": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+        "note": "PDF file pages 7, 11. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      },
+      {
+        "url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+        "label": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "note": "PDF file pages 4, 5, 6, 7, 9. Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    ],
+    "record_links": [
+      {
+        "record_id": "24088563",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/01_RAI_Main_Paper_Dorian_Vale.pdf#page=3",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            3,
+            6,
+            10,
+            11,
+            13,
+            14,
+            16
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088574",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/02_RAI_Documentary_Supplement_Dorian_Vale.pdf#page=7",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            11
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      {
+        "record_id": "24088573",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      }
+    ],
+    "relationships": [],
+    "name_source": "English/Hangul pairing retained from the previously verified public RAI artist indexes; PDF locators independently checked for the English label."
+  },
+  {
+    "id": "lu-peng",
+    "label": "Lü Peng",
+    "type": "Person",
+    "variants": [
+      "吕澎",
+      "Lu Peng"
+    ],
+    "identifiers": [],
+    "summary": "Lü Peng (吕澎), a Chinese art historian and curator, wrote the first published response in a dialogue with Dorian Vale on Post-Interpretive Criticism and Chinese art historiography.",
+    "authority_status": "Locally maintained, source-qualified contextual record",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/lu-peng/#part-01",
+        "label": "Lü Peng’s response — Museum of One",
+        "note": "The dialogue presents this instalment under Lü Peng’s byline and records the original WeChat publication."
+      },
+      {
+        "url": "https://mp.weixin.qq.com/s?__biz=MzcwMjM0ODE2MA==&mid=2247484270&idx=1&sn=952491480f89063073fab6733076da9d&chksm=f493ed81c3e46497d3af3ce3364ad594944d78e235c318c5f7ad88d5a8ef70e10facfdcc9a73&cur_album_id=4787993867315052553&scene=189#wechat_redirect",
+        "label": "Lü Peng’s original response — Lü Peng – Art History, WeChat",
+        "note": "Original publication linked by the Museum of One edition, dated 15 November 2026."
+      },
+      {
+        "url": "https://www.museumofone.art/research-chinese-art-historiography/#programme-record",
+        "label": "Historical Explanation and Chinese Art Historiography — programme record",
+        "note": "Museum of One’s programme follows Lü Peng’s proposal to test the dialogue’s questions through particular works and historical cases."
+      },
+      {
+        "url": "https://cdn.aaa.org.hk/_source/Collection_documents/lu-peng-archive.pdf",
+        "label": "Asia Art Archive — Lu Peng archive",
+        "note": "Independent name and research context source."
+      }
+    ],
+    "record_links": [],
+    "web_links": [
+      {
+        "url": "https://www.museumofone.art/lu-peng/",
+        "relation": "dialogue participant",
+        "evidence_scope": "published dialogue record",
+        "source_url": "https://www.museumofone.art/lu-peng/",
+        "note": "Author of the response published on 15 November 2026 on the Lü Peng – Art History WeChat account. The exchange also includes a separately attributed reply by Dorian Vale.",
+        "reviewed": "2026-11-23",
+        "status": "published dialogue"
+      }
+    ],
+    "description_reviewed": "2026-11-23"
+  },
+  {
+    "id": "tomoki-akimaru",
+    "label": "Tomoki Akimaru",
+    "type": "Person",
+    "variants": [
+      "秋丸知貴",
+      "Akimaru Tomoki"
+    ],
+    "identifiers": [],
+    "summary": "Tomoki Akimaru (秋丸知貴) and Dorian Vale are the credited participants in On Post-Interpretive Criticism, a dialogue published in English and Japanese by Art Criticism+ / AICA Japan.",
+    "authority_status": "Locally maintained, source-qualified contextual record",
+    "sources": [
+      {
+        "url": "https://www.museumofone.art/tomoki-akimaru/",
+        "label": "Museum of One — archived dialogue and citation",
+        "note": "The archival presentation cites both interlocutors and links to the published English and Japanese texts."
+      },
+      {
+        "url": "https://critique.aicajapan.com/19726",
+        "label": "Art Criticism+ / AICA Japan — original English publication",
+        "note": "Published 5 September 2026 with both interlocutors named."
+      },
+      {
+        "url": "https://critique.aicajapan.com/19740",
+        "label": "Art Criticism+ / AICA Japan — original Japanese publication",
+        "note": "Published 5 September 2026 with both interlocutors named."
+      },
+      {
+        "url": "https://critique.aicajapan.com/author/akimarut",
+        "label": "Art Criticism+ — Tomoki Akimaru author page",
+        "note": "The original publication outlet’s author page links both language editions."
+      }
+    ],
+    "record_links": [],
+    "web_links": [
+      {
+        "url": "https://www.museumofone.art/tomoki-akimaru/",
+        "relation": "dialogue participant",
+        "evidence_scope": "published dialogue record",
+        "source_url": "https://www.museumofone.art/tomoki-akimaru/",
+        "note": "Akimaru and Vale are the participants credited in the published dialogue. Art Criticism+ / AICA Japan published the English and Japanese texts on 5 September 2026.",
+        "reviewed": "2026-11-23",
+        "status": "published bilingual dialogue"
+      }
+    ],
+    "description_reviewed": "2026-11-23"
   }
 ]

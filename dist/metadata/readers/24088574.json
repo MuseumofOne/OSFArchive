@@ -1,0 +1,20 @@
+{
+  "id": "24088574",
+  "title": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+  "accession": "MOO-CAT-018",
+  "pdf_url": "../assets/documents/24088574.pdf",
+  "source_url": "https://zenodo.org/api/records/24088574/files/02_RAI_Documentary_Supplement_Dorian_Vale.pdf/content",
+  "zenodo_url": "https://zenodo.org/records/24088574",
+  "source_filename": "02_RAI_Documentary_Supplement_Dorian_Vale.pdf",
+  "checksum": "md5:1d066f2c77de147bc382928cf42eca56",
+  "sha256": "c4358a5f6f736700bfdd298cb4bbaac372b954929723bad4c1eb06bb28c15a46",
+  "bytes": 334348,
+  "page_count": 11,
+  "verified_at": "2026-11-10",
+  "checksum_match": true,
+  "rights": {
+    "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+    "url": "https://rightsstatements.org/vocab/InC/1.0/"
+  },
+  "role": "Local reading copy; original repository file retained unchanged"
+}

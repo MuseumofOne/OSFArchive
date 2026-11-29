@@ -21,7 +21,7 @@
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.19863836"
       },
-      "lastReviewed": "2026-11-04",
+      "lastReviewed": "2026-11-13",
       "breadcrumb": {
         "@id": "https://archive.museumofone.art/items/19863836.html#breadcrumb"
       }
@@ -64,7 +64,7 @@
         "propertyID": "Local catalogue identifier",
         "value": "MOO-CAT-015"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-11-13",
       "isBasedOn": [
         {
           "@id": "https://zenodo.org/records/19863836"
@@ -254,15 +254,15 @@
     },
     {
       "@type": "Organization",
-      "@id": "https://archive.museumofone.art/items/19863836.html#source-contributor-4",
+      "@id": "https://archive.museumofone.art/items/19863836.html#source-contributor-2",
       "name": "Museum Of One"
     },
     {
       "@type": "Role",
-      "@id": "https://archive.museumofone.art/items/19863836.html#source-role-4",
+      "@id": "https://archive.museumofone.art/items/19863836.html#source-role-2",
       "roleName": "RightsHolder",
       "contributor": {
-        "@id": "https://archive.museumofone.art/items/19863836.html#source-contributor-4"
+        "@id": "https://archive.museumofone.art/items/19863836.html#source-contributor-2"
       }
     },
     {
@@ -342,6 +342,7 @@
         "value": "10.5281/zenodo.19863836"
       },
       "datePublished": "2026",
+      "inLanguage": "en",
       "keywords": [
         "Post-Interpretive Criticism",
         "Stillmark Theory",
@@ -436,7 +437,7 @@
       ],
       "contributor": [
         {
-          "@id": "https://archive.museumofone.art/items/19863836.html#source-role-4"
+          "@id": "https://archive.museumofone.art/items/19863836.html#source-role-2"
         }
       ]
     },
@@ -451,7 +452,7 @@
         "@id": "https://zenodo.org/#repository"
       },
       "dateCreated": "2026-04-28T18:52:53.714810+00:00",
-      "dateModified": "2026-04-28T18:52:54.111962+00:00"
+      "dateModified": "2026-11-13T16:26:25.262271+00:00"
     },
     {
       "@type": "Organization",

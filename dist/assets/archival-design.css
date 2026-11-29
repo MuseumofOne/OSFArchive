@@ -27,6 +27,7 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
 .archive-registry .collection-tree summary span,
 .archive-registry .tree-note { font-size: 10px; line-height: 1.7; color: var(--muted); }
 .archive-registry .tree-root { font: 19px/1.4 var(--serif); }
+.archive-registry .tree-branch > a[aria-current="page"] { color: var(--wine); font-weight: bold; }
 .archive-registry .tree-tools a { font-size: 12px; line-height: 1.6; padding-block: 8px; }
 .archive-registry .tree-group ul a { font-size: 12px; line-height: 1.6; }
 .archive-registry .tree-group small { font-size: 11px; }
@@ -120,7 +121,7 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
 .quality-grid > div { border: 1px solid var(--line); padding: 20px; }
 .quality-grid strong { display: block; font: 36px var(--serif); }
 .quality-grid span { font-size: 12px; }
-@media (max-width: 1190px) {
+@media (max-width: 1100px) {
   .archive-registry .archive-workspace { display: block; }
   .archive-registry .collection-tree { margin-bottom: 24px; padding-block: 12px; }
   .archive-registry .collection-tree > details > summary { display: flex; flex-wrap: wrap; gap: 7px 20px; align-items: center; padding-block: 5px; }
@@ -140,7 +141,7 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
   .archive-registry .registry-index-row strong { font-size: 25px; }
   .archive-registry .registry-index-head { flex-wrap: wrap; gap: 12px; }
   .archive-registry .hero { grid-template-columns: 1fr; }
-  .archive-registry .item-head, .archive-registry .item-layout { grid-template-columns: 1fr; }
+  .archive-registry .item-head, .archive-registry .item-layout { grid-template-columns: minmax(0, 1fr); }
   .archive-registry .catalogue-card { padding: 10px; }
   .archive-registry .book-card h3 { font-size: 21px; }
   .archive-registry .metadata div { grid-template-columns: 1fr; gap: 4px; }
@@ -171,18 +172,49 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
   font-size: .8125rem;
   margin-top: .4rem;
 }
+/* Publication records are complete cards, including the first and last in a row.
+   Generic route links use open edges and asymmetric padding; those rules must
+   not carry into the catalogue or the website publication grid. */
+.archive-registry .publication-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 20px;
+  border: 0;
+  align-items: start;
+}
+.archive-registry .publication-card {
+  min-width: 0;
+  padding: clamp(18px, 2vw, 26px);
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
 .archive-registry .publication-card .eyebrow {
-  margin: 0 0 .55rem;
+  margin: 0 0 14px;
+  font: 12px/1.65 var(--mono);
+  letter-spacing: .04em;
+  color: var(--muted);
+  align-items: baseline;
+}
+.archive-registry .publication-card .eyebrow::before {
+  flex: 0 0 5px;
+}
+.archive-registry .publication-card h3 {
+  font: 400 clamp(22px, 1.7vw, 24px)/1.32 var(--serif);
+  letter-spacing: -.015em;
+  margin: 0 0 16px;
 }
 .archive-registry .publication-card h3 a {
   color: inherit;
   text-decoration: underline;
-  text-decoration-thickness: .06em;
+  text-decoration-thickness: .045em;
   text-underline-offset: .16em;
 }
-.archive-registry .publication-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+.archive-registry .publication-card p {
+  max-width: none;
+  font-size: 15px;
+  line-height: 1.75;
+  margin: 0 0 14px;
 }
+.archive-registry .publication-card > :last-child { margin-bottom: 0; }
 
 .archive-registry .catalogue-website-card[hidden] {
   display: none;
@@ -206,6 +238,49 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
 .archive-registry .catalogue-layout .result-toolbar {
   flex-wrap: wrap;
   gap: .75rem;
+  font-size: .8125rem;
+  --catalogue-control-height: 2.375rem;
+}
+.archive-registry .catalogue-layout .result-toolbar select {
+  height: var(--catalogue-control-height);
+}
+.archive-registry .catalogue-layout .view-switch button,
+.archive-registry .catalogue-layout .result-toolbar select {
+  min-height: 2.375rem;
+  font-size: inherit;
+  line-height: 1.35;
+}
+.archive-registry .catalogue-layout .view-switch button {
+  padding-inline: .75rem;
+}
+.archive-registry .catalogue-grid .record-tools {
+  justify-content: flex-start;
+  column-gap: .75rem;
+  row-gap: .125rem;
+}
+.archive-registry .catalogue-grid .record-tools .record-collection {
+  flex-basis: 100%;
+  max-width: none;
+  font-size: .6875rem;
+  line-height: 1.5;
+}
+.archive-registry .catalogue-grid .record-tools :is(.read-record, .save-record) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.375rem;
+  max-width: 100%;
+  font-size: .8125rem;
+  line-height: 1.35;
+  white-space: normal;
+  color: var(--wine);
+}
+@media (pointer: coarse) {
+  .archive-registry .catalogue-layout .result-toolbar { --catalogue-control-height: 2.75rem; }
+  .archive-registry .catalogue-layout .view-switch button,
+  .archive-registry .catalogue-layout .result-toolbar select,
+  .archive-registry .catalogue-grid .record-tools :is(.read-record, .save-record) {
+    min-height: 2.75rem;
+  }
 }
 
 /* Preserve reading width before fitting another book onto the shelf. */
@@ -288,6 +363,9 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
   outline: 2px solid var(--wine);
   outline-offset: 3px;
 }
+.archive-registry :is(.archive-note, .reader-shell) a:focus-visible {
+  outline-color: var(--brass);
+}
 
 .archive-registry .book-card .card-abstract {
   font: .875rem/1.65 var(--sans);
@@ -300,6 +378,23 @@ body.archive-registry { background: var(--paper); font-size: 16px; }
 .archive-registry .record-tools {
   flex-wrap: wrap;
   row-gap: .5rem;
+}
+@media (max-width: 760px) {
+  .archive-registry[data-page="index.html"] .record-tools .save-record {
+    min-inline-size: 2.75rem;
+    min-block-size: 2.75rem;
+    font-size: .8125rem;
+  }
+  .archive-registry .collection-tree > details:not([open]) {
+    padding-block: .5625rem;
+  }
+  .archive-registry .collection-tree > details:not([open]) > summary {
+    gap: 3px 8px;
+    padding-block: 0;
+  }
+  .archive-registry .collection-tree > details:not([open]) > summary > [data-tree-total-breakdown] {
+    display: none;
+  }
 }
 
 @media (max-width: 420px) {
@@ -373,6 +468,12 @@ body.archive-registry {
   border-color: #a28c64;
   color: #eee4d0;
   background: transparent;
+}
+.archive-registry .filter-note a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding-block: 2px;
 }
 .archive-registry .reading-list-button span {
   background: #d6bd88;
@@ -481,4 +582,121 @@ body.archive-registry {
   .archive-registry .utility { color: #444; border-color: #888; }
   .archive-registry .archive-note { background: white; color: #222; }
   .archive-registry .archive-note :is(p, a, .eyebrow) { color: #222; }
+}
+
+/* The reader shares the archive's cloth, brass and parchment surfaces. */
+.archive-registry .reader-shell {
+  --reader-bg: var(--cloth);
+  --reader-panel: #30382d;
+  --reader-rule: #8c7953;
+  --reader-paper: var(--paper);
+  color: var(--reader-paper);
+  border-color: var(--reader-rule);
+}
+.archive-registry .reader-shell :is(.reader-header, #reader-thumbnails, input[type=number]) {
+  background: #20231e;
+  border-color: var(--reader-rule);
+}
+.archive-registry .reader-shell #reader-stage {
+  background: radial-gradient(ellipse at center, var(--reader-panel), var(--reader-bg) 72%);
+}
+.archive-registry .reader-shell :is(.reader-header small, #reader-controls label, #reader-status) { color: #d8cbb2; }
+.archive-registry .reader-shell a { color: #dfc795; }
+@media (min-width: 1101px) {
+  .archive-registry[data-page^="read/"] .archive-workspace > .archive-workbench { grid-area: 1 / 2; }
+  .archive-registry[data-page^="read/"] .archive-workspace > .collection-tree { grid-area: 1 / 1; }
+}
+@media (max-width: 760px) {
+  .archive-registry[data-page^="read/"] .utility { padding-block: .45rem; }
+  .archive-registry[data-page^="read/"] .header { padding-block: .75rem; row-gap: .625rem; }
+  .archive-registry[data-page^="read/"] .nav { gap: .5rem .875rem; }
+  .archive-registry[data-page^="read/"] .archive-workspace { padding-top: .75rem; }
+  .archive-registry[data-page^="read/"] .reader-breadcrumb { padding-top: 0; }
+}
+.archive-registry .reader-shell :is(button, select, #reader-loading) {
+  background: var(--reader-panel);
+  border-color: var(--reader-rule);
+  color: var(--reader-paper);
+}
+.archive-registry .reader-shell button:is(:hover:not(:disabled), [aria-expanded=true], [aria-pressed=true]) {
+  background: var(--reader-paper);
+  border-color: var(--brass);
+  color: #29241e;
+}
+/* Every collection label describes the full destination, with its format breakdown. */
+.archive-registry .collection-tree > details > summary {
+  font: 600 14px/1.45 var(--sans);
+  letter-spacing: .025em;
+}
+.archive-registry .collection-tree > details > summary > span {
+  font: 400 13px/1.5 var(--sans);
+  color: #655541;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.archive-registry .tree-group > summary {
+  position: relative;
+  padding: 0 18px 0 0;
+  font: 600 15px/1.4 var(--sans);
+  color: #392e25;
+  list-style: none;
+}
+.archive-registry .tree-group > summary::-webkit-details-marker { display: none; }
+.archive-registry .tree-group > summary::after {
+  content: '+';
+  position: absolute;
+  inset: 0 0 auto auto;
+  color: #703b38;
+}
+.archive-registry .tree-group[open] > summary::after { content: '−'; }
+.archive-registry .tree-group .tree-group-count {
+  display: block;
+  margin-top: 6px;
+  font: 600 14px/1.45 var(--sans);
+  color: #703b38;
+}
+.archive-registry .tree-group small {
+  font: 400 13px/1.5 var(--sans);
+  color: #655541;
+}
+.archive-registry .tree-group :is(.tree-collection-link, .tree-list-label) {
+  display: block;
+  font: 600 13px/1.5 var(--sans);
+  margin-block: 16px 10px;
+}
+.archive-registry .tree-group .tree-list-label { color: #655541; }
+.archive-registry .tree-group { padding: 12px; }
+.archive-registry .tree-group > summary::before { content: none; }
+@media (max-width: 1100px) {
+  .archive-registry .collection-tree > details {
+    background: #f4efe3;
+  }
+}
+
+/* Keep the dark explorer toggle independent of the paper-page summary colour. */
+.archive-registry .archive-explorer .ax-tree > details > summary { color: var(--ax-ink); }
+
+.archive-registry .dialogue-entry {
+  border-top: 1px solid var(--line);
+  padding: 1.5rem 0;
+}
+.archive-registry .dialogue-entry :is(h2, p) {
+  max-width: 65ch;
+}
+.archive-registry .dialogue-entry h2 {
+  margin: 0 0 .6rem;
+}
+.archive-registry .dialogue-entry .dialogue-work {
+  font-style: italic;
+}
+.archive-registry .dialogue-entry .dialogue-files {
+  font-size: .88em;
+}
+.archive-registry .dialogue-entry .actions {
+  margin: 1rem 0 0;
+  gap: .85rem 1.3rem;
+}
+.archive-registry .dialogue-entry .text-link {
+  overflow-wrap: anywhere;
+  white-space: normal;
 }

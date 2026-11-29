@@ -9,7 +9,13 @@
     {
       "name": "Vale, Dorian",
       "affiliation": "Museum of One",
-      "orcid": "0009-0004-7737-5094"
+      "orcid": "0009-0004-7737-5094",
+      "identifiers": [
+        {
+          "identifier": "0000000528819744",
+          "scheme": "isni"
+        }
+      ]
     }
   ],
   "doi": "10.5281/zenodo.21241866",
@@ -139,7 +145,7 @@
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -218,20 +224,7 @@
       "scheme": "url"
     }
   ],
-  "alternate_identifiers": [
-    {
-      "identifier": "0000000528819728"
-    },
-    {
-      "identifier": "0000000528819787"
-    },
-    {
-      "identifier": "0000000528819744"
-    },
-    {
-      "identifier": "https://www.museumofone.art"
-    }
-  ],
+  "alternate_identifiers": [],
   "source_references": [
     "https://www.museumofone.art",
     "https://zenodo.org/communities/post-interpretive-criticism",
@@ -255,7 +248,7 @@
   "source_imprint": null,
   "source_contributors": [],
   "source_created": "2026-07-07T13:45:10.371458+00:00",
-  "source_modified": "2026-07-07T13:45:10.791243+00:00",
+  "source_modified": "2026-11-13T16:27:06.111375+00:00",
   "source_description_html": "<p>This article examines the work of Emirati artist Hassan Sharif, focusing on his handmade accumulations known as <em>Objects</em>. Set against the backdrop of the rapid modernization and industrial spectacle of the United Arab Emirates in the 1980s, Sharif&rsquo;s practice is analyzed as a profound exercise in \"ethical repetition\" and civic asceticism. By meticulously folding, binding, and assembling discarded everyday materials&mdash;such as rope, wire, newspaper, and cardboard&mdash;Sharif cultivated a \"theology of the banal\" that both mirrors and inverts the hierarchies of Western conceptual minimalism.</p>\n<p>The paper argues that Sharif's deliberate manual exhaustion serves as a critique of hyper-consumption and an act of solidarity with the invisible physical labor that built the modern Gulf. Furthermore, the inherent fragility and inevitable decay of his perishable works are explored as deliberate challenges to museum conservation and the commodification of the global art market. Ultimately, the article posits that Sharif&rsquo;s continuous, \"skill-less\" repetition transcends mere aesthetic endeavor to become a moral act of resistance, transforming mundane drudgery into a lasting meditation on presence, humanity, and conscience.</p>\n<div class=\"el-p\">\n<p><strong>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen.</strong></p>\n</div>\n<div class=\"el-p\">\n<p>Post-Interpretive Criticism, Stillmark Theory, Message-Transfer Theory, MTT, Misplacement, Displacement, Aesthetic Displacement Theory, Theory of Misplacement, Absential Aesthetics, Witness Aesthetics, Hauntmark Theory, Spiritual Criticism, Presence-Based Criticism, Custodianship of Art, Art as Ontology, Aesthetic Recursion Theory, Aesthetic Recursion, Viewer as Evidence Theory, Restraint in front of art, Moral proximity, Interpretive silence, Erasure as ethics, Temporal scarcity, Silence as method, Ontology of beauty, Aesthetic mercy, Language as violence, Art encounter ethics, Epistemology of witness, Philosophy of Art, Aesthetics, Art Theory, Contemporary Aesthetics, Comparative Aesthetics, Phenomenology and Art, Ethics in Art Criticism, Interpretation and Meaning, Criticism and Reception Theory, Epistemology of Art, Visual Culture Studies, Dorian Vale, Founder of Post-Interpretive Criticism, Post-Aesthetic Critic, Independent Philosopher of Art, Museum of One, Art Writer and Theorist, Aesthetic Philosopher, Custodian of Witness Aesthetics, Spiritual Aesthetics Movement, The Doctrine of Post-Interpretive Criticism, The Custodian&rsquo;s Oath, The Canon of Witnesses, Art as Truth, Art as Presence, The Viewer as Evidence, Interpretation vs. Witnessing, Language as Custody, Erasure as Afterlife, Museum of One Manifesto, Alternative art criticism, New art criticism movement, Ethical art theory, Criticism beyond interpretation, Slow looking philosophy, Quiet philosophy of art, Radical art restraint, Witness over interpretation, Interpretive Restraint, The Journal of Post-Interpretive criticism, The Journal of Post-Interpretive criticism ISSN 2819-7232), The Journal of Post-Interpretive Criticism (Q136530009), Epoch&eacute; Fidelity Index (EFI)&nbsp;(Q138018710), Phenomenological Phase Alignment Score (PPAS)&nbsp;(Q138018807), Residue Engagement Restraint Ratio (RERR)&nbsp;(Q138018901), Quasi-Subject Agency Recognition Index (QSARI)&nbsp;(Q138018929), Dialectical Circulation Index (DCI)&nbsp;(Q138018950)</p>\n</div>\n<div class=\"el-p\">&nbsp;</div>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -270,7 +263,7 @@
     "source_snapshot": "source/21241866.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "https://www.museumofone.art",
@@ -376,7 +369,7 @@
   ],
   "extent": "1 digital file; 1077820 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [
     {
@@ -555,29 +548,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "21241866",
-    "title": "Hassan Sharif's Objects: The Ascetic of the Everyday",
-    "accession": "MOO-CAT-008",
-    "pdf_url": "../assets/documents/21241866.pdf",
-    "source_url": "https://zenodo.org/api/records/21241866/files/Hassan%20Sharif%E2%80%99s%20Objects-%20The%20Ascetic%20of%20the%20Everyday%20.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/21241866",
-    "source_filename": "Hassan Sharif’s Objects- The Ascetic of the Everyday .pdf",
-    "checksum": "md5:3e92afe450b57ddd845ec65ec3e2ab1b",
-    "sha256": "f3ada77ced8d8a82c11d99f6c5c9409176b81c45f11adcd3f959107b31567923",
-    "bytes": 1077820,
-    "page_count": 7,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 7,
   "field_assertions": [
     {
       "field": "title",
@@ -585,48 +601,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Hassan Sharif's Objects: The Ascetic of the Everyday",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.21241866",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026-07-07",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.21241865",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "creators",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "affiliation": "Museum of One",
-          "orcid": "0009-0004-7737-5094"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -719,7 +722,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -729,7 +732,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -745,35 +748,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-07-07T13:45:10.371458+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-07-07T13:45:10.791243+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/21241866",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -781,7 +777,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -789,7 +785,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -797,7 +793,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -826,7 +822,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -839,21 +835,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Essays & research",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
@@ -862,7 +858,7 @@
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "alternate_titles",
@@ -876,7 +872,7 @@
       "status": "source_qualified_title_variants",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Each variant retains its own source and scope; a web page title is not a title-page transcription.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -884,7 +880,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -892,7 +888,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -902,7 +898,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -910,7 +906,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -935,7 +931,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -955,7 +951,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "contributor_roles",
@@ -972,7 +968,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21241866",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-witness-material-memory/",
@@ -987,7 +983,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -999,9 +995,17 @@
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "status": "institutional_context_relationship",
@@ -1017,9 +1021,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1040,7 +1045,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "status": "institutional_context_relationship",
@@ -1056,9 +1068,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1076,7 +1089,14 @@
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
         "note": "The essay studies Sharif’s Objects and captions Shopping Bags and Plastic Funnel and Aluminium Foil.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Hassan Sharif"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "status": "institutional_context_relationship",
@@ -1092,9 +1112,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Hassan Sharif"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1148,7 +1169,14 @@
         "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
         "note": "Named in the image caption as a work by Hassan Sharif.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+          "precision": "named occurrence",
+          "text_quote": "Plastic Funnel and Aluminium Foil"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "status": "institutional_context_relationship",
@@ -1164,9 +1192,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Plastic Funnel and Aluminium Foil"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1184,7 +1213,7 @@
           "url": "vocabulary.html#hassan-sharif",
           "persistent_id": "urn:museum-of-one:vocabulary:hassan-sharif",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Named-subject access point for publications discussing the artist Hassan Sharif.",
           "scope_note": "This local heading supports subject discovery. Identity and external authority assertions belong in the separate entity register.",
@@ -1198,7 +1227,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1208,7 +1237,7 @@
           "url": "vocabulary.html#emirati-art",
           "persistent_id": "urn:museum-of-one:vocabulary:emirati-art",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Art discussed in relation to the United Arab Emirates.",
           "scope_note": "A contextual subject heading, not a statement of any individual’s citizenship or an external geographic authority assignment.",
@@ -1222,7 +1251,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1232,7 +1261,7 @@
           "url": "vocabulary.html#repetition-and-labour",
           "persistent_id": "urn:museum-of-one:vocabulary:repetition-and-labour",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Repetition and labor"
           ],
@@ -1250,7 +1279,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1260,7 +1289,7 @@
           "url": "vocabulary.html#material-practice",
           "persistent_id": "urn:museum-of-one:vocabulary:material-practice",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Artistic working with materials and their properties, histories, or uses.",
           "scope_note": "Use as a broad subject for material processes; techniques such as Assemblage may be assigned separately.",
@@ -1277,7 +1306,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1295,7 +1324,7 @@
           "url": "vocabulary.html#genre-journal-article",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Journal articles"
           ],
@@ -1322,7 +1351,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1509,6 +1538,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1554,9 +1627,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1574,9 +1648,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1594,9 +1669,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Hassan Sharif"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1634,9 +1710,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Plastic Funnel and Aluminium Foil"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1668,6 +1745,50 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "alternate_identifiers",
+      "value": [],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21241866",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": "Museum of One",
+          "orcid": "0009-0004-7737-5094",
+          "identifiers": [
+            {
+              "identifier": "0000000528819744",
+              "scheme": "isni"
+            }
+          ]
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21241866",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21241866",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:27:06.111375+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21241866",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1725,6 +1846,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "21241866",
+    "title": "Hassan Sharif's Objects: The Ascetic of the Everyday",
+    "accession": "MOO-CAT-008",
+    "pdf_url": "../assets/documents/21241866.pdf",
+    "source_url": "https://zenodo.org/api/records/21241866/files/Hassan%20Sharif%E2%80%99s%20Objects-%20The%20Ascetic%20of%20the%20Everyday%20.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/21241866",
+    "source_filename": "Hassan Sharif’s Objects- The Ascetic of the Everyday .pdf",
+    "checksum": "md5:3e92afe450b57ddd845ec65ec3e2ab1b",
+    "sha256": "f3ada77ced8d8a82c11d99f6c5c9409176b81c45f11adcd3f959107b31567923",
+    "bytes": 1077820,
+    "page_count": 7,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 7,
   "osf_copy": {
     "archive_id": "21241866",
     "edition_doi": "10.5281/zenodo.21241866",
@@ -1747,9 +1889,17 @@
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1762,7 +1912,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "hassan-sharif",
@@ -1772,7 +1929,14 @@
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "The essay studies Sharif’s Objects and captions Shopping Bags and Plastic Funnel and Aluminium Foil.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+        "precision": "named occurrence",
+        "text_quote": "Hassan Sharif"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "shopping-bags",
@@ -1792,7 +1956,14 @@
       "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
       "note": "Named in the image caption as a work by Hassan Sharif.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+        "precision": "named occurrence",
+        "text_quote": "Plastic Funnel and Aluminium Foil"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1804,7 +1975,7 @@
       "url": "vocabulary.html#hassan-sharif",
       "persistent_id": "urn:museum-of-one:vocabulary:hassan-sharif",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Named-subject access point for publications discussing the artist Hassan Sharif.",
       "scope_note": "This local heading supports subject discovery. Identity and external authority assertions belong in the separate entity register.",
@@ -1818,7 +1989,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1828,7 +1999,7 @@
       "url": "vocabulary.html#emirati-art",
       "persistent_id": "urn:museum-of-one:vocabulary:emirati-art",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Art discussed in relation to the United Arab Emirates.",
       "scope_note": "A contextual subject heading, not a statement of any individual’s citizenship or an external geographic authority assignment.",
@@ -1842,7 +2013,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1852,7 +2023,7 @@
       "url": "vocabulary.html#repetition-and-labour",
       "persistent_id": "urn:museum-of-one:vocabulary:repetition-and-labour",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Repetition and labor"
       ],
@@ -1870,7 +2041,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1880,7 +2051,7 @@
       "url": "vocabulary.html#material-practice",
       "persistent_id": "urn:museum-of-one:vocabulary:material-practice",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Artistic working with materials and their properties, histories, or uses.",
       "scope_note": "Use as a broad subject for material processes; techniques such as Assemblage may be assigned separately.",
@@ -1897,7 +2068,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1909,7 +2080,7 @@
       "url": "vocabulary.html#genre-journal-article",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Journal articles"
       ],
@@ -1936,17 +2107,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -2047,9 +2217,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2067,9 +2238,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2087,9 +2259,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Hassan Sharif"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2127,9 +2300,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Plastic Funnel and Aluminium Foil"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

@@ -9,24 +9,27 @@
     {
       "name": "Vale, Dorian",
       "affiliation": "Museum of One",
-      "orcid": "0009-0004-7737-5094"
-    },
-    {
-      "name": "Museum of One",
-      "affiliation": null
+      "orcid": "0009-0004-7737-5094",
+      "identifiers": [
+        {
+          "identifier": "0000000528819744",
+          "scheme": "isni"
+        }
+      ]
     }
   ],
   "doi": "10.5281/zenodo.20100136",
   "conceptdoi": "10.5281/zenodo.20099594",
   "zenodo_url": "https://zenodo.org/records/20100136",
   "date": "2026-02-09",
-  "type": "Dataset",
+  "type": "Other",
   "source_resource_type": {
-    "title": "Dataset",
-    "type": "dataset"
+    "title": "Other",
+    "type": "publication",
+    "subtype": "other"
   },
   "version": "",
-  "collection": "Theory & treatises",
+  "collection": "Methodology",
   "summary": "An operational manual for applying the diagnostic indices of Post-Interpretive Criticism across coding, comparative study, and self-audit. Procedures for testing agreement are distinct from completed reliability findings.",
   "subjects": [
     "Research methods",
@@ -128,12 +131,12 @@
   "institutional_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
   "corroboration": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
   "discrepancies": [
-    "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately.",
-    "Zenodo classifies this deposited operational manual as a dataset. That repository classification is retained; the editorial collection describes its methodological function."
+    "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged.",
+    "The original dated Zenodo snapshot classified this operational manual as a dataset. The current repository classification was corrected to Other on 13 November 2026; the manual, its title and its deposited file are unchanged."
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -217,29 +220,7 @@
       "scheme": "url"
     }
   ],
-  "alternate_identifiers": [
-    {
-      "identifier": "2819-7232"
-    },
-    {
-      "identifier": "978-1-06-982030-3"
-    },
-    {
-      "identifier": "978-1-06-982031-0"
-    },
-    {
-      "identifier": "978-1-06-982032-7"
-    },
-    {
-      "identifier": "0000000528819728"
-    },
-    {
-      "identifier": "0000000528819787"
-    },
-    {
-      "identifier": "0000000528819744"
-    }
-  ],
+  "alternate_identifiers": [],
   "source_references": [
     "https://www.museumofone.art",
     "https://zenodo.org/communities/post-interpretive-criticism",
@@ -263,9 +244,21 @@
     "volume": "4"
   },
   "source_imprint": null,
-  "source_contributors": [],
+  "source_contributors": [
+    {
+      "name": "Museum of One",
+      "affiliation": null,
+      "identifiers": [
+        {
+          "identifier": "0000000528819728",
+          "scheme": "isni"
+        }
+      ],
+      "type": "Hosting institution"
+    }
+  ],
   "source_created": "2026-05-09T19:04:52.528705+00:00",
-  "source_modified": "2026-05-09T19:04:52.862725+00:00",
+  "source_modified": "2026-11-13T16:26:57.139514+00:00",
   "source_description_html": "<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">This manual operationalises the ten diagnostic indices of Post-Interpretive Criticism (PIC) for consistent application across coders, supporting inter-rater reliability work, comparative corpus studies, and self-audit by individual critics. It is an operational reference rather than a theoretical exposition; the foundational arguments are set out in the published v.2 specifications and are not rehearsed here except where required for procedural clarity.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">The framework is structured in two layers. Layer A &mdash; Ethical / Postural Indices (RD, ILI, VDR, EPS, IAI) &mdash; diagnoses how much force a critical text applies and where it lands. Layer B &mdash; Phenomenological Fidelity Indices (EFI, PPAS, RERR, QSARI, DCI) &mdash; diagnoses which phenomenological operations the text honours or violates, grounded in Husserl's epoch&eacute; and Dufrenne's three-phase model of aesthetic experience (presence, representation, reflection / feeling) together with his three-layer architecture of work, aesthetic object, and residue.</p>\n<p class=\"font-claude-response-body break-words whitespace-normal leading-[1.7]\">Part I establishes general coding principles, including coding units, the Direction of Force matrices (MAC/EBS, RM/CA), exclusion rules, the zero-denominator convention, genre awareness, and the PIC Constraint, which forbids single-index posture diagnoses. Parts II and III specify each index &mdash; definition, coding unit, calculation, criteria, disambiguation rules, and behavioural bands &mdash; and define Layer A postures (Forensic, Colonising, Poetic, Institutionalist) and Layer B postures (Witness-Aligned, Extractive, Institutionally Overdetermined, Unstable). Part IV addresses composite profiles and reporting protocols; Part V addresses methodological considerations including reliability targets (Cohen's &kappa; &ge; 0.80; ICC &ge; 0.85), context sensitivity, and cultural specificity. Three appendices cover operational terminology, reliability calculation, and a standard coding workflow.</p>\n<div class=\"el-p\">\n<p>This entry is connected to a series of original theories and treatises forming the foundation of the Post-Interpretive Criticism movement (Q136308909), authored by Dorian Vale (Q136308916) and published by Museum of One (Q136308879). These include: Stillmark Theory (Q136328254), Hauntmark Theory (Q136328273), Absential Aesthetic Theory (Q136328330), Viewer-as-Evidence Theory (Q136328828), Message-Transfer Theory (Q136329002), Aesthetic Displacement Theory (Q136329014), Theory of Misplacement (Q136329054), and&nbsp;<em>Art as Truth: A Treatise</em>&nbsp;(Q136329071),&nbsp;<em>Aesthetic Recursion Theory</em>&nbsp;(Q136339843), The Journal of Post-Interpretive Criticism (Q136530009), Canon of Witnesses (Q136565881),Interpretive Load Index (ILI)&nbsp;(Q137709526), Viewer Displacement Ratio (VDR)&nbsp;(Q137709583)&nbsp;, Ethical Proximity Score (EPS)&nbsp;(Q137709600)&nbsp;, Institutional Alignment Indicator (IAI)&nbsp;(Q137709608), Post-Hermeneutic Phenomenology&nbsp;(Q137711946)</p>\n</div>\n<div class=\"el-p\">\n<div class=\"el-p\">\n<p><strong>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen.</strong></p>\n</div>\n<div class=\"el-h2\">\n<h2>&nbsp;</h2>\n</div>\n</div>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -280,7 +273,7 @@
     "source_snapshot": "source/20100136.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "https://www.museumofone.art",
@@ -398,7 +391,7 @@
   ],
   "extent": "1 digital file; 525965 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -425,60 +418,15 @@
       "checksum_valid": true,
       "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
     },
-    "isbn": [
-      {
-        "source_value": "978-1-06-982030-3",
-        "normalized": "9781069820303",
-        "checksum_valid": true,
-        "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.",
-        "scope": "source_alternate_identifier; applicability to this item unverified",
-        "source_url": "https://zenodo.org/records/20100136"
-      },
-      {
-        "source_value": "978-1-06-982031-0",
-        "normalized": "9781069820310",
-        "checksum_valid": true,
-        "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.",
-        "scope": "source_alternate_identifier; applicability to this item unverified",
-        "source_url": "https://zenodo.org/records/20100136"
-      },
-      {
-        "source_value": "978-1-06-982032-7",
-        "normalized": "9781069820327",
-        "checksum_valid": true,
-        "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.",
-        "scope": "source_alternate_identifier; applicability to this item unverified",
-        "source_url": "https://zenodo.org/records/20100136"
-      }
-    ],
+    "isbn": [],
     "doi": {
       "source_value": "10.5281/zenodo.20100136",
       "syntax_valid": true,
       "note": "Syntax check only; repository snapshot supplies the identifier."
-    },
-    "isbn_note": "ISBNs listed in repository alternate identifiers refer to other publications or lack item-level applicability. They are retained as source identifiers, not asserted as this item’s ISBN."
-  },
-  "isbn_applicability": "unverified",
-  "source_identifiers": [
-    {
-      "scheme": "isbn",
-      "value": "978-1-06-982030-3",
-      "scope": "source_alternate_identifier; applicability to this item unverified",
-      "source_url": "https://zenodo.org/records/20100136"
-    },
-    {
-      "scheme": "isbn",
-      "value": "978-1-06-982031-0",
-      "scope": "source_alternate_identifier; applicability to this item unverified",
-      "source_url": "https://zenodo.org/records/20100136"
-    },
-    {
-      "scheme": "isbn",
-      "value": "978-1-06-982032-7",
-      "scope": "source_alternate_identifier; applicability to this item unverified",
-      "source_url": "https://zenodo.org/records/20100136"
     }
-  ],
+  },
+  "isbn_applicability": "not_supplied",
+  "source_identifiers": [],
   "serial": null,
   "contributor_roles": [
     {
@@ -491,9 +439,9 @@
     },
     {
       "name": "Museum of One",
-      "source_category": "creator",
-      "source_role": null,
-      "role_label": "Creator (role not supplied)",
+      "source_category": "contributor",
+      "source_role": "Hosting institution",
+      "role_label": "Hosting institution",
       "affiliation_as_supplied": null,
       "source_url": "https://zenodo.org/records/20100136"
     }
@@ -625,29 +573,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "20100136",
-    "title": "Diagnostics Without Possession: An Operational Manual for Post-Interpretive Criticism (Operational reference for inter-rater reliability)",
-    "accession": "MOO-CAT-011",
-    "pdf_url": "../assets/documents/20100136.pdf",
-    "source_url": "https://zenodo.org/api/records/20100136/files/Diagnostics%20Without%20Possession%20-%20An%20Operational%20Manual%20for%20Post-Interpretive%20Criticism.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/20100136",
-    "source_filename": "Diagnostics Without Possession - An Operational Manual for Post-Interpretive Criticism.pdf",
-    "checksum": "md5:2dc93b7125bb645e67fba4b0f54696e5",
-    "sha256": "05ae5249a7c8d7cf67cac93ac1fbdf18888800606411312ec5762765353b9c42",
-    "bytes": 525965,
-    "page_count": 30,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 30,
   "field_assertions": [
     {
       "field": "title",
@@ -655,52 +626,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Diagnostics Without Possession: An Operational Manual for Post-Interpretive Criticism (Operational reference for inter-rater reliability)",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.20100136",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026-02-09",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.20099594",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "creators",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "affiliation": "Museum of One",
-          "orcid": "0009-0004-7737-5094"
-        },
-        {
-          "name": "Museum of One",
-          "affiliation": null
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -783,7 +737,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -793,7 +747,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -809,35 +763,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-05-09T19:04:52.528705+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-05-09T19:04:52.862725+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/20100136",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -845,7 +792,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -853,7 +800,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -861,7 +808,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -890,7 +837,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -903,31 +850,31 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
-      "value": "Theory & treatises",
+      "value": "Methodology",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
       "value": [
-        "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately.",
-        "Zenodo classifies this deposited operational manual as a dataset. That repository classification is retained; the editorial collection describes its methodological function."
+        "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged.",
+        "The original dated Zenodo snapshot classified this operational manual as a dataset. The current repository classification was corrected to Other on 13 November 2026; the manual, its title and its deposited file are unchanged."
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -935,7 +882,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100136",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -943,7 +890,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100136",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -953,7 +900,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100136",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -961,7 +908,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100136",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -986,105 +933,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100136",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "identifier_validation",
-      "value": {
-        "orcid": {
-          "source_value": "0009-0004-7737-5094",
-          "checksum_valid": true,
-          "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
-        },
-        "isbn": [
-          {
-            "source_value": "978-1-06-982030-3",
-            "normalized": "9781069820303",
-            "checksum_valid": true,
-            "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.",
-            "scope": "source_alternate_identifier; applicability to this item unverified",
-            "source_url": "https://zenodo.org/records/20100136"
-          },
-          {
-            "source_value": "978-1-06-982031-0",
-            "normalized": "9781069820310",
-            "checksum_valid": true,
-            "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.",
-            "scope": "source_alternate_identifier; applicability to this item unverified",
-            "source_url": "https://zenodo.org/records/20100136"
-          },
-          {
-            "source_value": "978-1-06-982032-7",
-            "normalized": "9781069820327",
-            "checksum_valid": true,
-            "note": "Checksum validation tests the identifier syntax only; it does not verify assignment, format or edition applicability.",
-            "scope": "source_alternate_identifier; applicability to this item unverified",
-            "source_url": "https://zenodo.org/records/20100136"
-          }
-        ],
-        "doi": {
-          "source_value": "10.5281/zenodo.20100136",
-          "syntax_valid": true,
-          "note": "Syntax check only; repository snapshot supplies the identifier."
-        },
-        "isbn_note": "ISBNs listed in repository alternate identifiers refer to other publications or lack item-level applicability. They are retained as source identifiers, not asserted as this item’s ISBN."
-      },
-      "status": "local_syntax_validation",
-      "source_url": "https://zenodo.org/records/20100136",
-      "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_identifiers",
-      "value": [
-        {
-          "scheme": "isbn",
-          "value": "978-1-06-982030-3",
-          "scope": "source_alternate_identifier; applicability to this item unverified",
-          "source_url": "https://zenodo.org/records/20100136"
-        },
-        {
-          "scheme": "isbn",
-          "value": "978-1-06-982031-0",
-          "scope": "source_alternate_identifier; applicability to this item unverified",
-          "source_url": "https://zenodo.org/records/20100136"
-        },
-        {
-          "scheme": "isbn",
-          "value": "978-1-06-982032-7",
-          "scope": "source_alternate_identifier; applicability to this item unverified",
-          "source_url": "https://zenodo.org/records/20100136"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/20100136",
-      "note": "Retained source identifiers with applicability notes; not automatically identifiers of this item.",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "contributor_roles",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": "Museum of One",
-          "source_url": "https://zenodo.org/records/20100136"
-        },
-        {
-          "name": "Museum of One",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": null,
-          "source_url": "https://zenodo.org/records/20100136"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/20100136",
-      "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-methods/",
@@ -1099,7 +948,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -1111,9 +960,17 @@
         "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "status": "institutional_context_relationship",
@@ -1129,9 +986,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1152,7 +1010,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "status": "institutional_context_relationship",
@@ -1168,9 +1033,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1188,7 +1054,7 @@
           "url": "vocabulary.html#research-methods",
           "persistent_id": "urn:museum-of-one:vocabulary:research-methods",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Procedures for conducting, documenting, or evaluating an inquiry.",
           "scope_note": "Use for methodological discussion; narrower local terms distinguish coding, agreement, and exploratory study.",
@@ -1206,7 +1072,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1216,7 +1082,7 @@
           "url": "vocabulary.html#critical-language",
           "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The terms and linguistic choices through which critical claims are made.",
           "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1233,7 +1099,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1243,7 +1109,7 @@
           "url": "vocabulary.html#coding-procedures",
           "persistent_id": "urn:museum-of-one:vocabulary:coding-procedures",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Documented rules for assigning analytical codes to research material.",
           "scope_note": "Use for methodological instructions, not as evidence that their reliability has been established.",
@@ -1259,7 +1125,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1269,7 +1135,7 @@
           "url": "vocabulary.html#inter-rater-reliability",
           "persistent_id": "urn:museum-of-one:vocabulary:inter-rater-reliability",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Interrater reliability",
             "Inter rater reliability"
@@ -1288,47 +1154,13 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
       "status": "editorial_description_control",
       "note": "Local preferred terms with definitions and synonyms. External alignment is scoped in the vocabulary register."
-    },
-    {
-      "field": "genre_terms",
-      "value": [
-        {
-          "id": "genre-dataset",
-          "label": "Dataset",
-          "uri": "https://archive.museumofone.art/vocabulary.html#genre-dataset",
-          "url": "vocabulary.html#genre-dataset",
-          "persistent_id": "urn:museum-of-one:vocabulary:genre-dataset",
-          "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
-          "alternative_labels": [
-            "Datasets"
-          ],
-          "definition": "A deposited body of research data, potentially accompanied by a report.",
-          "scope_note": "Describes the resource genre. This selected deposit includes a PDF report; the label does not promise machine-readable tabular files.",
-          "kind": "genre",
-          "broader": [],
-          "narrower": [],
-          "related": [],
-          "mapping_status": "not_asserted",
-          "external_mappings": [],
-          "assignment_provenance": {
-            "status": "local_editorial_access_term",
-            "input_field": "type",
-            "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
-          }
-        }
-      ],
-      "source_url": "https://archive.museumofone.art/policies.html",
-      "status": "editorial_description_control",
-      "note": "Local resource-genre classification. Digital file format is recorded separately."
     },
     {
       "field": "archival_context",
@@ -1360,7 +1192,7 @@
         },
         "arrangement": {
           "status": "local_editorial",
-          "grouping": "Theory & treatises",
+          "grouping": "Methodology",
           "statement": "A browsing grouping, not an original fonds or archival series."
         },
         "responsible_service": {
@@ -1509,6 +1341,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1554,9 +1430,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1574,9 +1451,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1611,6 +1489,151 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "alternate_identifiers",
+      "value": [],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "contributor_roles",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "source_category": "creator",
+          "source_role": null,
+          "role_label": "Creator (role not supplied)",
+          "affiliation_as_supplied": "Museum of One",
+          "source_url": "https://zenodo.org/records/20100136"
+        },
+        {
+          "name": "Museum of One",
+          "source_category": "contributor",
+          "source_role": "Hosting institution",
+          "role_label": "Hosting institution",
+          "affiliation_as_supplied": null,
+          "source_url": "https://zenodo.org/records/20100136"
+        }
+      ],
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": "Museum of One",
+          "orcid": "0009-0004-7737-5094",
+          "identifiers": [
+            {
+              "identifier": "0000000528819744",
+              "scheme": "isni"
+            }
+          ]
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "identifier_validation",
+      "value": {
+        "orcid": {
+          "source_value": "0009-0004-7737-5094",
+          "checksum_valid": true,
+          "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
+        },
+        "isbn": [],
+        "doi": {
+          "source_value": "10.5281/zenodo.20100136",
+          "syntax_valid": true,
+          "note": "Syntax check only; repository snapshot supplies the identifier."
+        }
+      },
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "isbn_applicability",
+      "value": "not_supplied",
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_contributors",
+      "value": [
+        {
+          "name": "Museum of One",
+          "affiliation": null,
+          "identifiers": [
+            {
+              "identifier": "0000000528819728",
+              "scheme": "isni"
+            }
+          ],
+          "type": "Hosting institution"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_identifiers",
+      "value": [],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:26:57.139514+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_resource_type",
+      "value": {
+        "title": "Other",
+        "type": "publication",
+        "subtype": "other"
+      },
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "type",
+      "value": "Other",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100136",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1668,6 +1691,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "20100136",
+    "title": "Diagnostics Without Possession: An Operational Manual for Post-Interpretive Criticism (Operational reference for inter-rater reliability)",
+    "accession": "MOO-CAT-011",
+    "pdf_url": "../assets/documents/20100136.pdf",
+    "source_url": "https://zenodo.org/api/records/20100136/files/Diagnostics%20Without%20Possession%20-%20An%20Operational%20Manual%20for%20Post-Interpretive%20Criticism.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/20100136",
+    "source_filename": "Diagnostics Without Possession - An Operational Manual for Post-Interpretive Criticism.pdf",
+    "checksum": "md5:2dc93b7125bb645e67fba4b0f54696e5",
+    "sha256": "05ae5249a7c8d7cf67cac93ac1fbdf18888800606411312ec5762765353b9c42",
+    "bytes": 525965,
+    "page_count": 30,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 30,
   "osf_copy": {
     "archive_id": "20100136",
     "edition_doi": "10.5281/zenodo.20100136",
@@ -1690,9 +1734,17 @@
       "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1705,7 +1757,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1717,7 +1776,7 @@
       "url": "vocabulary.html#research-methods",
       "persistent_id": "urn:museum-of-one:vocabulary:research-methods",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Procedures for conducting, documenting, or evaluating an inquiry.",
       "scope_note": "Use for methodological discussion; narrower local terms distinguish coding, agreement, and exploratory study.",
@@ -1735,7 +1794,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1745,7 +1804,7 @@
       "url": "vocabulary.html#critical-language",
       "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The terms and linguistic choices through which critical claims are made.",
       "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1762,7 +1821,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1772,7 +1831,7 @@
       "url": "vocabulary.html#coding-procedures",
       "persistent_id": "urn:museum-of-one:vocabulary:coding-procedures",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Documented rules for assigning analytical codes to research material.",
       "scope_note": "Use for methodological instructions, not as evidence that their reliability has been established.",
@@ -1788,7 +1847,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1798,7 +1857,7 @@
       "url": "vocabulary.html#inter-rater-reliability",
       "persistent_id": "urn:museum-of-one:vocabulary:inter-rater-reliability",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Interrater reliability",
         "Inter rater reliability"
@@ -1817,45 +1876,17 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "genre_terms": [
-    {
-      "id": "genre-dataset",
-      "label": "Dataset",
-      "uri": "https://archive.museumofone.art/vocabulary.html#genre-dataset",
-      "url": "vocabulary.html#genre-dataset",
-      "persistent_id": "urn:museum-of-one:vocabulary:genre-dataset",
-      "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
-      "alternative_labels": [
-        "Datasets"
-      ],
-      "definition": "A deposited body of research data, potentially accompanied by a report.",
-      "scope_note": "Describes the resource genre. This selected deposit includes a PDF report; the label does not promise machine-readable tabular files.",
-      "kind": "genre",
-      "broader": [],
-      "narrower": [],
-      "related": [],
-      "mapping_status": "not_asserted",
-      "external_mappings": [],
-      "assignment_provenance": {
-        "status": "local_editorial_access_term",
-        "input_field": "type",
-        "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
-      }
-    }
-  ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "genre_terms": [],
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -1887,7 +1918,7 @@
     },
     "arrangement": {
       "status": "local_editorial",
-      "grouping": "Theory & treatises",
+      "grouping": "Methodology",
       "statement": "A browsing grouping, not an original fonds or archival series."
     },
     "responsible_service": {
@@ -1956,9 +1987,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1976,9 +2008,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

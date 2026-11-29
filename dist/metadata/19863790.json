@@ -10,10 +10,6 @@
       "name": "Vale, Dorian",
       "affiliation": "MuseumofOne",
       "orcid": "0009-0004-7737-5094"
-    },
-    {
-      "name": "Museum Of One",
-      "affiliation": "https://www.museumofone.art/"
     }
   ],
   "doi": "10.5281/zenodo.19863790",
@@ -124,13 +120,13 @@
   "institutional_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
   "corroboration": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
   "discrepancies": [
-    "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately.",
+    "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged.",
     "The source description includes a 2025 citation and an earlier DOI. The selected Zenodo record has a 2026 publication-date field; a web-publication date is not substituted for that deposited date.",
     "The institutional page does not explicitly link this selected edition DOI in its saved HTML. The match is at work level through title, authorship, and publication context; the catalogue preserves the exact repository edition separately."
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -203,43 +199,8 @@
   ],
   "alternate_identifiers": [
     {
-      "identifier": "https://www.museumofone.art/"
-    },
-    {
-      "identifier": "https://hcommons.org/members/dorianvale/"
-    },
-    {
-      "identifier": "https://philpeople.org/profiles/dorian-vale"
-    },
-    {
-      "identifier": "https://osf.io/xa5jw/"
-    },
-    {
-      "identifier": "https://independent.academia.edu/DorianVale"
-    },
-    {
-      "identifier": "10.5281/zenodo.17112807"
-    },
-    {
-      "identifier": "10.5281/zenodo.17078847"
-    },
-    {
-      "identifier": "10.5281/zenodo.17069115"
-    },
-    {
-      "identifier": "https://figshare.com/authors/Dorian_Vale/22186984"
-    },
-    {
-      "identifier": "https://www.semanticscholar.org/paper/Post-Interprative-Criticism%3A-Foundational-Essays-Vale/09538ab14a89022e2886f9cccaf133e8d5c9cf7d"
-    },
-    {
-      "identifier": "https://www.semanticscholar.org/author/Dorian-Vale/2380743266"
-    },
-    {
-      "identifier": "https://zenodo.org/communities/post-interpretive-criticism"
-    },
-    {
-      "identifier": "https://scholar.google.com/citations?hl=en&authuser=1&user=15tvhjAAAAAJ"
+      "identifier": "https://www.semanticscholar.org/paper/Post-Interprative-Criticism%3A-Foundational-Essays-Vale/09538ab14a89022e2886f9cccaf133e8d5c9cf7d",
+      "scheme": "url"
     }
   ],
   "source_references": [
@@ -264,18 +225,18 @@
     "https://scholar.google.com/citations?hl=en&authuser=1&user=15tvhjAAAAAJ"
   ],
   "source_journal": {
-    "title": "Museum of One"
+    "title": "Post-interpretive criticism"
   },
   "source_imprint": null,
   "source_contributors": [
     {
       "name": "https://www.museumofone.art/",
       "affiliation": "Museum Of One",
-      "type": null
+      "type": "Annotator"
     }
   ],
   "source_created": "2026-04-28T18:51:44.977265+00:00",
-  "source_modified": "2026-04-28T18:51:45.522186+00:00",
+  "source_modified": "2026-11-13T16:26:19.518757+00:00",
   "source_description_html": "<p><strong>Moral Proximity: Ethics as Method in Post-Interpretive Criticism</strong></p>\n<p><em>By Dorian Vale</em></p>\n<p>In this defining essay, Dorian Vale articulates&nbsp;<strong>moral proximity</strong> as the central method of Post-Interpretive Criticism (PIC). Departing from frameworks that prioritize interpretation, context, or theoretical discourse, this piece reframes criticism itself as an <em>ethical position</em>, not an intellectual act.</p>\n<p>&nbsp;</p>\n<p>Moral proximity is the discipline of standing near a work&mdash;especially works born of trauma, exile, or silence&mdash;without consuming it. It demands neither resolution nor analysis, but a custodial presence rooted in humility, restraint, and witness. The critic is not a translator but a steward of what cannot be said without distortion.</p>\n<p>&nbsp;</p>\n<p>Drawing upon Vale&rsquo;s broader doctrines&mdash;including the Viewer as Evidence, Absential Aesthetics, and Hauntmark Theory&mdash;this essay positions <em>moral nearness</em> as the irreducible truth in art writing. It becomes the difference between exploitation and reverence, between performance and presence.</p>\n<p>&nbsp;</p>\n<p>Vale, Dorian. Moral Proximity: Ethics as Method in Post-Interpretive Criticism. Museum of One, 2025. DOI: 10.5281/zenodo.17076247</p>\n<p>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen. This name is used for all official publications, essays, and theoretical works indexed through DOI-linked repositories including Zenodo, OSF, PhilPapers, and SSRN.</p>\n<p>This entry is connected to a series of original theories and treatises forming the foundation of the Post-Interpretive Criticism movement (Q136308909), authored by Dorian Vale (Q136308916) and published by Museum of One (Q136308879). These include: Stillmark Theory (Q136328254), Hauntmark Theory (Q136328273), Absential Aesthetic Theory (Q136328330), Viewer-as-Evidence Theory (Q136328828), Message-Transfer Theory (Q136329002), Aesthetic Displacement Theory (Q136329014), Theory of Misplacement (Q136329054), and&nbsp;<em>Art as Truth: A Treatise</em> (Q136329071), <em>Aesthetic Recursion Theory</em>&nbsp;(Q136339843)</p>\n<p>Post-Interpretive Criticism, Dorian Vale, moral proximity, ethics in art criticism, witnessing art, aesthetic ethics, viewer presence, non-extractive criticism, trauma-informed aesthetics, silent art, ethical presence, affective encounter, restraint in criticism</p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -290,7 +251,7 @@
     "source_snapshot": "source/19863790.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "10.5281/zenodo.17069115",
@@ -379,7 +340,7 @@
   ],
   "extent": "1 digital file; 224701 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "year",
   "alternate_titles": [],
   "digital_extent": {
@@ -425,18 +386,10 @@
       "source_url": "https://zenodo.org/records/19863790"
     },
     {
-      "name": "Museum Of One",
-      "source_category": "creator",
-      "source_role": null,
-      "role_label": "Creator (role not supplied)",
-      "affiliation_as_supplied": "https://www.museumofone.art/",
-      "source_url": "https://zenodo.org/records/19863790"
-    },
-    {
       "name": "https://www.museumofone.art/",
       "source_category": "contributor",
-      "source_role": null,
-      "role_label": "Creator (role not supplied)",
+      "source_role": "Annotator",
+      "role_label": "Annotator",
       "affiliation_as_supplied": "Museum Of One",
       "source_url": "https://zenodo.org/records/19863790"
     }
@@ -568,29 +521,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "19863790",
-    "title": "Moral Proximity: Ethics as Method in Post-Interpretive Criticism",
-    "accession": "MOO-CAT-014",
-    "pdf_url": "../assets/documents/19863790.pdf",
-    "source_url": "https://zenodo.org/api/records/19863790/files/Moral%20Proximity%20-%20Ethics%20as%20Method%20in%20Post%20-%20Interpretive%20Criticism.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/19863790",
-    "source_filename": "Moral Proximity - Ethics as Method in Post - Interpretive Criticism.pdf",
-    "checksum": "md5:b7c66d06af57f17ddbf35cc4ee2d9e01",
-    "sha256": "01dd4f6727c08692c5df59af23ef817535a15a57ca4551b930827ee8dac917fa",
-    "bytes": 224701,
-    "page_count": 5,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 5,
   "field_assertions": [
     {
       "field": "title",
@@ -598,52 +574,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Moral Proximity: Ethics as Method in Post-Interpretive Criticism",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.19863790",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.17076246",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "creators",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "affiliation": "MuseumofOne",
-          "orcid": "0009-0004-7737-5094"
-        },
-        {
-          "name": "Museum Of One",
-          "affiliation": "https://www.museumofone.art/"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -721,7 +680,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -731,7 +690,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -747,35 +706,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-04-28T18:51:44.977265+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-04-28T18:51:45.522186+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19863790",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -783,7 +735,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -791,7 +743,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -799,7 +751,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -828,7 +780,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -841,32 +793,32 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Theory & treatises",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
       "value": [
-        "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately.",
+        "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged.",
         "The source description includes a 2025 citation and an earlier DOI. The selected Zenodo record has a 2026 publication-date field; a web-publication date is not substituted for that deposited date.",
         "The institutional page does not explicitly link this selected edition DOI in its saved HTML. The match is at work level through title, authorship, and publication context; the catalogue preserves the exact repository edition separately."
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -874,7 +826,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19863790",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -882,7 +834,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19863790",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -892,7 +844,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19863790",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -900,7 +852,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19863790",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -925,7 +877,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19863790",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -945,40 +897,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/19863790",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "contributor_roles",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": "MuseumofOne",
-          "source_url": "https://zenodo.org/records/19863790"
-        },
-        {
-          "name": "Museum Of One",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": "https://www.museumofone.art/",
-          "source_url": "https://zenodo.org/records/19863790"
-        },
-        {
-          "name": "https://www.museumofone.art/",
-          "source_category": "contributor",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": "Museum Of One",
-          "source_url": "https://zenodo.org/records/19863790"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19863790",
-      "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -990,9 +909,17 @@
         "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "status": "institutional_context_relationship",
@@ -1008,9 +935,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1031,7 +959,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "status": "institutional_context_relationship",
@@ -1047,9 +982,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1067,7 +1003,14 @@
         "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
         "note": "The essay discusses The Artist Is Present in its argument about moral proximity.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+          "precision": "named occurrence",
+          "text_quote": "Marina Abramović"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "status": "institutional_context_relationship",
@@ -1083,9 +1026,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Marina Abramović"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1103,7 +1047,7 @@
           "url": "vocabulary.html#ethics-of-witnessing",
           "persistent_id": "urn:museum-of-one:vocabulary:ethics-of-witnessing",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "ethics of witnessing"
           ],
@@ -1122,7 +1066,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1132,7 +1076,7 @@
           "url": "vocabulary.html#art-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:art-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Art Criticism"
           ],
@@ -1151,7 +1095,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1161,7 +1105,7 @@
           "url": "vocabulary.html#moral-proximity",
           "persistent_id": "urn:museum-of-one:vocabulary:moral-proximity",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Moral Proximity"
           ],
@@ -1179,7 +1123,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1189,7 +1133,7 @@
           "url": "vocabulary.html#post-interpretive-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "PIC",
             "Post Interpretive Criticism"
@@ -1211,7 +1155,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1229,7 +1173,7 @@
           "url": "vocabulary.html#genre-journal-article",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Journal articles"
           ],
@@ -1256,7 +1200,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1443,6 +1387,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1463,9 +1451,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1483,9 +1472,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1503,9 +1493,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Marina Abramović"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1537,6 +1528,98 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "alternate_identifiers",
+      "value": [
+        {
+          "identifier": "https://www.semanticscholar.org/paper/Post-Interprative-Criticism%3A-Foundational-Essays-Vale/09538ab14a89022e2886f9cccaf133e8d5c9cf7d",
+          "scheme": "url"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "contributor_roles",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "source_category": "creator",
+          "source_role": null,
+          "role_label": "Creator (role not supplied)",
+          "affiliation_as_supplied": "MuseumofOne",
+          "source_url": "https://zenodo.org/records/19863790"
+        },
+        {
+          "name": "https://www.museumofone.art/",
+          "source_category": "contributor",
+          "source_role": "Annotator",
+          "role_label": "Annotator",
+          "affiliation_as_supplied": "Museum Of One",
+          "source_url": "https://zenodo.org/records/19863790"
+        }
+      ],
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": "MuseumofOne",
+          "orcid": "0009-0004-7737-5094"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_contributors",
+      "value": [
+        {
+          "name": "https://www.museumofone.art/",
+          "affiliation": "Museum Of One",
+          "type": "Annotator"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_journal",
+      "value": {
+        "title": "Post-interpretive criticism"
+      },
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:26:19.518757+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19863790",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1594,6 +1677,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "19863790",
+    "title": "Moral Proximity: Ethics as Method in Post-Interpretive Criticism",
+    "accession": "MOO-CAT-014",
+    "pdf_url": "../assets/documents/19863790.pdf",
+    "source_url": "https://zenodo.org/api/records/19863790/files/Moral%20Proximity%20-%20Ethics%20as%20Method%20in%20Post%20-%20Interpretive%20Criticism.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/19863790",
+    "source_filename": "Moral Proximity - Ethics as Method in Post - Interpretive Criticism.pdf",
+    "checksum": "md5:b7c66d06af57f17ddbf35cc4ee2d9e01",
+    "sha256": "01dd4f6727c08692c5df59af23ef817535a15a57ca4551b930827ee8dac917fa",
+    "bytes": 224701,
+    "page_count": 5,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 5,
   "osf_copy": {
     "archive_id": "19863790",
     "edition_doi": "10.5281/zenodo.19863790",
@@ -1616,9 +1720,17 @@
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1631,7 +1743,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "marina-abramovic",
@@ -1641,7 +1760,14 @@
       "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
       "note": "The essay discusses The Artist Is Present in its argument about moral proximity.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+        "precision": "named occurrence",
+        "text_quote": "Marina Abramović"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1653,7 +1779,7 @@
       "url": "vocabulary.html#ethics-of-witnessing",
       "persistent_id": "urn:museum-of-one:vocabulary:ethics-of-witnessing",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "ethics of witnessing"
       ],
@@ -1672,7 +1798,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1682,7 +1808,7 @@
       "url": "vocabulary.html#art-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:art-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Art Criticism"
       ],
@@ -1701,7 +1827,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1711,7 +1837,7 @@
       "url": "vocabulary.html#moral-proximity",
       "persistent_id": "urn:museum-of-one:vocabulary:moral-proximity",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Moral Proximity"
       ],
@@ -1729,7 +1855,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1739,7 +1865,7 @@
       "url": "vocabulary.html#post-interpretive-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "PIC",
         "Post Interpretive Criticism"
@@ -1761,7 +1887,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1773,7 +1899,7 @@
       "url": "vocabulary.html#genre-journal-article",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Journal articles"
       ],
@@ -1800,17 +1926,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -1893,9 +2018,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1913,9 +2039,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1933,9 +2060,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Marina Abramović"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

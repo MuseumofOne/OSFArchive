@@ -1,0 +1,2692 @@
+{
+  "id": "24088573",
+  "accession": "MOO-CAT-019",
+  "title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+  "source_title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+  "short_title": "RAI: Extended Case Studies",
+  "author": "Dorian Vale",
+  "creators": [
+    {
+      "name": "Vale, Dorian",
+      "affiliation": "Museum of One",
+      "orcid": "0009-0004-7737-5094"
+    }
+  ],
+  "doi": "10.5281/zenodo.24088573",
+  "conceptdoi": "10.5281/zenodo.24088571",
+  "zenodo_url": "https://zenodo.org/records/24088573",
+  "date": "2026-11-09",
+  "type": "Technical note",
+  "source_resource_type": {
+    "title": "Technical note",
+    "type": "publication",
+    "subtype": "technicalnote"
+  },
+  "version": "1.0",
+  "collection": "Methodology",
+  "summary": "Four studies of Kim Yong-Ik, Rim Dong Sik, Sung Neung Kyung and Kim Youngjin distinguish the work from the histories of its title, photographs, performance and display.",
+  "subjects": [
+    "Relational Archival Investigation",
+    "Korean Art History",
+    "Korean Experimental Art",
+    "Performance Documentation",
+    "Documentary Photography",
+    "Video Installation",
+    "Art Archives",
+    "한국미술사",
+    "Methodology"
+  ],
+  "keywords": [
+    "Relational Archival Investigation",
+    "Korean experimental art",
+    "art historiography",
+    "source criticism",
+    "documentary photography",
+    "exhibition history",
+    "video installation",
+    "Kim Yong-Ik",
+    "Rim Dong Sik",
+    "Sung Neung Kyung",
+    "Kim Youngjin",
+    "Korean art",
+    "Korean art history",
+    "Art archives",
+    "Artwork titles",
+    "Performance documentation",
+    "Busan Biennale",
+    "한국미술",
+    "한국미술사",
+    "한국 실험미술",
+    "미술 아카이브",
+    "퍼포먼스 기록",
+    "비디오 설치",
+    "부산비엔날레",
+    "김용익",
+    "임동식",
+    "성능경",
+    "김영진",
+    "Post-Interpretive Criticism",
+    "Museum of One",
+    "Dorian Vale"
+  ],
+  "license": {
+    "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+    "url": "https://rightsstatements.org/vocab/InC/1.0/"
+  },
+  "files": [
+    {
+      "name": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+      "url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "size": 219814,
+      "size_label": "219,814 bytes",
+      "checksum": "md5:9f12074e3983e4eb75f78b89108d9c23",
+      "mimetype": "application/pdf"
+    }
+  ],
+  "institutional_url": "https://www.museumofone.art/rai-extended-case-studies/",
+  "corroboration": "The public Museum of One record reproduces the title, names Dorian Vale as author and links this edition DOI and PDF. The local PDF matches the public Zenodo source checksum. The institutional page dates remain separate from the repository publication date.",
+  "discrepancies": [],
+  "orcid": "0009-0004-7737-5094",
+  "publisher": "Museum of One",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24088563",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.museumofone.art/rai-extended-case-studies/",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hal.science/hal-05858139",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24095953",
+      "relation": "isCitedBy",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24095308",
+      "relation": "isCitedBy",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://osf.io/zhnre/files/x8tpa",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://philarchive.org/rec/VALECS-3",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://archive.museumofone.art/items/24088573.html",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.museumofone.art/relational-archival-investigation/",
+      "relation": "isReferencedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "alternate_identifiers": [],
+  "source_references": [],
+  "source_journal": null,
+  "source_imprint": null,
+  "source_contributors": [],
+  "source_created": "2026-11-09T16:22:56.278445+00:00",
+  "source_modified": "2026-11-11T14:10:44.196075+00:00",
+  "source_description_html": "<p>Four case studies in Korean experimental art examine how museum collections and art archives document titles, performances, photographs and installations. Seoul Museum of Art Archives records trace Kim Yong-Ik&rsquo;s Flat Object title variants and distinguish Rim Dong Sik&rsquo;s Tying Reeds and Beard action from later interventions in the photographic print. National Museum of Modern and Contemporary Art, Korea (MMCA), records place the photographic presentation of Sung Neung Kyung&rsquo;s Reading Newspaper in the work&rsquo;s early exhibition history. They also distinguish Kim Youngjin&rsquo;s early single-monitor presentation of 1978&ndash;2 from the twelve-monitor arrangement at the 2016 Busan Biennale. The selected cases demonstrate how Relational Archival Investigation links artworks to specific occasions without merging their distinct documentary histories.</p>\n<p>한국어 초록<br>한국 실험미술의 작품명, 퍼포먼스, 사진 기록, 비디오 설치를 네 사례로 살핀다. 서울시립 미술아카이브 자료를 통해 김용익의 〈평면 오브제〉 명칭 변이와 임동식의 〈갈대와 수염 묶기〉 사진에 가해진 후대의 개입을 검토한다. 국립현대미술관 소장품 기록은 성능경의 〈신문 읽기〉가 초기부터 사진으로 전시되었음을 보여 주며, 김영진의 〈1978&ndash;2〉 초기 단일 모니터 발표와 2016년 부산비엔날레의 열두 모니터 설치를 구분한다.</p>\n<p>Artists in this study<br>Kim Yong-Ik (김용익; Kim Yong Ik) &middot; Rim Dong Sik (임동식; Rim Dongsik) &middot; Sung Neung Kyung (성능경; Sung Neungkyung) &middot; Kim Youngjin (김영진; KIM Youngjin b, 김영진 b)</p>\n<p>Works discussed<br>Flat Object (평면 오브제) &middot; Tying Reeds and Beard (갈대와 수염 묶기) &middot; Reading Newspaper (신문 읽기) &middot; 1978&ndash;2</p>\n<p>Dorian Vale, Museum of One, 2026. ORCID 0009-0004-7737-5094. Version 1.0. &copy; 2026 Dorian Vale &middot; Museum of One.</p>\n<p>Author and publisher authority records<br>Dorian Vale | ORCID 0009-0004-7737-5094 | Wikidata Q136308916 | ISNI 0000000528819744 (publisher-attested)<br>Museum of One | Wikidata Q136308879 | ISNI 0000000528819728 (publisher-attested)</p>\n<p>Research context and responsibility. This methodological supplement belongs to the Relational Archival Investigation research programme; Post-Interpretive Criticism provides the philosophical background to the main study. Dorian Vale is the sole author, affiliated with Museum of One, which is also the publisher. MMCA, SeMA and other museums or archives examined are research subjects and documentary sources, not author affiliations or funders. This is a technical note accompanying the separately identified main working paper, not a new version of that paper.</p>",
+  "source_review": "2026-11-11",
+  "record_level": "Item",
+  "record_status": "Published source; selected catalogue record",
+  "institutional_metadata": {
+    "title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+    "author": "Dorian Vale",
+    "web_publication": "2026-11-09T20:05:43.000Z",
+    "web_updated": "2026-11-11T14:08:53.000Z",
+    "linked_zenodo_dois": [
+      "10.5281/zenodo.24088573"
+    ],
+    "reviewed": "2026-11-11",
+    "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+    "publication_title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+    "publication_status": "Published methodological supplement",
+    "publication_date": "2026-11-09",
+    "edition": "Version 1.0"
+  },
+  "provenance": {
+    "repository": "Zenodo public REST API response",
+    "retrieved": "2026-11-10",
+    "editorial_fields": [
+      "summary",
+      "subjects",
+      "collection",
+      "short_title",
+      "accession"
+    ],
+    "source_snapshot": "source/24088573.json",
+    "institutional_review": "Public native Ghost record and linked DOI inspected; summary and subjects follow the publication record.",
+    "metadata_refresh": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://zenodo.org/api/records/24088573",
+      "source_modified": "2026-11-11T14:10:44.196075+00:00",
+      "source_snapshot": "source/24088573-2026-11-11T141725Z.json",
+      "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11T141725Z.json",
+      "source_snapshot_sha256": "e42c9e8c40e29ab61619c37755bb51c991d75faabd633f11b99474e4ede21b7b",
+      "original_snapshot_preserved": "source/24088573.json",
+      "original_snapshot_sha256": "a4a60480f54bf74aef291ffdcf2ddf45fecbac93efe0b95b241df122a0200b4c",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "fields": [
+        "keywords",
+        "source_description_html",
+        "source_modified",
+        "related_identifiers",
+        "relations"
+      ],
+      "note": "Published metadata on the same Zenodo record and scholarly edition was updated with explicit research context, responsibility and verified repository relationships. Original source snapshot, title, creator identity and affiliation, DOI, concept DOI, publication date, version and original PDF bytes remain unchanged. Earlier metadata-review snapshots are retained separately."
+    },
+    "repository_copy_review": {
+      "reviewed": "2026-11-11",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "note": "Verified public access records are linked to the existing selected edition. Original source snapshots, DOI, concept DOI, title, authorship, contribution roles, scholarly version, publication date, rights and original PDF remain unchanged.",
+      "additional_representation_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+      "kcworks_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+      "research_catalogue_media_metadata_review": {
+        "reviewed": "2026-11-11",
+        "verified_at": "2026-11-11T20:05:46.618938+02:00",
+        "source_url": "https://www.researchcatalogue.net/researches/5046531",
+        "media_id": "5046576",
+        "copyright": "© 2026 Dorian Vale · Museum of One",
+        "license": "All rights reserved",
+        "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+        "note": "The source media copyright placeholder was corrected in place. The verified source PDF, canonical DOI, RC bundle DOI and scholarly version remain unchanged."
+      }
+    },
+    "institutional_metadata_review": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_sha256": "ed52fc579dd568a42e0bbf260b7792ada1575ce0066bd831adffd2219252afe9",
+      "retrieved_at": "2026-11-11T14:09:59.186222+00:00",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json",
+      "fields": [
+        "institutional_metadata",
+        "research context",
+        "authorship and publisher responsibility",
+        "repository access links"
+      ],
+      "note": "The public publisher record preserves its original scholarly title, edition date, genre, DOI, rights and PDF while making source-backed roles, research context and repository/archive access explicit. Website modification time is not used as a scholarly publication date."
+    },
+    "earlier_metadata_reviews": [
+      {
+        "reviewed": "2026-11-11",
+        "source_url": "https://zenodo.org/api/records/24088573",
+        "source_modified": "2026-11-10T10:29:05.203356+00:00",
+        "source_snapshot": "source/24088573-2026-11-11.json",
+        "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11.json",
+        "source_snapshot_sha256": "ee6f704b8e2d57344c7e7367df39c07750f9e39e8bd2c0558cb241edfbce4600",
+        "original_snapshot_preserved": "source/24088573.json",
+        "original_snapshot_sha256": "a4a60480f54bf74aef291ffdcf2ddf45fecbac93efe0b95b241df122a0200b4c",
+        "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+        "fields": [
+          "related_identifiers",
+          "relations",
+          "source_modified",
+          "source_review"
+        ],
+        "note": "Typed repository relationships reconciled on the same deposited edition. Original source snapshot, PDF bytes, creator statement, principal title, DOI, concept DOI, version, rights and publication date remain unchanged."
+      }
+    ],
+    "registry_metadata_review": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://api.datacite.org/dois/10.5281/zenodo.24088573",
+      "source_updated": "2026-11-11T14:10:45.000Z",
+      "source_snapshot": "source/24088573-datacite-2026-11-11T141754Z.json",
+      "source_snapshot_sha256": "04105efae66192b1a4ae613346a8e9a714e207321b9c94ee199619ebbfffb433",
+      "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-datacite-2026-11-11T141754Z.json",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+    }
+  },
+  "field_assertions": [
+    {
+      "field": "title",
+      "value": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "status": "catalogue_title",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Local display title; the deposited title is retained separately.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_title",
+      "value": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "doi",
+      "value": "10.5281/zenodo.24088573",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "date",
+      "value": "2026-11-09",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "version",
+      "value": "1.0",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "conceptdoi",
+      "value": "10.5281/zenodo.24088571",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": "Museum of One",
+          "orcid": "0009-0004-7737-5094"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "keywords",
+      "value": [
+        "Relational Archival Investigation",
+        "Korean experimental art",
+        "art historiography",
+        "source criticism",
+        "documentary photography",
+        "exhibition history",
+        "video installation",
+        "Kim Yong-Ik",
+        "Rim Dong Sik",
+        "Sung Neung Kyung",
+        "Kim Youngjin",
+        "Korean art",
+        "Korean art history",
+        "Art archives",
+        "Artwork titles",
+        "Performance documentation",
+        "Busan Biennale",
+        "한국미술",
+        "한국미술사",
+        "한국 실험미술",
+        "미술 아카이브",
+        "퍼포먼스 기록",
+        "비디오 설치",
+        "부산비엔날레",
+        "김용익",
+        "임동식",
+        "성능경",
+        "김영진",
+        "Post-Interpretive Criticism",
+        "Museum of One",
+        "Dorian Vale"
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "language",
+      "value": "eng",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "files",
+      "value": [
+        {
+          "name": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+          "url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+          "size": 219814,
+          "size_label": "219,814 bytes",
+          "checksum": "md5:9f12074e3983e4eb75f78b89108d9c23",
+          "mimetype": "application/pdf"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_created",
+      "value": "2026-11-09T16:22:56.278445+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-11T14:10:44.196075+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "record_modified",
+      "value": "2026-11-11",
+      "status": "derived_from_description_history",
+      "note": "Latest documented local description event; not a publication, repository or source-review date.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "source_review",
+      "value": "2026-11-11",
+      "status": "catalogue_source_review",
+      "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "author",
+      "value": "Dorian Vale",
+      "status": "institutional_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Institutional responsibility statement; original repository creator roles remain separate.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "publisher",
+      "value": "Museum of One",
+      "status": "institutional_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Institutional responsibility statement; original repository creator roles remain separate.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "orcid",
+      "value": "0009-0004-7737-5094",
+      "status": "source_linked_identifier",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "orcid_authority",
+      "value": {
+        "scheme": "ORCID",
+        "value": "0009-0004-7737-5094",
+        "url": "https://orcid.org/0009-0004-7737-5094",
+        "status": "public_orcid_profile_inspected",
+        "evidence_urls": [
+          "https://www.museumofone.art/archives-scholarly-infrastructure/",
+          "https://eprints.rclis.org/47182/",
+          "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"
+        ],
+        "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.",
+        "reviewed": "2026-11-04",
+        "evidence_receipt": "data/source/authority-review-2026-11-04.json"
+      },
+      "status": "public_orcid_profile_inspected",
+      "source_url": "https://orcid.org/0009-0004-7737-5094",
+      "note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.",
+      "reviewed": "2026-11-04"
+    },
+    {
+      "field": "summary",
+      "value": "Four studies of Kim Yong-Ik, Rim Dong Sik, Sung Neung Kyung and Kim Youngjin distinguish the work from the histories of its title, photographs, performance and display.",
+      "status": "editorial_enrichment",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "subjects",
+      "value": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Performance Documentation",
+        "Documentary Photography",
+        "Video Installation",
+        "Art Archives",
+        "한국미술사",
+        "Methodology"
+      ],
+      "status": "editorial_enrichment",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "collection",
+      "value": "Methodology",
+      "status": "editorial_grouping",
+      "note": "A local browsing collection, not an original repository collection.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "corroboration",
+      "value": "The public Museum of One record reproduces the title, names Dorian Vale as author and links this edition DOI and PDF. The local PDF matches the public Zenodo source checksum. The institutional page dates remain separate from the repository publication date.",
+      "status": "catalogue_review_note",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "date_precision",
+      "value": "day",
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/24088573",
+      "note": "Precision reported exactly as supplied; missing month or day is not filled.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "digital_extent",
+      "value": {
+        "file_count": 1,
+        "total_bytes": 219814,
+        "formats": [
+          "application/pdf"
+        ],
+        "checksums": [
+          {
+            "filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+            "algorithm": "md5",
+            "value": "9f12074e3983e4eb75f78b89108d9c23",
+            "syntax_valid": true,
+            "verification": "source_checksum_transcription; bytes not independently recomputed"
+          }
+        ],
+        "source_url": "https://zenodo.org/records/24088573",
+        "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."
+      },
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/24088573",
+      "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "identifier_validation",
+      "value": {
+        "orcid": {
+          "source_value": "0009-0004-7737-5094",
+          "checksum_valid": true,
+          "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
+        },
+        "isbn": [],
+        "doi": {
+          "source_value": "10.5281/zenodo.24088573",
+          "syntax_valid": true,
+          "note": "Syntax check only; repository snapshot supplies the identifier."
+        }
+      },
+      "status": "local_syntax_validation",
+      "source_url": "https://zenodo.org/records/24088573",
+      "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "contributor_roles",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "source_category": "creator",
+          "source_role": null,
+          "role_label": "Creator (role not supplied)",
+          "affiliation_as_supplied": "Museum of One",
+          "source_url": "https://zenodo.org/records/24088573"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/24088573",
+      "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "research_programme:https://www.museumofone.art/relational-archival-investigation/",
+      "value": {
+        "title": "Relational Archival Investigation",
+        "url": "https://www.museumofone.art/relational-archival-investigation/",
+        "status": "Method in development",
+        "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+        "reviewed": "2026-11-11",
+        "relation": "Extended case studies supplement to the foundational paper",
+        "relation_label": "Extended case studies supplement to the foundational paper"
+      },
+      "status": "institutional_work_relationship",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
+      "reviewed": "2026-11-11"
+    },
+    {
+      "field": "entity_link:dorian-vale:author",
+      "value": {
+        "id": "dorian-vale",
+        "label": "Dorian Vale",
+        "entity_type": "Person",
+        "relation": "author",
+        "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "variants": [
+          "Vale, Dorian",
+          "Tarique"
+        ],
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:37af9c062b2f17607445d32962e1cb80177d257084bbba7195f46414ac91a4f1",
+        "subject": "https://doi.org/10.5281/zenodo.24088573",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+        "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/rai-extended-case-studies/",
+          "precision": "page"
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": null,
+        "unknowns": [
+          "reviewer"
+        ],
+        "note": "Published institutional record links the selected edition DOI."
+      }
+    },
+    {
+      "field": "entity_link:museum-of-one:publisher",
+      "value": {
+        "id": "museum-of-one",
+        "label": "Museum of One",
+        "entity_type": "Organization",
+        "relation": "publisher",
+        "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "note": "Published institutional record links the selected edition DOI.",
+        "variants": [
+          "MuseumofOne",
+          "MUSEUM OF ONE"
+        ],
+        "evidence_scope": "exact_edition",
+        "reviewed": "2026-11-10"
+      },
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:9cfd4a81f1ade0f4fd7e66d81a0c39b23b952dcd651740712dbb5cabbc9a793e",
+        "subject": "https://doi.org/10.5281/zenodo.24088573",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+        "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/rai-extended-case-studies/",
+          "precision": "page"
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": null,
+        "unknowns": [
+          "reviewer"
+        ],
+        "note": "Published institutional record links the selected edition DOI."
+      }
+    },
+    {
+      "field": "entity_link:sung-neung-kyung:artist discussed",
+      "value": {
+        "id": "sung-neung-kyung",
+        "label": "Sung Neung Kyung",
+        "entity_type": "Person",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "variants": [
+          "성능경"
+        ],
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:f5a9ab22c451141bdc9d33f2cc90f713b96718f64fff043bc7c1598c62ad725f",
+        "subject": "https://doi.org/10.5281/zenodo.24088573",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+        "object": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One",
+        "unknowns": [],
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    },
+    {
+      "field": "entity_link:kim-youngjin:artist discussed",
+      "value": {
+        "id": "kim-youngjin",
+        "label": "Kim Youngjin",
+        "entity_type": "Person",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "variants": [
+          "김영진"
+        ],
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            8,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:3ed24189d7468ea971d603c08d5e864f13387b812002ef7207d16eb27e445e22",
+        "subject": "https://doi.org/10.5281/zenodo.24088573",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+        "object": "https://archive.museumofone.art/entities/kim-youngjin.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            7,
+            8,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One",
+        "unknowns": [],
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    },
+    {
+      "field": "entity_link:kim-yong-ik:artist discussed",
+      "value": {
+        "id": "kim-yong-ik",
+        "label": "Kim Yong-Ik",
+        "entity_type": "Person",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "variants": [
+          "김용익"
+        ],
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:aca92d8afdb04d3b83d68acb9c638fc5826e1bc4a4993d47e4587c08b8833ef7",
+        "subject": "https://doi.org/10.5281/zenodo.24088573",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+        "object": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One",
+        "unknowns": [],
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    },
+    {
+      "field": "entity_link:rim-dong-sik:artist discussed",
+      "value": {
+        "id": "rim-dong-sik",
+        "label": "Rim Dong Sik",
+        "entity_type": "Person",
+        "relation": "artist discussed",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+        "variants": [
+          "임동식"
+        ],
+        "evidence_scope": "exact_edition",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One"
+      },
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+      "status": "institutional_context_relationship",
+      "note": "Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.",
+      "assertion": {
+        "id": "urn:museum-of-one:assertion:8399e64e89af90558e43137d78b74f1cf4d5ed56b6bd19dec479adb8647ab760",
+        "subject": "https://doi.org/10.5281/zenodo.24088573",
+        "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+        "object": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity",
+        "scope": "exact_edition",
+        "status": "source_corroborated_context",
+        "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+        "source_location": {
+          "kind": "pdf_page",
+          "pages": [
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "reviewed": "2026-11-10",
+        "reviewer": "Museum of One",
+        "unknowns": [],
+        "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+      }
+    },
+    {
+      "field": "controlled_subjects",
+      "value": [
+        {
+          "id": "relational-archival-investigation",
+          "label": "Relational Archival Investigation",
+          "uri": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+          "url": "vocabulary.html#relational-archival-investigation",
+          "persistent_id": "urn:museum-of-one:vocabulary:relational-archival-investigation",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [
+            "RAI"
+          ],
+          "definition": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "korean-art-history",
+          "label": "Korean Art History",
+          "uri": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+          "url": "vocabulary.html#korean-art-history",
+          "persistent_id": "urn:museum-of-one:vocabulary:korean-art-history",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [
+            "한국미술사"
+          ],
+          "definition": "Research on the histories and documentation of Korean art.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "korean-experimental-art",
+          "label": "Korean Experimental Art",
+          "uri": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+          "url": "vocabulary.html#korean-experimental-art",
+          "persistent_id": "urn:museum-of-one:vocabulary:korean-experimental-art",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Research on Korean experimental artistic practices and their documentary records.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "performance-documentation",
+          "label": "Performance Documentation",
+          "uri": "https://archive.museumofone.art/vocabulary.html#performance-documentation",
+          "url": "vocabulary.html#performance-documentation",
+          "persistent_id": "urn:museum-of-one:vocabulary:performance-documentation",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Records associated with performance and its subsequent description or display.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "documentary-photography",
+          "label": "Documentary Photography",
+          "uri": "https://archive.museumofone.art/vocabulary.html#documentary-photography",
+          "url": "vocabulary.html#documentary-photography",
+          "persistent_id": "urn:museum-of-one:vocabulary:documentary-photography",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Photographs considered as documents with their own circumstances of production.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "video-installation",
+          "label": "Video Installation",
+          "uri": "https://archive.museumofone.art/vocabulary.html#video-installation",
+          "url": "vocabulary.html#video-installation",
+          "persistent_id": "urn:museum-of-one:vocabulary:video-installation",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Time-based installation work and records of its presentation.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "art-archives",
+          "label": "Art Archives",
+          "uri": "https://archive.museumofone.art/vocabulary.html#art-archives",
+          "url": "vocabulary.html#art-archives",
+          "persistent_id": "urn:museum-of-one:vocabulary:art-archives",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Archival records used to investigate art, its documentation and institutional description.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        },
+        {
+          "id": "methodology",
+          "label": "Methodology",
+          "uri": "https://archive.museumofone.art/vocabulary.html#methodology",
+          "url": "vocabulary.html#methodology",
+          "persistent_id": "urn:museum-of-one:vocabulary:methodology",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "Explicit research procedures, evidence requirements and limits.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "subject",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "subjects",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        }
+      ],
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Local preferred terms with definitions and synonyms. External alignment is scoped in the vocabulary register."
+    },
+    {
+      "field": "genre_terms",
+      "value": [
+        {
+          "id": "genre-technical-note",
+          "label": "Technical note",
+          "uri": "https://archive.museumofone.art/vocabulary.html#genre-technical-note",
+          "url": "vocabulary.html#genre-technical-note",
+          "persistent_id": "urn:museum-of-one:vocabulary:genre-technical-note",
+          "scheme": "museum-of-one-discovery-vocabulary",
+          "scheme_version": 6,
+          "alternative_labels": [],
+          "definition": "A deposited methodological or documentary supplement described as a technical note by its repository.",
+          "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+          "kind": "genre",
+          "broader": [],
+          "narrower": [],
+          "related": [],
+          "mapping_status": "not_asserted",
+          "external_mappings": [],
+          "assignment_provenance": {
+            "status": "local_editorial_access_term",
+            "input_field": "type",
+            "editorial_owner": "Museum of One Digital Archive Library",
+            "reviewed": "2026-11-11"
+          }
+        }
+      ],
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Local resource-genre classification. Digital file format is recorded separately."
+    },
+    {
+      "field": "archival_context",
+      "value": {
+        "description_profile": "moo-description-policy-1.0",
+        "catalogue_snapshot_date": null,
+        "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+        "record_category": "Published library and repository material",
+        "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+        "source_repository": {
+          "name": "Zenodo",
+          "record_url": "https://zenodo.org/records/24088573"
+        },
+        "institutional_context_url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "source_metadata_retrieved": "2026-11-10",
+        "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+        "source_snapshot": "source/24088573.json",
+        "source_filenames": [
+          "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf"
+        ],
+        "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+        "custodial_history": {
+          "status": "not_documented",
+          "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+        },
+        "original_order": {
+          "status": "not_documented",
+          "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+        },
+        "arrangement": {
+          "status": "local_editorial",
+          "grouping": "Methodology",
+          "statement": "A browsing grouping, not an original fonds or archival series."
+        },
+        "responsible_service": {
+          "name": "Museum of One",
+          "service": "Museum of One Digital Archive Library",
+          "website": "https://www.museumofone.art/",
+          "email": "research@museumofone.art"
+        },
+        "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+        "policy_url": "policies.html",
+        "correction_email": "research@museumofone.art",
+        "access_copy": {
+          "role": "Local digital reading copy of the deposited file",
+          "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+          "source_filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+          "local_path": "assets/documents/24088573.pdf",
+          "verified_at": "2026-11-10",
+          "source_checksum_match": true,
+          "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+          "statement": "Access copy only; no ownership or physical custody transfer is implied."
+        }
+      },
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Provenance records what is documented and leaves unknown custody and original order explicit."
+    },
+    {
+      "field": "description_history",
+      "value": [
+        {
+          "event_id": "rai-accession-2026-11-10",
+          "date": "2026-11-10",
+          "action": "Accessioned published RAI edition and checksum-verified reading copy",
+          "responsible_service": "Museum of One",
+          "method": "Public repository metadata, matching public institutional record and local PDF fixity verification",
+          "date_kind": "Local catalogue description event; not a publication date",
+          "sources": [
+            "https://zenodo.org/records/24088573",
+            "https://www.museumofone.art/rai-extended-case-studies/"
+          ]
+        },
+        {
+          "event_id": "rai-programme-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Link the published RAI programme and its distinct outputs",
+          "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+          "fields": [
+            "research_programmes"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Review of the public methodology overview and working-paper series",
+          "date_kind": "Local catalogue description event; not a publication or acquisition date",
+          "sources": [
+            "https://www.museumofone.art/relational-archival-investigation/",
+            "https://www.museumofone.art/research-working-papers/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+          ]
+        },
+        {
+          "event_id": "repository-links-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Reconcile current typed repository relationships on the existing deposited edition",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+          "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+          "fields": [
+            "related_identifiers",
+            "relations",
+            "source_modified",
+            "source_review",
+            "provenance.metadata_refresh"
+          ],
+          "sources": [
+            "https://zenodo.org/api/records/24088573",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11.json",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+          ],
+          "note": "Publisher and HAL description links and incoming citations from the two RAI applications supplement the already recorded main-paper/supplement relationships. No author affiliation is inferred from any research subject."
+        },
+        {
+          "event_id": "cross-repository-access-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Link independently verified repository access records for the existing edition",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+          "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+          "fields": [
+            "relations",
+            "field_assertions",
+            "source_review",
+            "provenance.repository_copy_review",
+            "osf_copy"
+          ],
+          "sources": [
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+            "https://osf.io/zhnre/files/x8tpa",
+            "https://osf.io/download/x8tpa/",
+            "https://api.osf.io/v2/custom_file_metadata_records/x8tpa/",
+            "https://philarchive.org/rec/VALECS-3",
+            "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+            "https://www.researchcatalogue.net/researches/5046531",
+            "https://doi.org/10.22501/rc.5046531",
+            "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+            "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+            "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+            "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+            "https://hal.science/hal-05858139",
+            "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+            "https://works.hcommons.org/records/mr1rm-yh789",
+            "https://works.hcommons.org/api/records/mr1rm-yh789",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+            "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content"
+          ],
+          "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+        },
+        {
+          "event_id": "publisher-record-alignment-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, affiliation, repository identifiers and unchanged style blocks.",
+          "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+          "fields": [
+            "institutional_metadata",
+            "provenance.institutional_metadata_review"
+          ],
+          "sources": [
+            "https://www.museumofone.art/rai-extended-case-studies/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+          ]
+        },
+        {
+          "event_id": "upstream-publication-alignment-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Reconcile the existing repository record after publication metadata alignment",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+          "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+          "fields": [
+            "keywords",
+            "source_description_html",
+            "source_modified",
+            "related_identifiers",
+            "relations"
+          ],
+          "sources": [
+            "https://zenodo.org/api/records/24088573",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11T141725Z.json",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+          ],
+          "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+        },
+        {
+          "event_id": "rc-supplement2-copyright-metadata-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Verify correction of the existing Research Catalogue media copyright metadata",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-supported owner metadata correction and separate public Copyrights-table verification; existing file identity is retained.",
+          "date_kind": "Repository media metadata correction; not a new scholarly edition or uploaded file",
+          "fields": [
+            "provenance.repository_copy_review"
+          ],
+          "sources": [
+            "https://www.researchcatalogue.net/researches/5046531",
+            "https://www.researchcatalogue.net/view/5046531/5046530",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json"
+          ]
+        },
+        {
+          "responsible_service": "Museum of One",
+          "method": "Automated file checksum and PDF inspection",
+          "date_kind": "Catalogue description event; not a publication or acquisition date",
+          "event_id": "access-copy-verification-2026-11-10",
+          "date": "2026-11-10",
+          "action": "Digital reading copy verified",
+          "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+          "sources": [
+            "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content"
+          ]
+        }
+      ],
+      "source_url": "https://archive.museumofone.art/policies.html",
+      "status": "editorial_description_control",
+      "note": "Catalogue description events; these are not work publication dates or acquisition dates."
+    },
+    {
+      "field": "pirr_references",
+      "value": [
+        {
+          "programme_key": "relational-archival-investigation",
+          "programme_title": "Relational Archival Investigation",
+          "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+          "programme_stage": "Method in development",
+          "registry_url": "research-registry.html#relational-archival-investigation",
+          "identifiers": [],
+          "relation": "Extended case studies supplement to the foundational paper",
+          "relation_note": "Extended case studies supplement to the foundational paper",
+          "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+        }
+      ],
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "status": "institutional_context_relationship",
+      "note": "PIRR project IDs and programme references identify research records, not publication versions or independent chapter deposits."
+    },
+    {
+      "field": "relationship_assertions",
+      "value": [
+        {
+          "id": "urn:museum-of-one:assertion:37af9c062b2f17607445d32962e1cb80177d257084bbba7195f46414ac91a4f1",
+          "subject": "https://doi.org/10.5281/zenodo.24088573",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+          "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+          "source_location": {
+            "kind": "web_page",
+            "url": "https://www.museumofone.art/rai-extended-case-studies/",
+            "precision": "page"
+          },
+          "reviewed": "2026-11-10",
+          "reviewer": null,
+          "unknowns": [
+            "reviewer"
+          ],
+          "note": "Published institutional record links the selected edition DOI."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:9cfd4a81f1ade0f4fd7e66d81a0c39b23b952dcd651740712dbb5cabbc9a793e",
+          "subject": "https://doi.org/10.5281/zenodo.24088573",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+          "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+          "source_location": {
+            "kind": "web_page",
+            "url": "https://www.museumofone.art/rai-extended-case-studies/",
+            "precision": "page"
+          },
+          "reviewed": "2026-11-10",
+          "reviewer": null,
+          "unknowns": [
+            "reviewer"
+          ],
+          "note": "Published institutional record links the selected edition DOI."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:f5a9ab22c451141bdc9d33f2cc90f713b96718f64fff043bc7c1598c62ad725f",
+          "subject": "https://doi.org/10.5281/zenodo.24088573",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+          "object": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+          "source_location": {
+            "kind": "pdf_page",
+            "pages": [
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "reviewed": "2026-11-10",
+          "reviewer": "Museum of One",
+          "unknowns": [],
+          "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:3ed24189d7468ea971d603c08d5e864f13387b812002ef7207d16eb27e445e22",
+          "subject": "https://doi.org/10.5281/zenodo.24088573",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+          "object": "https://archive.museumofone.art/entities/kim-youngjin.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+          "source_location": {
+            "kind": "pdf_page",
+            "pages": [
+              7,
+              8,
+              9
+            ]
+          },
+          "reviewed": "2026-11-10",
+          "reviewer": "Museum of One",
+          "unknowns": [],
+          "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:aca92d8afdb04d3b83d68acb9c638fc5826e1bc4a4993d47e4587c08b8833ef7",
+          "subject": "https://doi.org/10.5281/zenodo.24088573",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+          "object": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+          "source_location": {
+            "kind": "pdf_page",
+            "pages": [
+              2,
+              3,
+              7,
+              9
+            ]
+          },
+          "reviewed": "2026-11-10",
+          "reviewer": "Museum of One",
+          "unknowns": [],
+          "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:8399e64e89af90558e43137d78b74f1cf4d5ed56b6bd19dec479adb8647ab760",
+          "subject": "https://doi.org/10.5281/zenodo.24088573",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+          "object": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+          "source_location": {
+            "kind": "pdf_page",
+            "pages": [
+              4,
+              5,
+              6,
+              7,
+              9
+            ]
+          },
+          "reviewed": "2026-11-10",
+          "reviewer": "Museum of One",
+          "unknowns": [],
+          "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+        },
+        {
+          "id": "urn:museum-of-one:assertion:3da4b0ff267ce15e5076ac495005e7d577f0812de0ac4e9b1a9806815fac1dcd",
+          "subject": "https://www.museumofone.art/rai-extended-case-studies/",
+          "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+          "object": "https://doi.org/10.5281/zenodo.24088573",
+          "scope": "exact_edition",
+          "status": "source_corroborated_context",
+          "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+          "source_location": {
+            "kind": "metadata_field",
+            "field": "linked_zenodo_dois",
+            "values": [
+              "10.5281/zenodo.24088573"
+            ]
+          },
+          "reviewed": "2026-11-11",
+          "reviewer": null,
+          "unknowns": [
+            "reviewer"
+          ],
+          "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+        }
+      ],
+      "status": "typed_evidence_projection",
+      "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "license",
+      "value": {
+        "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+        "url": "https://rightsstatements.org/vocab/InC/1.0/"
+      },
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "status": "institutional_rights_statement",
+      "reviewed": "2026-11-10",
+      "note": "In Copyright is retained from the publication and its PDF. Public file access does not grant a Creative Commons licence."
+    },
+    {
+      "field": "relations",
+      "value": [
+        {
+          "identifier": "10.5281/zenodo.24088563",
+          "relation": "isSupplementTo",
+          "resource_type": "publication-workingpaper",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "https://www.museumofone.art/rai-extended-case-studies/",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "https://hal.science/hal-05858139",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "10.5281/zenodo.24095953",
+          "relation": "isCitedBy",
+          "resource_type": "publication-workingpaper",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "10.5281/zenodo.24095308",
+          "relation": "isCitedBy",
+          "resource_type": "publication-workingpaper",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "https://osf.io/zhnre/files/x8tpa",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-technicalnote",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24088573",
+          "evidence_scope": "exact_edition",
+          "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work.",
+          "verification_source_url": "https://osf.io/download/x8tpa/"
+        },
+        {
+          "identifier": "https://philarchive.org/rec/VALECS-3",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24088573",
+          "note": "New separately citable supplement record published after exact-title and duplicate checks; canonical supplement DOI and parent-paper DOI retained. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity.",
+          "verification_source_url": "https://philarchive.org/rec/VALECS-3"
+        },
+        {
+          "identifier": "https://archive.museumofone.art/items/24088573.html",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "https://www.museumofone.art/relational-archival-investigation/",
+          "relation": "isReferencedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/24088573"
+        },
+        {
+          "identifier": "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+          "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."
+        },
+        {
+          "identifier": "10.22501/rc.5046531",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "doi",
+          "source_url": "https://www.researchcatalogue.net/researches/5046531",
+          "note": "Active DOI of a published Research Catalogue exposition containing the main paper and both separately citable supplements. It identifies the bundle and is not identical to the individual paper DOI. Its platform publication date is 11 November 2026; the constituent PDF edition date remains 9 November 2026."
+        },
+        {
+          "identifier": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+          "evidence_scope": "exact_edition",
+          "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+        },
+        {
+          "identifier": "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+          "evidence_scope": "exact_edition",
+          "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. The containing item bundles the main paper and two separately citable supplements; its main-paper DOI does not replace each supplement DOI."
+        },
+        {
+          "identifier": "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+          "note": "Public Internet Archive bibliographic item and file listing. This is a three-paper bundle, not an additional DOI for the individual constituent."
+        },
+        {
+          "identifier": "https://works.hcommons.org/records/mr1rm-yh789",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/mr1rm-yh789",
+          "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+        },
+        {
+          "identifier": "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+          "evidence_scope": "exact_edition",
+          "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. No new record DOI or file version is implied."
+        }
+      ],
+      "source_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "status": "source_qualified_bibliographic_context",
+      "reviewed": "2026-11-11",
+      "note": "Source-derived related identifiers and independently verified contextual relationships remain distinct. OSF is linked as an exact-edition access copy after a public download and byte-for-byte comparison with the preserved canonical PDF. This does not assign the OSF collection DOI or project-wide licence to the individual work."
+    },
+    {
+      "field": "reading_copy",
+      "value": {
+        "id": "24088573",
+        "title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+        "accession": "MOO-CAT-019",
+        "pdf_url": "../assets/documents/24088573.pdf",
+        "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+        "zenodo_url": "https://zenodo.org/records/24088573",
+        "source_filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+        "checksum": "md5:9f12074e3983e4eb75f78b89108d9c23",
+        "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+        "bytes": 219814,
+        "page_count": 9,
+        "verified_at": "2026-11-10",
+        "checksum_match": true,
+        "rights": {
+          "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+          "url": "https://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "role": "Local reading copy; original repository file retained unchanged"
+      },
+      "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "status": "derived_file_inspection",
+      "reviewed": "2026-11-10",
+      "note": "Byte-identical local access copy. Source MD5 was recomputed and matched; SHA-256 and page count were measured from the downloaded PDF. This is not a preservation-deposit claim."
+    },
+    {
+      "field": "page_count",
+      "value": 9,
+      "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "status": "derived_file_inspection",
+      "reviewed": "2026-11-10",
+      "note": "Total PDF file pages measured from the deposited file, including cover and unnumbered pages. Not a claim about printed pagination."
+    },
+    {
+      "field": "osf_copy",
+      "value": {
+        "archive_id": "24088573",
+        "edition_doi": "10.5281/zenodo.24088573",
+        "osf_file_id": "6af1fbaf5d50b310f653bbf6",
+        "osf_guid": "x8tpa",
+        "osf_url": "https://osf.io/zhnre/files/x8tpa",
+        "osf_download_url": "https://osf.io/download/x8tpa/",
+        "osf_version": 1,
+        "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+        "bytes": 219814,
+        "verified_at": "2026-11-11T13:29:26.927645+00:00",
+        "public_project": "zhnre"
+      },
+      "source_url": "https://api.osf.io/v2/files/6af1fbaf5d50b310f653bbf6/",
+      "status": "derived_file_inspection",
+      "reviewed": "2026-11-11T13:29:26.927645+00:00",
+      "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
+    }
+  ],
+  "description_history": [
+    {
+      "event_id": "rai-accession-2026-11-10",
+      "date": "2026-11-10",
+      "action": "Accessioned published RAI edition and checksum-verified reading copy",
+      "responsible_service": "Museum of One",
+      "method": "Public repository metadata, matching public institutional record and local PDF fixity verification",
+      "date_kind": "Local catalogue description event; not a publication date",
+      "sources": [
+        "https://zenodo.org/records/24088573",
+        "https://www.museumofone.art/rai-extended-case-studies/"
+      ]
+    },
+    {
+      "event_id": "rai-programme-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Link the published RAI programme and its distinct outputs",
+      "note": "The public methodology overview identifies the main paper, two supplements and two applications. The working-paper series explicitly groups them as the Relational Archival Investigation programme. Programme status does not imply completed research, peer review or institutional affiliation.",
+      "fields": [
+        "research_programmes"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Review of the public methodology overview and working-paper series",
+      "date_kind": "Local catalogue description event; not a publication or acquisition date",
+      "sources": [
+        "https://www.museumofone.art/relational-archival-investigation/",
+        "https://www.museumofone.art/research-working-papers/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-metadata-review-2026-11-11.json"
+      ]
+    },
+    {
+      "event_id": "repository-links-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Reconcile current typed repository relationships on the existing deposited edition",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+      "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+      "fields": [
+        "related_identifiers",
+        "relations",
+        "source_modified",
+        "source_review",
+        "provenance.metadata_refresh"
+      ],
+      "sources": [
+        "https://zenodo.org/api/records/24088573",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11.json",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+      ],
+      "note": "Publisher and HAL description links and incoming citations from the two RAI applications supplement the already recorded main-paper/supplement relationships. No author affiliation is inferred from any research subject."
+    },
+    {
+      "event_id": "cross-repository-access-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Link independently verified repository access records for the existing edition",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+      "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+      "fields": [
+        "relations",
+        "field_assertions",
+        "source_review",
+        "provenance.repository_copy_review",
+        "osf_copy"
+      ],
+      "sources": [
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+        "https://osf.io/zhnre/files/x8tpa",
+        "https://osf.io/download/x8tpa/",
+        "https://api.osf.io/v2/custom_file_metadata_records/x8tpa/",
+        "https://philarchive.org/rec/VALECS-3",
+        "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+        "https://www.researchcatalogue.net/researches/5046531",
+        "https://doi.org/10.22501/rc.5046531",
+        "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+        "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+        "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+        "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+        "https://hal.science/hal-05858139",
+        "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+        "https://works.hcommons.org/records/mr1rm-yh789",
+        "https://works.hcommons.org/api/records/mr1rm-yh789",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+        "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content"
+      ],
+      "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+    },
+    {
+      "event_id": "publisher-record-alignment-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, affiliation, repository identifiers and unchanged style blocks.",
+      "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+      "fields": [
+        "institutional_metadata",
+        "provenance.institutional_metadata_review"
+      ],
+      "sources": [
+        "https://www.museumofone.art/rai-extended-case-studies/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
+      ]
+    },
+    {
+      "event_id": "upstream-publication-alignment-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Reconcile the existing repository record after publication metadata alignment",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.",
+      "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession",
+      "fields": [
+        "keywords",
+        "source_description_html",
+        "source_modified",
+        "related_identifiers",
+        "relations"
+      ],
+      "sources": [
+        "https://zenodo.org/api/records/24088573",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24088573-2026-11-11T141725Z.json",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+      ],
+      "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."
+    },
+    {
+      "event_id": "rc-supplement2-copyright-metadata-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Verify correction of the existing Research Catalogue media copyright metadata",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-supported owner metadata correction and separate public Copyrights-table verification; existing file identity is retained.",
+      "date_kind": "Repository media metadata correction; not a new scholarly edition or uploaded file",
+      "fields": [
+        "provenance.repository_copy_review"
+      ],
+      "sources": [
+        "https://www.researchcatalogue.net/researches/5046531",
+        "https://www.researchcatalogue.net/view/5046531/5046530",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json"
+      ]
+    },
+    {
+      "responsible_service": "Museum of One",
+      "method": "Automated file checksum and PDF inspection",
+      "date_kind": "Catalogue description event; not a publication or acquisition date",
+      "event_id": "access-copy-verification-2026-11-10",
+      "date": "2026-11-10",
+      "action": "Digital reading copy verified",
+      "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.",
+      "sources": [
+        "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content"
+      ]
+    }
+  ],
+  "research_programmes": [
+    {
+      "title": "Relational Archival Investigation",
+      "url": "https://www.museumofone.art/relational-archival-investigation/",
+      "status": "Method in development",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "reviewed": "2026-11-11",
+      "relation": "Extended case studies supplement to the foundational paper",
+      "relation_label": "Extended case studies supplement to the foundational paper"
+    }
+  ],
+  "relations": [
+    {
+      "identifier": "10.5281/zenodo.24088563",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "https://www.museumofone.art/rai-extended-case-studies/",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "https://hal.science/hal-05858139",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "10.5281/zenodo.24095953",
+      "relation": "isCitedBy",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "10.5281/zenodo.24095308",
+      "relation": "isCitedBy",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "https://osf.io/zhnre/files/x8tpa",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24088573",
+      "evidence_scope": "exact_edition",
+      "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work.",
+      "verification_source_url": "https://osf.io/download/x8tpa/"
+    },
+    {
+      "identifier": "https://philarchive.org/rec/VALECS-3",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24088573",
+      "note": "New separately citable supplement record published after exact-title and duplicate checks; canonical supplement DOI and parent-paper DOI retained. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity.",
+      "verification_source_url": "https://philarchive.org/rec/VALECS-3"
+    },
+    {
+      "identifier": "https://archive.museumofone.art/items/24088573.html",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "https://www.museumofone.art/relational-archival-investigation/",
+      "relation": "isReferencedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/24088573"
+    },
+    {
+      "identifier": "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.academia.edu/180577070/Extended_Case_Studies_and_Methodological_Demonstrations_Supplement_2_to_Relational_Archival_Investigation",
+      "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."
+    },
+    {
+      "identifier": "10.22501/rc.5046531",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "doi",
+      "source_url": "https://www.researchcatalogue.net/researches/5046531",
+      "note": "Active DOI of a published Research Catalogue exposition containing the main paper and both separately citable supplements. It identifies the bundle and is not identical to the individual paper DOI. Its platform publication date is 11 November 2026; the constituent PDF edition date remains 9 November 2026."
+    },
+    {
+      "identifier": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=5046531&simple-media=5046576",
+      "evidence_scope": "exact_edition",
+      "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+    },
+    {
+      "identifier": "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/download/relational-archival-investigation-dorian-vale-2026/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+      "evidence_scope": "exact_edition",
+      "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. The containing item bundles the main paper and two separately citable supplements; its main-paper DOI does not replace each supplement DOI."
+    },
+    {
+      "identifier": "https://archive.org/details/relational-archival-investigation-dorian-vale-2026",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/metadata/relational-archival-investigation-dorian-vale-2026",
+      "note": "Public Internet Archive bibliographic item and file listing. This is a three-paper bundle, not an additional DOI for the individual constituent."
+    },
+    {
+      "identifier": "https://works.hcommons.org/records/mr1rm-yh789",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/mr1rm-yh789",
+      "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+    },
+    {
+      "identifier": "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/mr1rm-yh789/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "evidence_scope": "exact_edition",
+      "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 219814 bytes; SHA-256 1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c. No new record DOI or file version is implied."
+    }
+  ],
+  "methodology": {
+    "title": "Relational Archival Investigation",
+    "url": "https://www.museumofone.art/relational-archival-investigation/",
+    "badge": "Methodology · RAI",
+    "source_url": "https://www.museumofone.art/rai-extended-case-studies/"
+  },
+  "date_precision": "day",
+  "alternate_titles": [],
+  "digital_extent": {
+    "file_count": 1,
+    "total_bytes": 219814,
+    "formats": [
+      "application/pdf"
+    ],
+    "checksums": [
+      {
+        "filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+        "algorithm": "md5",
+        "value": "9f12074e3983e4eb75f78b89108d9c23",
+        "syntax_valid": true,
+        "verification": "source_checksum_transcription; bytes not independently recomputed"
+      }
+    ],
+    "source_url": "https://zenodo.org/records/24088573",
+    "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."
+  },
+  "identifier_validation": {
+    "orcid": {
+      "source_value": "0009-0004-7737-5094",
+      "checksum_valid": true,
+      "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."
+    },
+    "isbn": [],
+    "doi": {
+      "source_value": "10.5281/zenodo.24088573",
+      "syntax_valid": true,
+      "note": "Syntax check only; repository snapshot supplies the identifier."
+    }
+  },
+  "isbn_applicability": "not_supplied",
+  "serial": null,
+  "contributor_roles": [
+    {
+      "name": "Vale, Dorian",
+      "source_category": "creator",
+      "source_role": null,
+      "role_label": "Creator (role not supplied)",
+      "affiliation_as_supplied": "Museum of One",
+      "source_url": "https://zenodo.org/records/24088573"
+    }
+  ],
+  "authority_links": [],
+  "metadata_profile": {
+    "name": "Museum of One source-qualified catalogue profile",
+    "version": "3.0.0",
+    "url": "https://archive.museumofone.art/metadata/metadata-profile.json",
+    "source_snapshot_preserved": true
+  },
+  "reading_copy": {
+    "id": "24088573",
+    "title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+    "accession": "MOO-CAT-019",
+    "pdf_url": "../assets/documents/24088573.pdf",
+    "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/24088573",
+    "source_filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+    "checksum": "md5:9f12074e3983e4eb75f78b89108d9c23",
+    "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+    "bytes": 219814,
+    "page_count": 9,
+    "verified_at": "2026-11-10",
+    "checksum_match": true,
+    "rights": {
+      "label": "In Copyright. © 2026 Dorian Vale · Museum of One.",
+      "url": "https://rightsstatements.org/vocab/InC/1.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 9,
+  "osf_copy": {
+    "archive_id": "24088573",
+    "edition_doi": "10.5281/zenodo.24088573",
+    "osf_file_id": "6af1fbaf5d50b310f653bbf6",
+    "osf_guid": "x8tpa",
+    "osf_url": "https://osf.io/zhnre/files/x8tpa",
+    "osf_download_url": "https://osf.io/download/x8tpa/",
+    "osf_version": 1,
+    "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+    "bytes": 219814,
+    "verified_at": "2026-11-11T13:29:26.927645+00:00",
+    "public_project": "zhnre"
+  },
+  "entity_links": [
+    {
+      "id": "dorian-vale",
+      "label": "Dorian Vale",
+      "entity_type": "Person",
+      "relation": "author",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Published institutional record links the selected edition DOI.",
+      "variants": [
+        "Vale, Dorian",
+        "Tarique"
+      ],
+      "evidence_scope": "exact_edition",
+      "reviewed": "2026-11-10"
+    },
+    {
+      "id": "museum-of-one",
+      "label": "Museum of One",
+      "entity_type": "Organization",
+      "relation": "publisher",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "note": "Published institutional record links the selected edition DOI.",
+      "variants": [
+        "MuseumofOne",
+        "MUSEUM OF ONE"
+      ],
+      "evidence_scope": "exact_edition",
+      "reviewed": "2026-11-10"
+    },
+    {
+      "id": "sung-neung-kyung",
+      "label": "Sung Neung Kyung",
+      "entity_type": "Person",
+      "relation": "artist discussed",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "variants": [
+        "성능경"
+      ],
+      "evidence_scope": "exact_edition",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          5,
+          6,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One"
+    },
+    {
+      "id": "kim-youngjin",
+      "label": "Kim Youngjin",
+      "entity_type": "Person",
+      "relation": "artist discussed",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "variants": [
+        "김영진"
+      ],
+      "evidence_scope": "exact_edition",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One"
+    },
+    {
+      "id": "kim-yong-ik",
+      "label": "Kim Yong-Ik",
+      "entity_type": "Person",
+      "relation": "artist discussed",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "variants": [
+        "김용익"
+      ],
+      "evidence_scope": "exact_edition",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          2,
+          3,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One"
+    },
+    {
+      "id": "rim-dong-sik",
+      "label": "Rim Dong Sik",
+      "entity_type": "Person",
+      "relation": "artist discussed",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim.",
+      "variants": [
+        "임동식"
+      ],
+      "evidence_scope": "exact_edition",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          4,
+          5,
+          6,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One"
+    }
+  ],
+  "contents": [],
+  "controlled_subjects": [
+    {
+      "id": "relational-archival-investigation",
+      "label": "Relational Archival Investigation",
+      "uri": "https://archive.museumofone.art/vocabulary.html#relational-archival-investigation",
+      "url": "vocabulary.html#relational-archival-investigation",
+      "persistent_id": "urn:museum-of-one:vocabulary:relational-archival-investigation",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [
+        "RAI"
+      ],
+      "definition": "Dorian Vale’s published method for testing relations among documents before drawing historical conclusions.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "korean-art-history",
+      "label": "Korean Art History",
+      "uri": "https://archive.museumofone.art/vocabulary.html#korean-art-history",
+      "url": "vocabulary.html#korean-art-history",
+      "persistent_id": "urn:museum-of-one:vocabulary:korean-art-history",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [
+        "한국미술사"
+      ],
+      "definition": "Research on the histories and documentation of Korean art.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "korean-experimental-art",
+      "label": "Korean Experimental Art",
+      "uri": "https://archive.museumofone.art/vocabulary.html#korean-experimental-art",
+      "url": "vocabulary.html#korean-experimental-art",
+      "persistent_id": "urn:museum-of-one:vocabulary:korean-experimental-art",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Research on Korean experimental artistic practices and their documentary records.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "performance-documentation",
+      "label": "Performance Documentation",
+      "uri": "https://archive.museumofone.art/vocabulary.html#performance-documentation",
+      "url": "vocabulary.html#performance-documentation",
+      "persistent_id": "urn:museum-of-one:vocabulary:performance-documentation",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Records associated with performance and its subsequent description or display.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "documentary-photography",
+      "label": "Documentary Photography",
+      "uri": "https://archive.museumofone.art/vocabulary.html#documentary-photography",
+      "url": "vocabulary.html#documentary-photography",
+      "persistent_id": "urn:museum-of-one:vocabulary:documentary-photography",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Photographs considered as documents with their own circumstances of production.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "video-installation",
+      "label": "Video Installation",
+      "uri": "https://archive.museumofone.art/vocabulary.html#video-installation",
+      "url": "vocabulary.html#video-installation",
+      "persistent_id": "urn:museum-of-one:vocabulary:video-installation",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Time-based installation work and records of its presentation.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "art-archives",
+      "label": "Art Archives",
+      "uri": "https://archive.museumofone.art/vocabulary.html#art-archives",
+      "url": "vocabulary.html#art-archives",
+      "persistent_id": "urn:museum-of-one:vocabulary:art-archives",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Archival records used to investigate art, its documentation and institutional description.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    },
+    {
+      "id": "methodology",
+      "label": "Methodology",
+      "uri": "https://archive.museumofone.art/vocabulary.html#methodology",
+      "url": "vocabulary.html#methodology",
+      "persistent_id": "urn:museum-of-one:vocabulary:methodology",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "Explicit research procedures, evidence requirements and limits.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "subject",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "subjects",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    }
+  ],
+  "genre_terms": [
+    {
+      "id": "genre-technical-note",
+      "label": "Technical note",
+      "uri": "https://archive.museumofone.art/vocabulary.html#genre-technical-note",
+      "url": "vocabulary.html#genre-technical-note",
+      "persistent_id": "urn:museum-of-one:vocabulary:genre-technical-note",
+      "scheme": "museum-of-one-discovery-vocabulary",
+      "scheme_version": 6,
+      "alternative_labels": [],
+      "definition": "A deposited methodological or documentary supplement described as a technical note by its repository.",
+      "scope_note": "Local discovery term assigned to the published RAI documents; source terminology and repository metadata remain distinct.",
+      "kind": "genre",
+      "broader": [],
+      "narrower": [],
+      "related": [],
+      "mapping_status": "not_asserted",
+      "external_mappings": [],
+      "assignment_provenance": {
+        "status": "local_editorial_access_term",
+        "input_field": "type",
+        "editorial_owner": "Museum of One Digital Archive Library",
+        "reviewed": "2026-11-11"
+      }
+    }
+  ],
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-11",
+  "record_modified_provenance": {
+    "status": "derived_from_description_history",
+    "event_ids": [
+      "rai-programme-reconciliation-2026-11-11",
+      "repository-links-reconciliation-2026-11-11",
+      "cross-repository-access-reconciliation-2026-11-11",
+      "publisher-record-alignment-2026-11-11",
+      "upstream-publication-alignment-2026-11-11",
+      "rc-supplement2-copyright-metadata-2026-11-11"
+    ],
+    "note": "Latest documented local description event; not a publication, repository or source-review date."
+  },
+  "archival_context": {
+    "description_profile": "moo-description-policy-1.0",
+    "catalogue_snapshot_date": null,
+    "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.",
+    "record_category": "Published library and repository material",
+    "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.",
+    "source_repository": {
+      "name": "Zenodo",
+      "record_url": "https://zenodo.org/records/24088573"
+    },
+    "institutional_context_url": "https://www.museumofone.art/rai-extended-case-studies/",
+    "source_metadata_retrieved": "2026-11-10",
+    "source_metadata_retrieval_status": "Documented in catalogue source provenance",
+    "source_snapshot": "source/24088573.json",
+    "source_filenames": [
+      "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf"
+    ],
+    "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.",
+    "custodial_history": {
+      "status": "not_documented",
+      "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."
+    },
+    "original_order": {
+      "status": "not_documented",
+      "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."
+    },
+    "arrangement": {
+      "status": "local_editorial",
+      "grouping": "Methodology",
+      "statement": "A browsing grouping, not an original fonds or archival series."
+    },
+    "responsible_service": {
+      "name": "Museum of One",
+      "service": "Museum of One Digital Archive Library",
+      "website": "https://www.museumofone.art/",
+      "email": "research@museumofone.art"
+    },
+    "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.",
+    "policy_url": "policies.html",
+    "correction_email": "research@museumofone.art",
+    "access_copy": {
+      "role": "Local digital reading copy of the deposited file",
+      "source_url": "https://zenodo.org/api/records/24088573/files/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf/content",
+      "source_filename": "03_RAI_Extended_Case_Studies_Dorian_Vale.pdf",
+      "local_path": "assets/documents/24088573.pdf",
+      "verified_at": "2026-11-10",
+      "source_checksum_match": true,
+      "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+      "statement": "Access copy only; no ownership or physical custody transfer is implied."
+    }
+  },
+  "description_policy_url": "https://archive.museumofone.art/policies.html",
+  "pirr_references": [
+    {
+      "programme_key": "relational-archival-investigation",
+      "programme_title": "Relational Archival Investigation",
+      "programme_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "programme_stage": "Method in development",
+      "registry_url": "research-registry.html#relational-archival-investigation",
+      "identifiers": [],
+      "relation": "Extended case studies supplement to the foundational paper",
+      "relation_note": "Extended case studies supplement to the foundational paper",
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/"
+    }
+  ],
+  "pirr_work_identity": {
+    "archive_reference": "MOO-CAT-019",
+    "edition_doi": "10.5281/zenodo.24088573",
+    "zenodo_record_id": "24088573",
+    "identifier_scope": "Publication identity; PIRR identifiers in programme relationships identify research records, not this publication."
+  },
+  "metadata_origin": "https://archive.museumofone.art",
+  "identity": {
+    "work": "https://archive.museumofone.art/items/24088573.html#work",
+    "edition": "https://doi.org/10.5281/zenodo.24088573",
+    "version_family": "https://doi.org/10.5281/zenodo.24088571",
+    "catalogue_record": "https://archive.museumofone.art/items/24088573.html#catalogue-record"
+  },
+  "institutional_match_scope": "exact_edition",
+  "relationship_assertions": [
+    {
+      "id": "urn:museum-of-one:assertion:37af9c062b2f17607445d32962e1cb80177d257084bbba7195f46414ac91a4f1",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by",
+      "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:9cfd4a81f1ade0f4fd7e66d81a0c39b23b952dcd651740712dbb5cabbc9a793e",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by",
+      "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/rai-extended-case-studies/",
+        "precision": "page"
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Published institutional record links the selected edition DOI."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:f5a9ab22c451141bdc9d33f2cc90f713b96718f64fff043bc7c1598c62ad725f",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/sung-neung-kyung.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=5",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          5,
+          6,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:3ed24189d7468ea971d603c08d5e864f13387b812002ef7207d16eb27e445e22",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-youngjin.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=7",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:aca92d8afdb04d3b83d68acb9c638fc5826e1bc4a4993d47e4587c08b8833ef7",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/kim-yong-ik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=2",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          2,
+          3,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:8399e64e89af90558e43137d78b74f1cf4d5ed56b6bd19dec479adb8647ab760",
+      "subject": "https://doi.org/10.5281/zenodo.24088573",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#discusses-artist",
+      "object": "https://archive.museumofone.art/entities/rim-dong-sik.html#entity",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/content/files/2026/11/03_RAI_Extended_Case_Studies_Dorian_Vale.pdf#page=4",
+      "source_location": {
+        "kind": "pdf_page",
+        "pages": [
+          4,
+          5,
+          6,
+          7,
+          9
+        ]
+      },
+      "reviewed": "2026-11-10",
+      "reviewer": "Museum of One",
+      "unknowns": [],
+      "note": "Name occurrence in the published PDF; association is topical, not an authorship, endorsement or collaboration claim."
+    },
+    {
+      "id": "urn:museum-of-one:assertion:3da4b0ff267ce15e5076ac495005e7d577f0812de0ac4e9b1a9806815fac1dcd",
+      "subject": "https://www.museumofone.art/rai-extended-case-studies/",
+      "predicate": "https://archive.museumofone.art/metadata/relations.json#describes",
+      "object": "https://doi.org/10.5281/zenodo.24088573",
+      "scope": "exact_edition",
+      "status": "source_corroborated_context",
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "source_location": {
+        "kind": "metadata_field",
+        "field": "linked_zenodo_dois",
+        "values": [
+          "10.5281/zenodo.24088573"
+        ]
+      },
+      "reviewed": "2026-11-11",
+      "reviewer": null,
+      "unknowns": [
+        "reviewer"
+      ],
+      "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."
+    }
+  ],
+  "orcid_authority": {
+    "scheme": "ORCID",
+    "value": "0009-0004-7737-5094",
+    "url": "https://orcid.org/0009-0004-7737-5094",
+    "status": "public_orcid_profile_inspected",
+    "evidence_urls": [
+      "https://www.museumofone.art/archives-scholarly-infrastructure/",
+      "https://eprints.rclis.org/47182/",
+      "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"
+    ],
+    "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.",
+    "reviewed": "2026-11-04",
+    "evidence_receipt": "data/source/authority-review-2026-11-04.json"
+  }
+}

@@ -1,0 +1,349 @@
+<?xml version='1.0' encoding='utf-8'?>
+<cat:record xmlns:cat="urn:museum-of-one:catalogue:metadata:1:" xmlns:dcterms="http://purl.org/dc/terms/" profile="qualified-dublin-core-with-catalogue-provenance" version="2">
+  <dcterms:title cat:origin="catalogue_display">When Interpretation Becomes Authority</dcterms:title>
+  <dcterms:creator cat:origin="institutional_responsibility">Dorian Vale</dcterms:creator>
+  <dcterms:publisher cat:origin="institutional_context">Museum of One</dcterms:publisher>
+  <dcterms:issued cat:origin="repository_publication_date">2026-11-11</dcterms:issued>
+  <cat:repositoryRecordCreated cat:origin="repository_record_creation">2026-11-11T08:57:40.916961+00:00</cat:repositoryRecordCreated>
+  <cat:repositoryRecordModified cat:origin="repository_record_modification">2026-11-11T18:04:01.756372+00:00</cat:repositoryRecordModified>
+  <cat:recordModified cat:origin="local_catalogue_lifecycle">2026-11-11</cat:recordModified>
+  <cat:sourceReviewDate cat:origin="catalogue_source_review">2026-11-11</cat:sourceReviewDate>
+  <dcterms:identifier cat:origin="repository_version">https://doi.org/10.5281/zenodo.24130993</dcterms:identifier>
+  <dcterms:identifier cat:origin="local_catalogue">MOO-CAT-022</dcterms:identifier>
+  <dcterms:source cat:origin="repository_record">https://zenodo.org/records/24130993</dcterms:source>
+  <dcterms:references cat:origin="institutional_corroboration">https://www.museumofone.art/when-interpretation-becomes-authority/</dcterms:references>
+  <dcterms:hasFormat cat:origin="sha256_verified_exact_edition_access_copy">https://osf.io/zhnre/files/3zk8h</dcterms:hasFormat>
+  <dcterms:isVersionOf cat:origin="repository_version_family">https://doi.org/10.5281/zenodo.24130992</dcterms:isVersionOf>
+  <dcterms:type cat:origin="catalogue_resource_type">Research dialogue</dcterms:type>
+  <dcterms:language cat:origin="repository_metadata">eng</dcterms:language>
+  <dcterms:description cat:origin="editorial_summary">Dorian Vale’s editorial account of correspondence with Alexander V. Markov examines how critical language acquires authority through museum labels, catalogues and institutional procedures. The exchange connects Post-Interpretive Criticism with the Semiotics of Non-intentional Ephemerality while preserving the attribution of proposals, disagreement and limits of documentary evidence.</dcterms:description>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Post-Interpretive Criticism</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Critical language</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Interpretation</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Museum cataloguing</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Art criticism</dcterms:subject>
+  <dcterms:subject cat:origin="editorial_local_vocabulary">Documentary evidence</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Alexander Viktorovich Markov</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Александр Викторович Марков</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Alexander V. Markov</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Dorian Vale</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Post-Interpretive Criticism</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Semiotics of Non-intentional Ephemerality</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Semantic protocol</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Successional authority</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Deactivation gap</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Recognition closure</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Interpretive authority</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Museum cataloguing</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Art criticism</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Museum studies</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Rijksmuseum</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Simon Maris</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Museum of One</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Institutional responsibility</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Contestability</dcterms:subject>
+  <dcterms:subject cat:origin="repository_keywords">Reauthorization</dcterms:subject>
+  <dcterms:license cat:origin="repository_edition_licence">https://rightsstatements.org/vocab/InC/1.0/</dcterms:license>
+  <cat:version cat:origin="repository_version_label">1.0</cat:version>
+  <cat:editionStatement cat:origin="institutional_context">Research Dialogue · Version 1.0 · October 2026</cat:editionStatement>
+  <dcterms:format cat:origin="source_or_inferred_file_format">application/pdf</dcterms:format>
+  <dcterms:contributor cat:origin="repository_contributor_role">Markov, Alexander Viktorovich [Other]</dcterms:contributor>
+  <dcterms:relation cat:origin="institutional_research_context">https://www.museumofone.art/research-critical-language/</dcterms:relation>
+  <dcterms:hasFormat cat:origin="repository_file">https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content</dcterms:hasFormat>
+  <dcterms:relation cat:origin="source_qualified_entity_relationship">Dorian Vale [author]</dcterms:relation>
+  <dcterms:relation cat:origin="source_qualified_entity_relationship">Museum of One [publisher]</dcterms:relation>
+  <dcterms:relation cat:origin="source_qualified_entity_relationship">Alexander Viktorovich Markov [scholarly correspondent]</dcterms:relation>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#post-interpretive-criticism</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#critical-language</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#interpretation</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#museum-cataloguing</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#art-criticism</dcterms:subject>
+  <dcterms:subject cat:origin="maintained_local_controlled_vocabulary">https://archive.museumofone.art/vocabulary.html#documentary-evidence</dcterms:subject>
+  <dcterms:relation cat:origin="source_relation">10.5281/zenodo.23430200</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://www.southernsemioticreview.net/protocol-and-the-unstable-sign-a-revision-of-asignifying-semiotics-for-the-algorithmic-age/</dcterms:relation>
+  <dcterms:isReferencedBy cat:origin="source_relation">https://www.museumofone.art/research-critical-language/#programme-outputs</dcterms:isReferencedBy>
+  <dcterms:relation cat:origin="source_relation">https://hal.science/hal-05860223</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://www.museumofone.art/when-interpretation-becomes-authority/</dcterms:relation>
+  <dcterms:isReferencedBy cat:origin="source_relation">https://www.museumofone.art/the-dialogues/</dcterms:isReferencedBy>
+  <dcterms:relation cat:origin="source_relation">https://archive.museumofone.art/items/24130993.html</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://osf.io/zhnre/files/3zk8h</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://philarchive.org/rec/VALWIB</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://www.academia.edu/180717928/When_Interpretation_Becomes_Authority</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">10.22501/rc.5058205</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://works.hcommons.org/records/z0ptj-3rt53</dcterms:relation>
+  <dcterms:isPartOf cat:origin="source_relation">https://www.museumofone.art/the-dialogues/</dcterms:isPartOf>
+  <dcterms:relation cat:origin="source_relation">https://archive.org/download/when-interpretation-becomes-authority-dialogue-v-1.0/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf</dcterms:relation>
+  <dcterms:relation cat:origin="source_relation">https://works.hcommons.org/api/records/z0ptj-3rt53/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content</dcterms:relation>
+  <dcterms:provenance>Repository metadata, institutional publication context, and catalogue-editor enrichment are distinguished below. Repository dates are not assertions of first publication; repository version labels do not establish new book editions.</dcterms:provenance>
+  <cat:assertions>
+    <cat:assertion field="title" status="catalogue_title">
+      <cat:value>When Interpretation Becomes Authority</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Local display title; the deposited title is retained separately.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_title" status="source_transcription">
+      <cat:value>When Interpretation Becomes Authority</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="doi" status="source_transcription">
+      <cat:value>10.5281/zenodo.24130993</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="date" status="source_transcription">
+      <cat:value>2026-11-11</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="version" status="source_transcription">
+      <cat:value>1.0</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="conceptdoi" status="source_transcription">
+      <cat:value>10.5281/zenodo.24130992</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="creators" status="source_transcription">
+      <cat:value>[{"name": "Vale, Dorian", "affiliation": "Museum of One", "orcid": "0009-0004-7737-5094"}]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="keywords" status="source_transcription">
+      <cat:value>["Alexander Viktorovich Markov", "Александр Викторович Марков", "Alexander V. Markov", "Dorian Vale", "Post-Interpretive Criticism", "Semiotics of Non-intentional Ephemerality", "Semantic protocol", "Successional authority", "Deactivation gap", "Recognition closure", "Interpretive authority", "Museum cataloguing", "Art criticism", "Museum studies", "Rijksmuseum", "Simon Maris", "Museum of One", "Institutional responsibility", "Contestability", "Reauthorization"]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="language" status="source_transcription">
+      <cat:value>eng</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="files" status="source_transcription">
+      <cat:value>[{"name": "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "url": "https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content", "size": 139737, "size_label": "139,737 bytes", "checksum": "md5:f1644531d21747cac4acfca984a3d074", "mimetype": "application/pdf"}]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_created" status="source_transcription">
+      <cat:value>2026-11-11T08:57:40.916961+00:00</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_modified" status="source_transcription">
+      <cat:value>2026-11-11T18:04:01.756372+00:00</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="record_modified" status="derived_from_description_history">
+      <cat:value>2026-11-11</cat:value>
+      <cat:note>Latest documented local description event; not a publication, repository or source-review date.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_review" status="catalogue_source_review">
+      <cat:value>2026-11-11</cat:value>
+      <cat:note>Review of descriptive sources; not the creation or modification date of the work or repository record.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="author" status="institutional_context">
+      <cat:value>Dorian Vale</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Institutional responsibility statement; original repository creator roles remain separate.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="orcid" status="source_linked_identifier">
+      <cat:value>0009-0004-7737-5094</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="orcid_authority" status="public_orcid_profile_inspected">
+      <cat:value>{"scheme": "ORCID", "value": "0009-0004-7737-5094", "url": "https://orcid.org/0009-0004-7737-5094", "status": "public_orcid_profile_inspected", "evidence_urls": ["https://www.museumofone.art/archives-scholarly-infrastructure/", "https://eprints.rclis.org/47182/", "https://pub.orcid.org/v3.0/0009-0004-7737-5094/person"], "access_note": "Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.", "reviewed": "2026-11-04", "evidence_receipt": "data/source/authority-review-2026-11-04.json"}</cat:value>
+      <cat:source_url>https://orcid.org/0009-0004-7737-5094</cat:source_url>
+      <cat:note>Public ORCID v3 person API returned HTTP 200 on 4 November 2026. Credit name Dorian Vale and the Museum of One website URL match the local author record. Profile names and links are user-supplied; affiliation, biography and endorsement are not independently verified.</cat:note>
+      <cat:reviewed>2026-11-04</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="summary" status="editorial_enrichment">
+      <cat:value>Dorian Vale’s editorial account of correspondence with Alexander V. Markov examines how critical language acquires authority through museum labels, catalogues and institutional procedures. The exchange connects Post-Interpretive Criticism with the Semiotics of Non-intentional Ephemerality while preserving the attribution of proposals, disagreement and limits of documentary evidence.</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Catalogue-editor summary based on the linked work; not an original publisher abstract.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="subjects" status="editorial_enrichment">
+      <cat:value>["Post-Interpretive Criticism", "Critical language", "Interpretation", "Museum cataloguing", "Art criticism", "Documentary evidence"]</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Local discovery terms; no controlled-vocabulary assignment is claimed.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="collection" status="editorial_grouping">
+      <cat:value>Essays &amp; research</cat:value>
+      <cat:note>A local browsing collection, not an original repository collection.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="corroboration" status="catalogue_review_note">
+      <cat:value>The Museum of One publication record links the selected version DOI and distinguishes Vale’s sole editorial authorship from Markov’s intellectual contribution. The nine-page reading copy is byte-identical to the existing deposited PDF. The October 2026 edition statement is distinct from the 11 November 2026 repository release.</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="discrepancies" status="catalogue_review_note">
+      <cat:value>["Zenodo classifies the deposit as publication/other. Research dialogue is the source-backed local genre shown on the PDF title page and publisher record; it does not imply a journal article or peer review."]</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="date_precision" status="derived_from_source">
+      <cat:value>day</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:note>Precision reported exactly as supplied; missing month or day is not filled.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="digital_extent" status="derived_from_source">
+      <cat:value>{"file_count": 1, "total_bytes": 139737, "formats": ["application/pdf"], "checksums": [{"filename": "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "algorithm": "md5", "value": "f1644531d21747cac4acfca984a3d074", "syntax_valid": true, "verification": "source_checksum_transcription; bytes not independently recomputed"}], "source_url": "https://zenodo.org/records/24130993", "derivation": "File count and total bytes calculated from repository file metadata; MIME inferred from filename when absent."}</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:note>Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="identifier_validation" status="local_syntax_validation">
+      <cat:value>{"orcid": {"source_value": "0009-0004-7737-5094", "checksum_valid": true, "note": "ISO 7064 MOD 11-2 checksum only; this is not a live registry verification."}, "isbn": [], "doi": {"source_value": "10.5281/zenodo.24130993", "syntax_valid": true, "note": "Syntax check only; repository snapshot supplies the identifier."}}</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:note>Checksum/syntax validation does not verify registration, assignment or edition applicability.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="contributor_roles" status="source_transcription">
+      <cat:value>[{"name": "Vale, Dorian", "source_category": "creator", "source_role": null, "role_label": "Creator (role not supplied)", "affiliation_as_supplied": "Museum of One", "source_url": "https://zenodo.org/records/24130993"}, {"name": "Markov, Alexander Viktorovich", "source_category": "contributor", "source_role": "Other", "role_label": "Other", "affiliation_as_supplied": null, "source_url": "https://zenodo.org/records/24130993"}]</cat:value>
+      <cat:source_url>https://zenodo.org/records/24130993</cat:source_url>
+      <cat:note>Creator and contributor roles are transcribed, not inferred from names or affiliations.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="authority_links" status="source_qualified_external_context">
+      <cat:value>[{"title": "HAL bibliographic notice hal-05860223", "url": "https://hal.science/hal-05860223", "kind": "bibliographic_notice", "status": "public_api_record_verified", "reviewed": "2026-11-11", "evidence_url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%22hal-05860223%22&amp;fl=halId_s%2Ctitle_s%2CauthFullName_s%2CdoiId_s%2CdocType_s%2CsubmitType_s%2CfileMain_s%2Cfiles_s%2Cversion_i%2CproducedDate_s%2CpublicationDate_s%2CsubmittedDate_s%2CmodifiedDate_s&amp;wt=json", "evidence": "HAL notice names Dorian Vale, the selected title and DOI 10.5281/zenodo.24130993.", "note": "Bibliographic notice only: HAL supplies no hosted file in the inspected API record.", "scope": "Bibliographic context; inspect source for edition applicability", "source_url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%22hal-05860223%22&amp;fl=halId_s%2Ctitle_s%2CauthFullName_s%2CdoiId_s%2CdocType_s%2CsubmitType_s%2CfileMain_s%2Cfiles_s%2Cversion_i%2CproducedDate_s%2CpublicationDate_s%2CsubmittedDate_s%2CmodifiedDate_s&amp;wt=json"}, {"title": "Internet Archive full-text copy", "url": "https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0", "kind": "repository_copy", "status": "public_file_manifest_checksum_verified", "reviewed": "2026-11-11", "evidence_url": "https://archive.org/metadata/when-interpretation-becomes-authority-dialogue-v-1.0", "evidence": "The existing PDF manifest lists 139737 bytes and MD5 f1644531d21747cac4acfca984a3d074, matching the deposited version 1.0.", "note": "An existing access copy of the same file; not a new publication version or independent DOI registration.", "scope": "Bibliographic context; inspect source for edition applicability", "source_url": "https://archive.org/metadata/when-interpretation-becomes-authority-dialogue-v-1.0"}]</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>External records have separate status and edition scope; links are not endorsements or equivalence assertions.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="research_programme:https://www.museumofone.art/research-critical-language/" status="institutional_work_relationship">
+      <cat:value>{"title": "Alexander Viktorovich Markov: Critical Language and Lasting Correction", "url": "https://www.museumofone.art/research-critical-language/", "status": "In development", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "reviewed": "2026-11-11", "relation": "Published research dialogue within an ongoing inquiry", "relation_label": "Ongoing inquiry · Published editorial dialogue", "status_description": "Ongoing inquiry · Published editorial dialogue"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="entity_link:dorian-vale:author" status="institutional_context_relationship">
+      <cat:value>{"id": "dorian-vale", "label": "Dorian Vale", "entity_type": "Person", "relation": "author", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "note": "The PDF and publisher record identify Dorian Vale as the sole editorial author. Selection, arrangement, framing and wording are his responsibility.", "variants": ["Vale, Dorian", "Tarique"], "evidence_scope": "exact_edition", "reviewed": "2026-11-11"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="entity_link:museum-of-one:publisher" status="institutional_context_relationship">
+      <cat:value>{"id": "museum-of-one", "label": "Museum of One", "entity_type": "Organization", "relation": "publisher", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "note": "DataCite, the deposited PDF and the publisher page identify Museum of One as publisher. The publisher page also states Vale’s affiliation; no subject institution is assigned an affiliation role.", "variants": ["MuseumofOne", "MUSEUM OF ONE"], "evidence_scope": "exact_edition", "reviewed": "2026-11-11"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="entity_link:alexander-viktorovich-markov:scholarly correspondent" status="institutional_context_relationship">
+      <cat:value>{"id": "alexander-viktorovich-markov", "label": "Alexander Viktorovich Markov", "entity_type": "Person", "relation": "scholarly correspondent", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "note": "Alexander Viktorovich Markov is the scholarly interlocutor and intellectual contributor whose positions are paraphrased in Vale’s editorial account. The original repository metadata retains his contributor type Other. He is not a coauthor or editor of this publication.", "variants": ["Alexander V. Markov", "Александр Викторович Марков"], "evidence_scope": "exact_edition", "reviewed": "2026-11-11"}</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>Contextual role is source-qualified; subject artists and referenced scholars are not publication coauthors.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="controlled_subjects" status="editorial_description_control">
+      <cat:value>[{"id": "post-interpretive-criticism", "label": "Post-Interpretive Criticism", "uri": "https://archive.museumofone.art/vocabulary.html#post-interpretive-criticism", "url": "vocabulary.html#post-interpretive-criticism", "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["PIC", "Post Interpretive Criticism"], "definition": "The critical framework named and developed in the Museum of One publications.", "scope_note": "Local named intellectual framework. Used for records explicitly concerned with it; no Getty, Library of Congress, or other external equivalence is asserted.", "kind": "local-framework-concept", "broader": [], "narrower": [], "related": ["custodianship", "ethics-of-witnessing", "foundational-writings", "moral-proximity"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "critical-language", "label": "Critical language", "uri": "https://archive.museumofone.art/vocabulary.html#critical-language", "url": "vocabulary.html#critical-language", "persistent_id": "urn:museum-of-one:vocabulary:critical-language", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "The terms and linguistic choices through which critical claims are made.", "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.", "kind": "subject", "broader": [], "narrower": [], "related": ["art-writing", "museum-cataloguing"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "interpretation", "label": "Interpretation", "uri": "https://archive.museumofone.art/vocabulary.html#interpretation", "url": "vocabulary.html#interpretation", "persistent_id": "urn:museum-of-one:vocabulary:interpretation", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "The production and negotiation of meaning in encounters with art.", "scope_note": "Use for discussion of interpretive activity and its limits; separate from the specific local Post-Interpretive Criticism framework.", "kind": "subject", "broader": [], "narrower": [], "related": ["art-criticism"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "museum-cataloguing", "label": "Museum cataloguing", "uri": "https://archive.museumofone.art/vocabulary.html#museum-cataloguing", "url": "vocabulary.html#museum-cataloguing", "persistent_id": "urn:museum-of-one:vocabulary:museum-cataloguing", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["Museum cataloging"], "definition": "The creation, revision, and circulation of descriptive records for museum objects.", "scope_note": "Use when catalogue titles, descriptions, or metadata are subjects of research; distinguish this from the archive’s own cataloguing activity.", "kind": "subject", "broader": [], "narrower": ["title-correction"], "related": ["critical-language"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "art-criticism", "label": "Art criticism", "uri": "https://archive.museumofone.art/vocabulary.html#art-criticism", "url": "vocabulary.html#art-criticism", "persistent_id": "urn:museum-of-one:vocabulary:art-criticism", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": ["Art Criticism"], "definition": "Critical examination and discussion of artworks and encounters with art.", "scope_note": "Use for publications addressing criticism as a practice, method, or ethical responsibility.", "kind": "subject", "broader": [], "narrower": [], "related": ["art-writing", "interpretation"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}, {"id": "documentary-evidence", "label": "Documentary evidence", "uri": "https://archive.museumofone.art/vocabulary.html#documentary-evidence", "url": "vocabulary.html#documentary-evidence", "persistent_id": "urn:museum-of-one:vocabulary:documentary-evidence", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "Documents considered as support for an interpretive or historical claim.", "scope_note": "Use when the evidentiary function of records is central, rather than the production of documentation alone.", "kind": "subject", "broader": [], "narrower": [], "related": ["documentation", "historical-evidence"], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "subjects", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}]</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Local preferred terms with definitions and synonyms. External alignment is scoped in the vocabulary register.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="genre_terms" status="editorial_description_control">
+      <cat:value>[{"id": "genre-research-dialogue", "label": "Research dialogue", "uri": "https://archive.museumofone.art/vocabulary.html#genre-research-dialogue", "url": "vocabulary.html#genre-research-dialogue", "persistent_id": "urn:museum-of-one:vocabulary:genre-research-dialogue", "scheme": "museum-of-one-discovery-vocabulary", "scheme_version": 6, "alternative_labels": [], "definition": "A published account of scholarly exchange, with the authorship of its editorial text and the attribution of interlocutors’ contributions kept explicit.", "scope_note": "Used for When Interpretation Becomes Authority, described as a research dialogue on its PDF title page and publisher record. The term does not imply a verbatim transcript, joint authorship, formal peer review or a completed research programme. Zenodo publication/other remains the separate source classification.", "kind": "genre", "broader": [], "narrower": [], "related": [], "mapping_status": "not_asserted", "external_mappings": [], "assignment_provenance": {"status": "local_editorial_access_term", "input_field": "type", "editorial_owner": "Museum of One Digital Archive Library", "reviewed": "2026-11-11"}}]</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Local resource-genre classification. Digital file format is recorded separately.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="archival_context" status="editorial_description_control">
+      <cat:value>{"description_profile": "moo-description-policy-1.0", "catalogue_snapshot_date": null, "snapshot_note": "Selected catalogue snapshot; not a live repository synchronisation.", "record_category": "Published library and repository material", "reference_code_status": "Stable local catalogue reference; not evidence of an archival acquisition or a previous catalogue accession.", "source_repository": {"name": "Zenodo", "record_url": "https://zenodo.org/records/24130993"}, "institutional_context_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "source_metadata_retrieved": "2026-11-11", "source_metadata_retrieval_status": "Documented in catalogue source provenance", "source_snapshot": "source/24130993.json", "source_filenames": ["When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf"], "selection_basis": "Local descriptive selection of publicly published material; public availability does not establish ownership of originals.", "custodial_history": {"status": "not_documented", "statement": "No donation, physical transfer, acquisition agreement or chain of custody is documented by this catalogue. Zenodo remains the source repository for the deposited version."}, "original_order": {"status": "not_documented", "statement": "No original archival order is asserted. Current browsing groupings are local editorial arrangement."}, "arrangement": {"status": "local_editorial", "grouping": "Essays &amp; research", "statement": "A browsing grouping, not an original fonds or archival series."}, "responsible_service": {"name": "Museum of One", "service": "Museum of One Digital Archive Library", "website": "https://www.museumofone.art/", "email": "research@museumofone.art"}, "description_method": "Source-based description with automated drafting and metadata assistance. Responsibility for the public catalogue rests with Museum of One; automated assistance does not constitute independent scholarly or curatorial review.", "policy_url": "policies.html", "correction_email": "research@museumofone.art", "access_copy": {"role": "Local digital reading copy of the deposited file", "source_url": "https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content", "source_filename": "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "local_path": "assets/documents/24130993.pdf", "verified_at": "2026-11-11", "source_checksum_match": true, "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4", "statement": "Access copy only; no ownership or physical custody transfer is implied."}}</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Provenance records what is documented and leaves unknown custody and original order explicit.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="description_history" status="editorial_description_control">
+      <cat:value>[{"event_id": "research-dialogue-accession-24130993", "date": "2026-11-11", "action": "Accession an existing published research dialogue and checksum-verified reading copy", "responsible_service": "Museum of One Digital Archive Library", "method": "Compared the live publisher page, Zenodo and DataCite metadata, HAL notice and Internet Archive file manifest; checked PDF authorship, edition statement, rights and hashes", "date_kind": "Local catalogue description event; not a first-publication or acquisition date", "sources": ["https://zenodo.org/records/24130993", "https://api.datacite.org/dois/10.5281/zenodo.24130993", "https://www.museumofone.art/when-interpretation-becomes-authority/", "https://www.museumofone.art/research-critical-language/", "https://hal.science/hal-05860223", "https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/dialogue-accession-24130993-2026-11-11.json"], "note": "Dorian Vale is the sole editorial author. Alexander Viktorovich Markov is a source-listed Other contributor and scholarly correspondent, not a coauthor. Museum of One is the publisher and source-qualified author affiliation. The October 2026 edition, November repository release, version 1.0 and existing DOI remain distinct. The programme retains its In development stage while its current body states Ongoing inquiry · Published editorial dialogue; the selected published output does not imply a completed joint publication."}, {"event_id": "dialogue-repository-metadata-reconciliation-2026-11-11", "date": "2026-11-11", "action": "Reconcile the published metadata update on the existing dialogue edition", "responsible_service": "Museum of One Digital Archive Library", "method": "Compared live Zenodo and DataCite metadata, the final publisher backlink and structured record, initial source snapshots and the fixed reading-copy manifest", "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date", "fields": ["creators", "keywords", "discrepancies", "related_identifiers", "source_modified", "source_description_html", "institutional_metadata", "relations", "field_assertions", "source_datacite_titles", "subtitle", "source_datacite_rights", "provenance.metadata_refresh"], "sources": ["https://zenodo.org/api/records/24130993", "https://api.datacite.org/dois/10.5281/zenodo.24130993", "https://www.museumofone.art/when-interpretation-becomes-authority/", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-2026-11-11.json", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-datacite-refresh-2026-11-11.json", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/dialogue-metadata-review-2026-11-11.json"], "note": "The resolved missing-affiliation discrepancy is removed. Vale remains sole editorial author; Markov remains an Other contributor with no affiliation supplied. The continuing inquiry is not represented as a completed joint publication. Original source evidence remains unchanged."}, {"event_id": "cross-repository-access-reconciliation-2026-11-11", "date": "2026-11-11", "action": "Link independently verified repository access records for the existing edition", "responsible_service": "Museum of One Digital Archive Library", "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition", "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date", "fields": ["relations", "field_assertions", "provenance.repository_copy_review", "osf_copy"], "sources": ["https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json", "https://api.osf.io/v2/files/6af46b127d10b80745eb3043/", "https://api.osf.io/v2/custom_file_metadata_records/3zk8h/", "https://osf.io/zhnre/files/3zk8h", "https://osf.io/download/3zk8h/", "https://philarchive.org/rec/VALWIB", "https://www.academia.edu/180717928/When_Interpretation_Becomes_Authority", "https://www.researchcatalogue.net/researches/5056088", "https://doi.org/10.22501/rc.5056088", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json", "https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0", "https://archive.org/download/when-interpretation-becomes-authority-dialogue-v-1.0/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "https://archive.org/metadata/when-interpretation-becomes-authority-dialogue-v-1.0", "https://www.researchcatalogue.net/researches/5058205", "https://doi.org/10.22501/rc.5058205", "https://hal.science/hal-05860223", "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&amp;fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&amp;rows=50&amp;wt=json"], "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."}, {"event_id": "corrected-rc-representation-2026-11-11", "date": "2026-11-11", "action": "Link the corrected full-text Research Catalogue representation and preserve its explicit repository lineage", "responsible_service": "Museum of One Digital Archive Library", "method": "Verified public corrected exposition, active DOI resolution, all source paragraphs, page divisions and references against the unchanged canonical PDF.", "date_kind": "Repository representation correction; not a new canonical Zenodo edition or article publication date", "fields": ["relations", "provenance.repository_copy_review"], "sources": ["https://www.researchcatalogue.net/researches/5058205", "https://www.researchcatalogue.net/view/5058205/5058204", "https://doi.org/10.22501/rc.5058205", "https://doi.org/10.22501/rc.5056088", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json"]}, {"event_id": "publisher-record-alignment-2026-11-11", "date": "2026-11-11", "action": "Verify current publisher access links and scholarly metadata for the editorial research dialogue", "responsible_service": "Museum of One Digital Archive Library", "method": "Fresh public HTTP retrieval; checked live body links, canonical DOI, sole editorial author, contributor role, Museum of One affiliation/publisher, edition statement and representation-specific structured metadata.", "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date", "fields": ["institutional_metadata", "provenance.institutional_metadata_review"], "sources": ["https://www.museumofone.art/when-interpretation-becomes-authority/", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"]}, {"event_id": "upstream-publication-alignment-2026-11-11", "date": "2026-11-11", "action": "Reconcile the existing repository record after publication metadata alignment", "responsible_service": "Museum of One Digital Archive Library", "method": "Compared the new public Zenodo API response with preserved earlier snapshots; verified the unchanged title, creator statement, edition identifiers, publication date and original file manifest; retained independent repository-copy verification.", "date_kind": "Local catalogue metadata review; not a new scholarly edition, publication date, deposit or accession", "fields": ["source_description_html", "source_modified", "related_identifiers", "relations"], "sources": ["https://zenodo.org/api/records/24130993", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-2026-11-11T142748Z.json", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-zenodo-after-kc-2026-11-11T180635Z.json"], "note": "Research subjects and documentary-source institutions remain distinct from Museum of One as author affiliation and scholarly publisher. Local exact-file checks are retained alongside source-declared relations."}, {"event_id": "kcworks-dialogue-copy-verification-2026-11-11", "date": "2026-11-11", "action": "Verify the newly available KCWorks copy of the existing canonical dialogue edition", "responsible_service": "Museum of One Digital Archive Library", "method": "Unauthenticated public API and PDF retrieval; checked every typed relation, sole author and separate contributor roles, author affiliation, publisher, rights, reused DOI and exact file size/MD5/SHA-256.", "date_kind": "Repository access-copy publication and local metadata review; not a new canonical edition", "fields": ["relations", "provenance.repository_copy_review", "field_assertions"], "sources": ["https://works.hcommons.org/records/z0ptj-3rt53", "https://works.hcommons.org/api/records/z0ptj-3rt53", "https://works.hcommons.org/api/records/z0ptj-3rt53/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content", "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-kcworks-copy-review-2026-11-11.json"]}, {"responsible_service": "Museum of One", "method": "Automated file checksum and PDF inspection", "date_kind": "Catalogue description event; not a publication or acquisition date", "event_id": "access-copy-verification-2026-11-11", "date": "2026-11-11", "action": "Digital reading copy verified", "note": "Downloaded access-copy MD5 matched the source checksum; local SHA-256 and PDF file-page count are recorded in the file manifest. This event does not describe transfer of custody.", "sources": ["https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content"]}]</cat:value>
+      <cat:source_url>https://archive.museumofone.art/policies.html</cat:source_url>
+      <cat:note>Catalogue description events; these are not work publication dates or acquisition dates.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="pirr_references" status="institutional_context_relationship">
+      <cat:value>[{"programme_key": "research-critical-language", "programme_title": "Alexander Viktorovich Markov: Critical Language and Lasting Correction", "programme_url": "https://www.museumofone.art/research-critical-language/", "programme_stage": "In development", "registry_url": "research-registry.html#research-critical-language", "identifiers": [{"scheme": "PIRR programme reference", "value": "moo-program-2b3ad664cbd92f69b862db8c", "source_url": "https://www.museumofone.art/research-critical-language/#programme-record"}], "relation": "Ongoing inquiry · Published editorial dialogue", "relation_note": "Published research dialogue within an ongoing inquiry", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/"}]</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>PIRR project IDs and programme references identify research records, not publication versions or independent chapter deposits.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="relationship_assertions" status="typed_evidence_projection">
+      <cat:value>[{"id": "urn:museum-of-one:assertion:6198e20345b8f339e7f4f7a65069d89a4b75645ba38b7582a096a874b6fc83e6", "subject": "https://doi.org/10.5281/zenodo.24130993", "predicate": "https://archive.museumofone.art/metadata/relations.json#authored-by", "object": "https://archive.museumofone.art/entities/dorian-vale.html#entity", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "precision": "page"}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "The PDF and publisher record identify Dorian Vale as the sole editorial author. Selection, arrangement, framing and wording are his responsibility."}, {"id": "urn:museum-of-one:assertion:2646ff42530a1de8fb033d7269d3992373ce7f32f43d1bf8743f3112d649e31f", "subject": "https://doi.org/10.5281/zenodo.24130993", "predicate": "https://archive.museumofone.art/metadata/relations.json#published-by", "object": "https://archive.museumofone.art/entities/museum-of-one.html#entity", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "precision": "page"}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "DataCite, the deposited PDF and the publisher page identify Museum of One as publisher. The publisher page also states Vale’s affiliation; no subject institution is assigned an affiliation role."}, {"id": "urn:museum-of-one:assertion:f3475ff72ee345f1158747987966d0ac0ca55f3e084b1e25ba528bff01384f79", "subject": "https://doi.org/10.5281/zenodo.24130993", "predicate": "https://archive.museumofone.art/metadata/relations.json#has-scholarly-correspondent", "object": "https://archive.museumofone.art/entities/alexander-viktorovich-markov.html#entity", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "source_location": {"kind": "web_page", "url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "precision": "page"}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "Alexander Viktorovich Markov is the scholarly interlocutor and intellectual contributor whose positions are paraphrased in Vale’s editorial account. The original repository metadata retains his contributor type Other. He is not a coauthor or editor of this publication."}, {"id": "urn:museum-of-one:assertion:c60120978893529964735d4f53b88b5badc9df3bf5a77680066b08a472b2d81e", "subject": "https://www.museumofone.art/when-interpretation-becomes-authority/", "predicate": "https://archive.museumofone.art/metadata/relations.json#describes", "object": "https://doi.org/10.5281/zenodo.24130993", "scope": "exact_edition", "status": "source_corroborated_context", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "source_location": {"kind": "metadata_field", "field": "linked_zenodo_dois", "values": ["10.5281/zenodo.24130993"]}, "reviewed": "2026-11-11", "reviewer": null, "unknowns": ["reviewer"], "note": "Exact-edition matching requires the selected DOI in the reviewed page metadata; other matches retain their wider scope."}]</cat:value>
+      <cat:note>Stable, typed assertions retain source scope and explicit unknown review metadata.</cat:note>
+    </cat:assertion>
+    <cat:assertion field="type" status="source_qualified_local_genre">
+      <cat:value>Research dialogue</cat:value>
+      <cat:source_url>https://www.museumofone.art/when-interpretation-becomes-authority/</cat:source_url>
+      <cat:note>The PDF and publisher record identify a research dialogue and editorial account. The repository resource type publication/other is retained separately.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="publisher" status="registry_transcription">
+      <cat:value>Museum of One</cat:value>
+      <cat:source_url>https://api.datacite.org/dois/10.5281/zenodo.24130993</cat:source_url>
+      <cat:note>DataCite DOI metadata names Museum of One as publisher; the PDF and institutional record corroborate it.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="author_affiliation" status="repository_and_registry_corroborated">
+      <cat:value>Museum of One</cat:value>
+      <cat:source_url>https://zenodo.org/api/records/24130993</cat:source_url>
+      <cat:note>Current Zenodo and DataCite metadata explicitly identify Museum of One as Vale’s affiliation, corroborating the publisher page. No affiliation is supplied for Markov, and research subjects or cited institutions are not converted into affiliations.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="license" status="source_qualified_rights_statement">
+      <cat:value>{"label": "In Copyright. © 2026 Dorian Vale · Museum of One. Editorial text by Dorian Vale. Alexander V. Markov’s intellectual contributions are attributed throughout; rights in the original correspondence remain with its respective authors.", "url": "https://rightsstatements.org/vocab/InC/1.0/"}</cat:value>
+      <cat:source_url>https://api.datacite.org/dois/10.5281/zenodo.24130993</cat:source_url>
+      <cat:note>DataCite records In Copyright. The full notice is transcribed from the deposited PDF, page 9, and publisher page. Open access is not an open reuse licence; correspondence rights remain with its respective authors.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="edition_statement" status="source_transcription">
+      <cat:value>Research Dialogue · Version 1.0 · October 2026</cat:value>
+      <cat:source_url>https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content</cat:source_url>
+      <cat:note>PDF title page and running footer. The repository release date remains 2026-11-11; no day within October is invented.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="relations" status="source_qualified_bibliographic_context">
+      <cat:value>[{"identifier": "10.5281/zenodo.23430200", "relation": "cites", "resource_type": "publication-workingpaper", "scheme": "doi", "source_url": "https://zenodo.org/api/records/24130993"}, {"identifier": "https://www.southernsemioticreview.net/protocol-and-the-unstable-sign-a-revision-of-asignifying-semiotics-for-the-algorithmic-age/", "relation": "cites", "resource_type": "publication-article", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993", "note": "Cited in source note 2 of the deposited PDF and linked by the publisher record. Shtayn is a cited author, not a participant in this correspondence."}, {"identifier": "https://www.museumofone.art/research-critical-language/#programme-outputs", "relation": "isReferencedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993"}, {"identifier": "https://hal.science/hal-05860223", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993"}, {"identifier": "https://archive.org/details/when-interpretation-becomes-authority-dialogue-v-1.0", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993", "note": "Same version 1.0 PDF: source filename, 139737-byte length and MD5 f1644531d21747cac4acfca984a3d074 match the deposited file. This identifies an access copy of the same edition, not equivalence of every descriptive metadata field.", "evidence_scope": "exact_edition"}, {"identifier": "https://www.museumofone.art/when-interpretation-becomes-authority/", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993"}, {"identifier": "https://www.museumofone.art/the-dialogues/", "relation": "isReferencedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993"}, {"identifier": "https://archive.museumofone.art/items/24130993.html", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993"}, {"identifier": "https://osf.io/zhnre/files/3zk8h", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993", "evidence_scope": "exact_edition", "note": "Publicly downloaded OSF copy is byte-identical to the existing version 1.0 PDF: 139737 bytes; SHA-256 f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4. OSF file version 1 is a repository copy, not a new scholarly edition. The project DOI identifies the collection, not this individual work.", "verification_source_url": "https://api.osf.io/v2/files/6af46b127d10b80745eb3043/"}, {"identifier": "https://philarchive.org/rec/VALWIB", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993", "note": "Published PhilArchive bibliographic and access record for this work, inspected in the browser after deposit. The canonical source PDF was uploaded; a separately downloaded remote checksum has not been verified. This relationship describes the record and does not assert bitstream identity.", "verification_source_url": "https://philarchive.org/rec/VALWIB"}, {"identifier": "https://www.academia.edu/180717928/When_Interpretation_Becomes_Authority", "relation": "isDescribedBy", "resource_type": "other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993", "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation. The downloadable nine-page PDF is a platform-reencoded representation; the verified canonical original remains the Zenodo and archive PDF.", "verification_source_url": "https://www.academia.edu/180717928/When_Interpretation_Becomes_Authority"}, {"identifier": "10.22501/rc.5058205", "relation": "isOriginalFormOf", "resource_type": "publication-other", "scheme": "doi", "source_url": "https://zenodo.org/api/records/24130993", "note": "The canonical PDF is the original form of the corrected Research Catalogue full-text HTML presentation. All 122 source paragraphs, nine page divisions and 13 references were verified. The corrected exposition explicitly supersedes incomplete RC5056088 without revising the October 2026 version 1.0 article or its canonical Zenodo DOI. No byte-identical RC-hosted PDF is asserted.", "verification_source_url": "https://www.researchcatalogue.net/researches/5058205"}, {"identifier": "https://works.hcommons.org/records/z0ptj-3rt53", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://zenodo.org/api/records/24130993", "evidence_scope": "exact_edition", "verification_source_url": "https://works.hcommons.org/api/records/z0ptj-3rt53", "note": "The public KCWorks record preserves the independently downloaded canonical version 1.0 PDF: 139737 bytes, SHA-256 f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4. It reuses the existing canonical DOI as an external DOI; no new scholarly edition is asserted."}, {"identifier": "https://www.museumofone.art/the-dialogues/", "relation": "isPartOf", "resource_type": "other", "scheme": "url", "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/", "note": "Publisher-supported series relationship. The current repository separately supplies an isReferencedBy relationship to this series page; the two predicates retain their distinct meanings."}, {"identifier": "https://archive.org/download/when-interpretation-becomes-authority-dialogue-v-1.0/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://archive.org/download/when-interpretation-becomes-authority-dialogue-v-1.0/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "evidence_scope": "exact_edition", "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 139737 bytes; SHA-256 f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4."}, {"identifier": "https://works.hcommons.org/api/records/z0ptj-3rt53/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content", "relation": "isIdenticalTo", "resource_type": "publication-other", "scheme": "url", "source_url": "https://works.hcommons.org/api/records/z0ptj-3rt53", "evidence_scope": "exact_edition", "note": "Direct public PDF access for the verified KCWorks copy. The actual remote bytes match the canonical original by size, MD5 and SHA-256.", "verification_source_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/24130993-kcworks-copy-review-2026-11-11.json"}]</cat:value>
+      <cat:source_url>https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json</cat:source_url>
+      <cat:note>Source-derived related identifiers remain distinct from locally verified contextual relationships. Exact-edition identity is asserted only for checksum-matched copies; descriptive repository links do not imply an independently verified remote file checksum or a new scholarly edition.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_datacite_titles" status="registry_transcription">
+      <cat:value>[{"title": "When Interpretation Becomes Authority"}, {"lang": "eng", "title": "A research dialogue between Post-Interpretive Criticism and the Semiotics of Non-intentional Ephemerality", "titleType": "Subtitle"}]</cat:value>
+      <cat:source_url>https://api.datacite.org/dois/10.5281/zenodo.24130993</cat:source_url>
+      <cat:note>Principal title and separate registered Subtitle; they are not concatenated into a new title or treated as a new edition.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="subtitle" status="registry_transcription">
+      <cat:value>A research dialogue between Post-Interpretive Criticism and the Semiotics of Non-intentional Ephemerality</cat:value>
+      <cat:source_url>https://api.datacite.org/dois/10.5281/zenodo.24130993</cat:source_url>
+      <cat:note>DataCite titleType Subtitle; the established principal title remains When Interpretation Becomes Authority.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="source_datacite_rights" status="registry_transcription">
+      <cat:value>[{"rights": "In Copyright", "rightsUri": "https://rightsstatements.org/page/InC/1.0/"}, {"rights": "© 2026 Dorian Vale · Museum of One. Editorial text by Dorian Vale. Alexander V. Markov's intellectual contributions are attributed throughout; rights in the original correspondence remain with its respective authors.", "rightsUri": "http://rightsstatements.org/vocab/InC/1.0/"}]</cat:value>
+      <cat:source_url>https://api.datacite.org/dois/10.5281/zenodo.24130993</cat:source_url>
+      <cat:note>Current registry rights entries retained verbatim. Both express In Copyright; they do not assign an open reuse licence or transfer correspondence rights.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="reading_copy" status="derived_file_inspection">
+      <cat:value>{"id": "24130993", "title": "When Interpretation Becomes Authority", "accession": "MOO-CAT-022", "pdf_url": "../assets/documents/24130993.pdf", "source_url": "https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content", "zenodo_url": "https://zenodo.org/records/24130993", "source_filename": "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf", "checksum": "md5:f1644531d21747cac4acfca984a3d074", "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4", "bytes": 139737, "page_count": 9, "verified_at": "2026-11-11", "checksum_match": true, "rights": {"label": "In Copyright. © 2026 Dorian Vale · Museum of One. Editorial text by Dorian Vale. Alexander V. Markov’s intellectual contributions are attributed throughout; rights in the original correspondence remain with its respective authors.", "url": "https://rightsstatements.org/vocab/InC/1.0/"}, "role": "Local reading copy; original repository file retained unchanged"}</cat:value>
+      <cat:source_url>https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content</cat:source_url>
+      <cat:note>Byte-identical local access copy. Source MD5 was recomputed and matched; SHA-256 and page count were measured from the downloaded PDF. This is not a preservation-deposit claim.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="page_count" status="derived_file_inspection">
+      <cat:value>9</cat:value>
+      <cat:source_url>https://zenodo.org/api/records/24130993/files/When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf/content</cat:source_url>
+      <cat:note>Total PDF file pages measured from the deposited file, including cover and unnumbered pages. Not a claim about printed pagination.</cat:note>
+      <cat:reviewed>2026-11-11</cat:reviewed>
+    </cat:assertion>
+    <cat:assertion field="osf_copy" status="derived_file_inspection">
+      <cat:value>{"archive_id": "24130993", "edition_doi": "10.5281/zenodo.24130993", "osf_file_id": "6af46b127d10b80745eb3043", "osf_guid": "3zk8h", "osf_url": "https://osf.io/zhnre/files/3zk8h", "osf_download_url": "https://osf.io/download/3zk8h/", "osf_version": 1, "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4", "bytes": 139737, "verified_at": "2026-11-11T13:29:44.593142+00:00", "public_project": "zhnre"}</cat:value>
+      <cat:source_url>https://api.osf.io/v2/files/6af46b127d10b80745eb3043/</cat:source_url>
+      <cat:note>Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant.</cat:note>
+      <cat:reviewed>2026-11-11T13:29:44.593142+00:00</cat:reviewed>
+    </cat:assertion>
+  </cat:assertions>
+</cat:record>

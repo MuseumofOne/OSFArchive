@@ -1,0 +1,4362 @@
+{
+  "website_capture_count": 133,
+  "deposited_edition_count": 22,
+  "collections": {
+    "Books & volumes": 6,
+    "Essays & research": 48,
+    "Theory & treatises": 20,
+    "Methodology": 26
+  },
+  "reference_count": 33,
+  "records": [
+    {
+      "id": "web-6b031691ba83ce00017364cb",
+      "title": "Historical Explanation and Chinese Art Historiography",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-22T16:22:37.000+00:00",
+      "summary": "A Museum of One research programme on Chinese contemporary art historiography, taking up Lü Peng’s proposal to test questions from Post-Interpretive Criticism through specific works and historical cases.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2026-11-22T16:22:37.000+00:00",
+      "current_source_publication_date": "2026-11-22T16:22:37.000+00:00",
+      "source_modified": "2026-11-27T16:00:46.000+00:00",
+      "first_captured_at": "2026-11-22T16:23:19Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-chinese-art-historiography/",
+      "capture_path": "website/web-6b031691ba83ce00017364cb.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6b031692ba83ce00017364d5",
+      "title": "What Art Reveals, What History Explains: Dorian Vale and Lü Peng on Interpretation and Chinese Art Historiography",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-11-22T16:22:36.000+00:00",
+      "summary": "Lü Peng and Dorian Vale discuss Post-Interpretive Criticism, Chinese art historiography, and how historical evidence and artworks shape interpretation.",
+      "subjects": [
+        "Chinese art historiography",
+        "Post-Interpretive Criticism",
+        "Research dialogue"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Chinese art historiography",
+        "Post-Interpretive Criticism",
+        "Research dialogue"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": [
+        "en",
+        "zh-Hans"
+      ],
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T10:06:48Z",
+      "source_publication_date": "2026-11-22T16:22:36.000+00:00",
+      "current_source_publication_date": "2026-11-22T16:22:36.000+00:00",
+      "source_modified": "2026-11-28T10:06:09.000+00:00",
+      "first_captured_at": "2026-11-22T16:23:19Z",
+      "selected_captured_at": "2026-11-28T10:06:48Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/lu-peng/",
+      "capture_path": "website/web-6b031692ba83ce00017364d5.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6afaed328493d20001439064",
+      "title": "Post-Interpretive Aesthetics",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-16T11:47:07.000+00:00",
+      "summary": "Museum of One’s interdisciplinary inquiry into the experience of art and the authority of accounts about it, with a worked example from Korean art history.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T20:38:43Z",
+      "source_publication_date": "2026-11-16T11:47:07.000+00:00",
+      "current_source_publication_date": "2026-11-16T11:47:07.000+00:00",
+      "source_modified": "2026-11-20T20:37:32.000+00:00",
+      "first_captured_at": "2026-11-16T12:01:49Z",
+      "selected_captured_at": "2026-11-20T20:38:43Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-aesthetics/",
+      "capture_path": "website/web-6afaed328493d20001439064.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6af43ce93196ad00010bd7f5",
+      "title": "When Interpretation Becomes Authority",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-11-11T10:05:12.000+00:00",
+      "summary": "Dorian Vale’s editorial research dialogue with Alexander V. Markov on interpretive authority, semantic protocol, correction, and institutional responsibility. Version 1.0, October 2026 edition, published by Museum of One.",
+      "subjects": [
+        "The Dialogues"
+      ],
+      "source_subjects": [
+        "The Dialogues"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-23T13:46:40Z",
+      "source_publication_date": "2026-11-11T10:05:12.000+00:00",
+      "current_source_publication_date": "2026-11-11T10:05:12.000+00:00",
+      "source_modified": "2026-11-23T13:45:06.000+00:00",
+      "first_captured_at": "2026-11-11T10:05:42Z",
+      "selected_captured_at": "2026-11-23T13:46:40Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/when-interpretation-becomes-authority/",
+      "capture_path": "website/web-6af43ce93196ad00010bd7f5.html",
+      "edition_path": "items/24130993.html"
+    },
+    {
+      "id": "web-6af28362df1a1a0001408250",
+      "title": "Titles, Dates, and Reconstructed Works: Four Documentary Histories of Korean Experimental Art",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-11-10T02:44:38.000+00:00",
+      "summary": "Four case studies in Korean art history trace how titles, dates and later reconstructions shape artwork identity in the records for Kim Yong-Ik, Park Suk-won, Lee Kang-so and Kim Kulim.",
+      "subjects": [
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Art Historiography",
+        "Relational Archival Investigation",
+        "한국미술사"
+      ],
+      "source_subjects": [
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Art Historiography",
+        "Relational Archival Investigation",
+        "한국미술사"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-11-10T02:44:38.000+00:00",
+      "current_source_publication_date": "2026-11-10T02:44:38.000+00:00",
+      "source_modified": "2026-11-28T11:27:11.000+00:00",
+      "first_captured_at": "2026-11-10T02:45:10Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/titles-dates-and-reconstructed-works/",
+      "capture_path": "website/web-6af28362df1a1a0001408250.html",
+      "edition_path": "items/24095953.html"
+    },
+    {
+      "id": "web-6af23f59df1a1a00014081fc",
+      "title": "When Documentation Becomes the Work: Photographs, Reperformance, and the Archival Lives of Korean Experimental Art",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-11-09T23:38:16.000+00:00",
+      "summary": "Version 2.0 of a Korean art history working paper on photographs, archives and reperformance in Rim Dong Sik, Kim Kulim and Sung Neung Kyung. The revision adds institutional records and Korean conservation scholarship.",
+      "subjects": [
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Art Historiography",
+        "Relational Archival Investigation",
+        "한국미술사"
+      ],
+      "source_subjects": [
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Art Historiography",
+        "Relational Archival Investigation",
+        "한국미술사"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-11-09T23:38:16.000+00:00",
+      "current_source_publication_date": "2026-11-09T23:38:16.000+00:00",
+      "source_modified": "2026-11-28T11:27:12.000+00:00",
+      "first_captured_at": "2026-11-09T23:38:45Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/when-documentation-becomes-the-work/",
+      "capture_path": "website/web-6af23f59df1a1a00014081fc.html",
+      "edition_path": "items/24095308.html"
+    },
+    {
+      "id": "web-6af22826df1a1a0001408187",
+      "title": "Research Infrastructure",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-09T20:08:17.000+00:00",
+      "summary": "Registry, preservation, attribution and administrative documentation supporting Museum of One’s research programmes and public records.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-23T18:55:11Z",
+      "source_publication_date": "2026-11-09T20:08:17.000+00:00",
+      "current_source_publication_date": "2026-11-09T20:08:17.000+00:00",
+      "source_modified": "2026-11-23T18:54:34.000+00:00",
+      "first_captured_at": "2026-11-09T20:08:45Z",
+      "selected_captured_at": "2026-11-23T18:55:11Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-infrastructure/",
+      "capture_path": "website/web-6af22826df1a1a0001408187.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6af227f3df1a1a000140816b",
+      "title": "Relational Archival Investigation",
+      "aliases": [
+        "RAI",
+        "Relational Archival Investigation"
+      ],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-11-09T20:07:27.000+00:00",
+      "summary": "A source-led protocol for discovering and testing historical problems through relations among documentary assertions.",
+      "subjects": [
+        "Relational Archival Investigation",
+        "Art Archives",
+        "Research Methodology",
+        "Korean Art History"
+      ],
+      "source_subjects": [
+        "Relational Archival Investigation",
+        "Art Archives",
+        "Research Methodology",
+        "Korean Art History"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-15T11:07:44Z",
+      "source_publication_date": "2026-11-09T20:07:27.000+00:00",
+      "current_source_publication_date": "2026-11-09T20:07:27.000+00:00",
+      "source_modified": "2026-11-15T10:41:52.000+00:00",
+      "first_captured_at": "2026-11-09T20:08:45Z",
+      "selected_captured_at": "2026-11-15T11:07:44Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/relational-archival-investigation/",
+      "capture_path": "website/web-6af227f3df1a1a000140816b.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6af22756df1a1a0001408132",
+      "title": "Extended Case Studies and Methodological Demonstrations: Supplement 2 to Relational Archival Investigation",
+      "aliases": [
+        "RAI Supplement 2"
+      ],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-11-09T20:05:43.000+00:00",
+      "summary": "Four studies of Kim Yong-Ik, Rim Dong Sik, Sung Neung Kyung and Kim Youngjin distinguish the work from the histories of its title, photographs, performance and display.",
+      "subjects": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Performance Documentation",
+        "Documentary Photography",
+        "Video Installation",
+        "Art Archives",
+        "한국미술사",
+        "Methodology"
+      ],
+      "source_subjects": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Performance Documentation",
+        "Documentary Photography",
+        "Video Installation",
+        "Art Archives",
+        "한국미술사",
+        "Methodology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-11-09T20:05:43.000+00:00",
+      "current_source_publication_date": "2026-11-09T20:05:43.000+00:00",
+      "source_modified": "2026-11-28T11:27:14.000+00:00",
+      "first_captured_at": "2026-11-09T20:06:49Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/rai-extended-case-studies/",
+      "capture_path": "website/web-6af22756df1a1a0001408132.html",
+      "edition_path": "items/24088573.html"
+    },
+    {
+      "id": "web-6af2268cdf1a1a0001408109",
+      "title": "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation",
+      "aliases": [
+        "RAI Supplement 1"
+      ],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-11-09T20:04:03.000+00:00",
+      "summary": "The documentary record supporting RAI: seven MMCA acquisition entries compared with collection records, with SeMA sources, artist testimony, institutional identifiers and the limits of each comparison.",
+      "subjects": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Documentary Evidence",
+        "Museum Collection Records",
+        "Source Criticism",
+        "한국미술사",
+        "Methodology"
+      ],
+      "source_subjects": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Documentary Evidence",
+        "Museum Collection Records",
+        "Source Criticism",
+        "한국미술사",
+        "Methodology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-11-09T20:04:03.000+00:00",
+      "current_source_publication_date": "2026-11-09T20:04:03.000+00:00",
+      "source_modified": "2026-11-28T11:27:13.000+00:00",
+      "first_captured_at": "2026-11-09T20:04:41Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/rai-documentary-supplement/",
+      "capture_path": "website/web-6af2268cdf1a1a0001408109.html",
+      "edition_path": "items/24088574.html"
+    },
+    {
+      "id": "web-6af225afdf1a1a00014080cd",
+      "title": "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art",
+      "aliases": [
+        "RAI",
+        "RAI working paper"
+      ],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-11-09T20:00:44.000+00:00",
+      "summary": "A documentary study of Korean experimental art: how collection records, artist testimony and archives support claims about artwork identity, chronology, naming, performance and display. Main paper with two separately citable supplements.",
+      "subjects": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Art Historiography",
+        "Source Criticism",
+        "Post-Interpretive Criticism",
+        "한국미술사",
+        "Methodology"
+      ],
+      "source_subjects": [
+        "Relational Archival Investigation",
+        "Korean Art History",
+        "Korean Experimental Art",
+        "Art Archives",
+        "Art Historiography",
+        "Source Criticism",
+        "Post-Interpretive Criticism",
+        "한국미술사",
+        "Methodology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-11-09T20:00:44.000+00:00",
+      "current_source_publication_date": "2026-11-09T20:00:44.000+00:00",
+      "source_modified": "2026-11-28T11:27:13.000+00:00",
+      "first_captured_at": "2026-11-09T20:01:15Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/rai-identity-chronology-korean-experimental-art/",
+      "capture_path": "website/web-6af225afdf1a1a00014080cd.html",
+      "edition_path": "items/24088563.html"
+    },
+    {
+      "id": "web-6af22581df1a1a00014080c5",
+      "title": "Cultural Memory & Translation",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-09T19:56:57.000+00:00",
+      "summary": "Witnessing, cultural memory, Sudanese art and translation: programmes and published work across material, linguistic and historical settings.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-11-09T19:56:57.000+00:00",
+      "current_source_publication_date": "2026-11-09T19:56:57.000+00:00",
+      "source_modified": "2026-11-09T19:56:57.000+00:00",
+      "first_captured_at": "2026-11-09T19:58:29Z",
+      "selected_captured_at": "2026-11-09T19:58:29Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-cultural-memory-translation/",
+      "capture_path": "website/web-6af22581df1a1a00014080c5.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6af2256adf1a1a00014080bd",
+      "title": "Methods & Research Instruments",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-11-09T19:56:34.000+00:00",
+      "summary": "Research methods and instruments for art, archives and aesthetic encounters, including Relational Archival Investigation and its published evidence.",
+      "subjects": [
+        "Research methodology",
+        "Diagnostic instruments"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Research methodology",
+        "Diagnostic instruments"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2026-11-09T19:56:34.000+00:00",
+      "current_source_publication_date": "2026-11-09T19:56:34.000+00:00",
+      "source_modified": "2026-11-27T16:00:46.000+00:00",
+      "first_captured_at": "2026-11-09T19:58:29Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-methods-instruments/",
+      "capture_path": "website/web-6af2256adf1a1a00014080bd.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6af22545df1a1a00014080b4",
+      "title": "Institutional & Archival Investigations",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-09T19:56:11.000+00:00",
+      "summary": "Archival and institutional investigations in art history: source records, documentary comparisons, published studies and the limits of the evidence.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-11-09T19:56:11.000+00:00",
+      "current_source_publication_date": "2026-11-09T19:56:11.000+00:00",
+      "source_modified": "2026-11-11T09:46:12.000+00:00",
+      "first_captured_at": "2026-11-09T19:58:29Z",
+      "selected_captured_at": "2026-11-11T09:46:41Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/institutional-archival-investigations/",
+      "capture_path": "website/web-6af22545df1a1a00014080b4.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6af22507df1a1a00014080ab",
+      "title": "Aesthetics & Critical Inquiry",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-09T19:55:24.000+00:00",
+      "summary": "Aesthetics, interpretation and critical language: research programmes, philosophical inquiry and published work at Museum of One.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-11-09T19:55:24.000+00:00",
+      "current_source_publication_date": "2026-11-09T19:55:24.000+00:00",
+      "source_modified": "2026-11-09T19:55:24.000+00:00",
+      "first_captured_at": "2026-11-09T19:55:57Z",
+      "selected_captured_at": "2026-11-09T19:55:57Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-aesthetics-critical-inquiry/",
+      "capture_path": "website/web-6af22507df1a1a00014080ab.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ae89af32a7c920001c58238",
+      "title": "Sudanese Art and Aesthetics",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-11-02T14:21:43.000+00:00",
+      "summary": "Continuing research into Sudanese art and aesthetics, with studies of artistic practice, cultural memory and the ethics of criticism.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-11-02T14:21:43.000+00:00",
+      "current_source_publication_date": "2026-11-02T14:21:43.000+00:00",
+      "source_modified": "2026-11-20T08:52:14.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/sudanese-art-and-aesthetics/",
+      "capture_path": "website/web-6ae89af32a7c920001c58238.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6addcbbeb05c460001cede71",
+      "title": "Oindrilla Maity Surai: Curatorial Context and Interpretation",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-25T09:30:30.000+00:00",
+      "summary": "How can curatorial context make a work accessible without prescribing the account a viewer gives of it?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-10-25T09:30:30.000+00:00",
+      "current_source_publication_date": "2026-10-25T09:30:30.000+00:00",
+      "source_modified": "2026-10-25T10:07:14.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/oindrilla-maity-surai/",
+      "capture_path": "website/web-6addcbbeb05c460001cede71.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ad803357aacfd0001a0f651",
+      "title": "Post-Interpretive Curatorial/Museum Research",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-21T00:15:58.000+00:00",
+      "summary": "A research programme on works, artifacts, evidence and curatorial answerability: questions, methods, a staged validation plan and current Observatory software outputs across varied museum inquiries.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-21T00:15:58.000+00:00",
+      "current_source_publication_date": "2026-10-21T00:15:58.000+00:00",
+      "source_modified": "2026-11-20T08:52:10.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-curatorial-museum-research/",
+      "capture_path": "website/web-6ad803357aacfd0001a0f651.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ad8016f7aacfd0001a0f632",
+      "title": "Post-Interpretive Curatorial/Museum Research — Observatory",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-10-21T00:15:48.000+00:00",
+      "summary": "A local research workbench for artworks, artifacts, evidence and curatorial decisions. Explore eight research tools, a constructed worked study, a visual tour and practical guidance for varied museum inquiries.",
+      "subjects": [
+        "Curatorial research",
+        "Museum studies",
+        "Post-Interpretive Criticism"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Curatorial research",
+        "Museum studies",
+        "Post-Interpretive Criticism"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-10-21T00:15:48.000+00:00",
+      "current_source_publication_date": "2026-10-21T00:15:48.000+00:00",
+      "source_modified": "2026-10-22T21:30:50.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-curatorial-museum-research/",
+      "capture_path": "website/web-6ad8016f7aacfd0001a0f632.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ad7ef6a7aacfd0001a0f5e9",
+      "title": "Encounter Differential",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-20T22:47:24.000+00:00",
+      "summary": "A research programme on curatorial conditions, recorded interaction and first accounts: questions, methodology, a staged validation plan and current Encounter Differential outputs.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-20T22:47:24.000+00:00",
+      "current_source_publication_date": "2026-10-20T22:47:24.000+00:00",
+      "source_modified": "2026-11-20T08:52:11.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-encounter-differential/",
+      "capture_path": "website/web-6ad7ef6a7aacfd0001a0f5e9.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ad3077caaa8ef0001eb4da4",
+      "title": "Museum of One Research Working Papers",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-17T05:28:35.000+00:00",
+      "summary": "Numbered research working papers by Dorian Vale, published by Museum of One. Full abstracts, PDFs, DOIs, versions and citations for studies contributing to Post-Interpretive Criticism.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:00:14Z",
+      "source_publication_date": "2026-10-17T05:28:35.000+00:00",
+      "current_source_publication_date": "2026-10-17T05:28:35.000+00:00",
+      "source_modified": "2026-11-27T15:59:41.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:00:14Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-working-papers/",
+      "capture_path": "website/web-6ad3077caaa8ef0001eb4da4.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ad30759aaa8ef0001eb4d97",
+      "title": "After the Interpretation Changes: Correction, Completion, and the Circulation of Museum Titles",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-10-17T05:28:12.000+00:00",
+      "summary": "A documentary study distinguishing correction, completion and circulation in museum titles, developed through scholarly correspondence and critical response from Alexander Viktorovich Markov.",
+      "subjects": [
+        "Museum cataloguing",
+        "Critical language",
+        "Documentary evidence",
+        "Title correction"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Museum cataloguing",
+        "Critical language",
+        "Documentary evidence",
+        "Title correction"
+      ],
+      "subject_basis": "Linked deposited edition catalogue subjects",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-10-17T05:28:12.000+00:00",
+      "current_source_publication_date": "2026-10-17T05:28:12.000+00:00",
+      "source_modified": "2026-11-28T11:27:15.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
+      "capture_path": "website/web-6ad30759aaa8ef0001eb4d97.html",
+      "edition_path": "items/23430200.html"
+    },
+    {
+      "id": "web-6ad30716aaa8ef0001eb4d88",
+      "title": "Answerability: Exhibition, Documentation, and Historical Evidence in Postwar Japanese Art",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-10-17T05:27:38.000+00:00",
+      "summary": "A source-critical study of exhibition, documentation and historical evidence in postwar Japanese art, engaging Reiko Tomii’s scholarship.",
+      "subjects": [
+        "Postwar Japanese art",
+        "Historical evidence",
+        "Exhibition histories",
+        "Documentation"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Postwar Japanese art",
+        "Historical evidence",
+        "Exhibition histories",
+        "Documentation"
+      ],
+      "subject_basis": "Linked deposited edition catalogue subjects",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:27:51Z",
+      "source_publication_date": "2026-10-17T05:27:38.000+00:00",
+      "current_source_publication_date": "2026-10-17T05:27:38.000+00:00",
+      "source_modified": "2026-11-28T11:27:15.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-28T11:27:51Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/answerability/",
+      "capture_path": "website/web-6ad30716aaa8ef0001eb4d88.html",
+      "edition_path": "items/23428974.html"
+    },
+    {
+      "id": "web-6acf483539586a000105aa43",
+      "title": "Paul Gladston: Witnessing, Chinese Aesthetics, and Curatorial Afterlives",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T09:30:46.000+00:00",
+      "summary": "A developing dialogue between Paul Gladston and Dorian Vale on witnessing, Chinese aesthetics, critical polylogue, and curatorial afterlives.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2026-10-14T09:30:46.000+00:00",
+      "current_source_publication_date": "2026-10-14T09:30:46.000+00:00",
+      "source_modified": "2026-11-27T16:00:44.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/paul-gladston/",
+      "capture_path": "website/web-6acf483539586a000105aa43.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a965",
+      "title": "Aesthetics, Experience, and Art-Historical Mediation",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "How can criticism remain accountable to aesthetic experience and the history that makes a work intelligible?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-25T18:46:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-25T18:45:35.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-25T18:46:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-aesthetics-experience/",
+      "capture_path": "website/web-6acec48a39586a000105a965.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a966",
+      "title": "Phenomenological Methods and Diagnostic Reading",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "How can observation, inference, and critical decisions be made available for comparison and revision?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-25T18:46:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-25T18:45:54.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-25T18:46:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-methods/",
+      "capture_path": "website/web-6acec48a39586a000105a966.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a967",
+      "title": "Alexander Viktorovich Markov: Critical Language and Lasting Correction",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "What makes a correction to an interpretation remain effective over time?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:09.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-critical-language/",
+      "capture_path": "website/web-6acec48a39586a000105a967.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a968",
+      "title": "Reiko Tomii: Operation and Historical Answerability",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "How should an art-historical account change when evidence of artistic labour, organization, and access changes its grounds?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-27T16:00:42.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/reiko-tomii/",
+      "capture_path": "website/web-6acec48a39586a000105a968.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a969",
+      "title": "Threads of Sand: Arabic Translation",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "How can a critical study of Sudanese art address war, displacement and cultural memory through the ethics of witnessing?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-25T18:46:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-25T18:46:00.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-25T18:46:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/arabic-translation-threads-of-sand/",
+      "capture_path": "website/web-6acec48a39586a000105a969.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a96a",
+      "title": "Witness, Material Presence, and Cultural Memory",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "What can a critical account responsibly say about material presence, cultural memory, and the experience of a work?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-25T18:46:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-25T18:45:52.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-25T18:46:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-witness-material-memory/",
+      "capture_path": "website/web-6acec48a39586a000105a96a.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a96b",
+      "title": "Intellectual History and Conceptual Development",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "How do the distinctions and vocabulary of Post-Interpretive Criticism develop through its published corpus?",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-25T18:46:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-25T18:45:18.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-25T18:46:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-intellectual-history/",
+      "capture_path": "website/web-6acec48a39586a000105a96b.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a96c",
+      "title": "Research Programmes",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "Explore related programmes by research area. Each programme follows a sustained question and links to its publicly available work.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-27T16:00:43.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-programmes/",
+      "capture_path": "website/web-6acec48a39586a000105a96c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a96d",
+      "title": "Research Record 2026",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "This record brings together selected publications, public exchanges and research developments from Museum of One in 2026. Individual entries identify their own publication dates, editions and programme stages. Follow the linked publication records for the corresponding texts and evidence.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:13.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-record-2026/",
+      "capture_path": "website/web-6acec48a39586a000105a96d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a96e",
+      "title": "The Foundational Essays",
+      "aliases": [],
+      "collection": "Books & volumes",
+      "role": "Website version",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "Doctrines, theories, and applications establishing the early framework. The volume develops presence, absence, aesthetic displacement, and the ethics of critical language.",
+      "subjects": [
+        "Post-Interpretive Criticism",
+        "Aesthetics",
+        "Art criticism",
+        "Foundational writings"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Post-Interpretive Criticism",
+        "Aesthetics",
+        "Art criticism",
+        "Foundational writings"
+      ],
+      "subject_basis": "Linked deposited edition catalogue subjects",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:06.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publication-foundational-essays/",
+      "capture_path": "website/web-6acec48a39586a000105a96e.html",
+      "edition_path": "items/19864099.html"
+    },
+    {
+      "id": "web-6acec48a39586a000105a96f",
+      "title": "Essays from the Field",
+      "aliases": [],
+      "collection": "Books & volumes",
+      "role": "Website version",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "Field and educational essays extending the practice of witnessing, restraint, and moral proximity through critical and pedagogical writing.",
+      "subjects": [
+        "Post-Interpretive Criticism",
+        "Art criticism",
+        "Witnessing",
+        "Pedagogy"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Post-Interpretive Criticism",
+        "Art criticism",
+        "Witnessing",
+        "Pedagogy"
+      ],
+      "subject_basis": "Linked deposited edition catalogue subjects",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:06.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publication-essays-from-field/",
+      "capture_path": "website/web-6acec48a39586a000105a96f.html",
+      "edition_path": "items/19864115.html"
+    },
+    {
+      "id": "web-6acec48a39586a000105a970",
+      "title": "Canon of Witnesses",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "Collected encounters with artists whose practices bring absence, repetition, ritual, and residue into the responsibilities of critical witness.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:06.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publication-canon-of-witnesses/",
+      "capture_path": "website/web-6acec48a39586a000105a970.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acec48a39586a000105a971",
+      "title": "Threads of Sand, Scar & Scripture",
+      "aliases": [],
+      "collection": "Books & volumes",
+      "role": "Website version",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "A study of Sudanese art under conditions of war, displacement, and historical fragmentation, examining the critic's position and the ethics of witnessing.",
+      "subjects": [
+        "Sudanese art",
+        "Displacement",
+        "Ethics of witnessing",
+        "Post-Interpretive Criticism"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Sudanese art",
+        "Displacement",
+        "Ethics of witnessing",
+        "Post-Interpretive Criticism"
+      ],
+      "subject_basis": "Linked deposited edition catalogue subjects",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:07.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publication-threads-of-sand/",
+      "capture_path": "website/web-6acec48a39586a000105a971.html",
+      "edition_path": "items/23395654.html"
+    },
+    {
+      "id": "web-6acec48a39586a000105a972",
+      "title": "The Moral Evidence of Space",
+      "aliases": [],
+      "collection": "Books & volumes",
+      "role": "Website version",
+      "date": "2026-10-14T00:00:00.000+00:00",
+      "summary": "A study of architecture, power, and ethical witnessing, examining how built environments shape bodily experience, perception, and dignity.",
+      "subjects": [
+        "Architecture",
+        "Spatial experience",
+        "Power and institutions",
+        "Ethics of witnessing"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Architecture",
+        "Spatial experience",
+        "Power and institutions",
+        "Ethics of witnessing"
+      ],
+      "subject_basis": "Linked deposited edition catalogue subjects",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "current_source_publication_date": "2026-10-14T00:00:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:07.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+      "capture_path": "website/web-6acec48a39586a000105a972.html",
+      "edition_path": "items/20383926.html"
+    },
+    {
+      "id": "web-6acbe8dde5d1f100010ad136",
+      "title": "Research Discovery and Archive Sources",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-10-11T19:52:11.000+00:00",
+      "summary": "Discovery results, individual work records and library access links answer different questions.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-10-11T19:52:11.000+00:00",
+      "current_source_publication_date": "2026-10-11T19:52:11.000+00:00",
+      "source_modified": "2026-11-27T16:03:35.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/research-discovery-and-archive-sources/",
+      "capture_path": "website/web-6acbe8dde5d1f100010ad136.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acbe8a3e5d1f100010ad12d",
+      "title": "Post-Interpretive Criticism: Volume II - Essays from the Field",
+      "aliases": [],
+      "collection": "Books & volumes",
+      "role": "Website description",
+      "date": "2026-10-11T19:51:29.000+00:00",
+      "summary": "The second volume brings together essays from the field and educational texts extending Post-Interpretive Criticism. It develops the practice of witnessing, restraint and moral proximity through critical and pedagogical writing.",
+      "subjects": [
+        "Art criticism",
+        "Post-Interpretive Criticism"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Art criticism",
+        "Post-Interpretive Criticism"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:00:14Z",
+      "source_publication_date": "2026-10-11T19:51:29.000+00:00",
+      "current_source_publication_date": "2026-10-11T19:51:29.000+00:00",
+      "source_modified": "2026-11-27T15:59:51.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:00:14Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-criticism-volume-ii-essays-from-the-field/",
+      "capture_path": "website/web-6acbe8a3e5d1f100010ad12d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6acbe857e5d1f100010ad121",
+      "title": "Post-Interpretive Criticism: Volume I - The Foundational Essays",
+      "aliases": [],
+      "collection": "Books & volumes",
+      "role": "Website description",
+      "date": "2026-10-11T19:50:35.000+00:00",
+      "summary": "The first volume collects the doctrines, theories and applications of Post-Interpretive Criticism. Its contents include Stillmark Theory, Absential Aesthetics, Hauntmark Theory, aesthetic displacement and the ethics of critical language.",
+      "subjects": [
+        "Aesthetics",
+        "Post-Interpretive Criticism"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Aesthetics",
+        "Post-Interpretive Criticism"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:00:14Z",
+      "source_publication_date": "2026-10-11T19:50:35.000+00:00",
+      "current_source_publication_date": "2026-10-11T19:50:35.000+00:00",
+      "source_modified": "2026-11-27T15:59:50.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:00:14Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-criticism-volume-i-foundational-essays/",
+      "capture_path": "website/web-6acbe857e5d1f100010ad121.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6ab273df9e4dcb0001d23856",
+      "title": "On Post-Interpretive Criticism: A Dialogue between Dorian Vale and Tomoki Akimaru",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-09-22T12:47:19.000+00:00",
+      "summary": "Published English and Japanese dialogue between Dorian Vale and Tomoki Akimaru, preserved by Museum of One.",
+      "subjects": [
+        "Post-Interpretive Criticism",
+        "Research dialogue"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Post-Interpretive Criticism",
+        "Research dialogue"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": [
+        "en",
+        "ja"
+      ],
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-09-22T12:47:19.000+00:00",
+      "current_source_publication_date": "2026-09-22T12:47:19.000+00:00",
+      "source_modified": "2026-11-27T16:03:18.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/tomoki-akimaru/",
+      "capture_path": "website/web-6ab273df9e4dcb0001d23856.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6aad5254ee54740001bdd124",
+      "title": "External Records",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-09-18T15:12:11.000+00:00",
+      "summary": "Published dialogues, critical responses, bibliography entries and independently published work connected to Museum of One, with original sources.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-23T15:05:50Z",
+      "source_publication_date": "2026-09-18T15:12:11.000+00:00",
+      "current_source_publication_date": "2026-09-18T15:12:11.000+00:00",
+      "source_modified": "2026-11-23T15:05:17.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-23T15:05:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/external-records/",
+      "capture_path": "website/web-6aad5254ee54740001bdd124.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6aad41d7ee54740001bdd0e5",
+      "title": "The Conversation: Dong-Yeon Koh × Dorian Vale",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-09-18T13:51:31.000+00:00",
+      "summary": "An ongoing exchange originally hosted by Dong-Yeon Koh, with direct links to her published conversation and its responses.",
+      "subjects": [
+        "Korean art history",
+        "Research dialogue"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Korean art history",
+        "Research dialogue"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": [
+        "en",
+        "ko"
+      ],
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-09-18T13:51:31.000+00:00",
+      "current_source_publication_date": "2026-09-18T13:51:31.000+00:00",
+      "source_modified": "2026-11-27T16:03:16.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/dong-yeon-koh/",
+      "capture_path": "website/web-6aad41d7ee54740001bdd0e5.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6aad4063ee54740001bdd0d9",
+      "title": "The Dialogues",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-09-18T13:45:26.000+00:00",
+      "summary": "Exchanges bringing Dorian Vale into conversation with thinkers and practitioners across art, philosophy, architecture, aesthetics, criticism, and cultural practice. Some unfold over time; others remain singular encounters.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-23T12:10:38Z",
+      "source_publication_date": "2026-09-18T13:45:26.000+00:00",
+      "current_source_publication_date": "2026-09-18T13:45:26.000+00:00",
+      "source_modified": "2026-11-22T22:09:46.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-23T12:10:38Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-dialogues/",
+      "capture_path": "website/web-6aad4063ee54740001bdd0d9.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6a689b8593db910001be526b",
+      "title": "Art That Falls Apart: Material Fatigue as Moral Statement",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-07-29T08:06:52.000+00:00",
+      "summary": "To enter a museum is to step into a beautifully choreographed lie. The institution whispers the vulgar language of permanence; archival glue, climate control, the suffocating tyranny of fixed humidity. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T19:46:55Z",
+      "source_publication_date": "2026-07-29T08:06:52.000+00:00",
+      "current_source_publication_date": "2026-07-29T08:06:52.000+00:00",
+      "source_modified": "2026-11-20T19:46:14.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T19:46:55Z",
+      "edition_relationship": "version_family",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+      "capture_path": "website/web-6a689b8593db910001be526b.html",
+      "edition_path": "items/21715085.html"
+    },
+    {
+      "id": "web-6a4bddc429df710001929452",
+      "title": "Hassan Sharif’s Objects: The Ascetic of the Everyday",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-07-06T17:10:08.000+00:00",
+      "summary": "In the furnace of the Gulf's transformation, Hassan Sharif chose to count instead of conquer. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-07-06T17:10:08.000+00:00",
+      "current_source_publication_date": "2026-07-06T17:10:08.000+00:00",
+      "source_modified": "2026-11-27T16:02:40.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": "version_family",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/hassan-sharifs-objects-the-ascetic-of-the-everyday/",
+      "capture_path": "website/web-6a4bddc429df710001929452.html",
+      "edition_path": "items/21241866.html"
+    },
+    {
+      "id": "web-6a269c13e20c8d000115db25",
+      "title": "El Anatsui’s Man’s Cloth Series: Redemption of Waste as Modern Eucharist",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-06-08T11:42:36.000+00:00",
+      "summary": "El Anatsui redeems the discarded as priests redeem the fallen: by touch, by patience, by teaching the stain how to shine. His Man's Cloth Series, which took form around 1999, turns refuse into radiance.",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-06-08T11:42:36.000+00:00",
+      "current_source_publication_date": "2026-06-08T11:42:36.000+00:00",
+      "source_modified": "2026-11-27T16:02:39.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": "version_family",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/el-anatsuis-mans-cloth-series-redemption-of-waste-as-modern-eucharist/",
+      "capture_path": "website/web-6a269c13e20c8d000115db25.html",
+      "edition_path": "items/20593003.html"
+    },
+    {
+      "id": "web-69ff23f14e93af0001ced48d",
+      "title": "Diagnostics Without Possession: An Operational Manual for Post-Interpretive Criticism (Operational reference for inter-rater reliability)",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-05-09T18:39:02.000+00:00",
+      "summary": "A coding reference for the ten Post-Interpretive Criticism indices, covering coding units, exclusion rules, composite reporting and inter-rater reliability procedures. Includes contextual limits and provisional reliability targets.",
+      "subjects": [
+        "Phenomenology"
+      ],
+      "source_subjects": [
+        "Phenomenology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-05-09T18:39:02.000+00:00",
+      "current_source_publication_date": "2026-05-09T18:39:02.000+00:00",
+      "source_modified": "2026-11-27T16:02:37.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": "version_family",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/diagnostics-without-possession-an-operational-manual-for-post-interpretive-criticism-operational-reference-for-inter-rater-reliability/",
+      "capture_path": "website/web-69ff23f14e93af0001ced48d.html",
+      "edition_path": "items/20100136.html"
+    },
+    {
+      "id": "web-69f4f94c5be8990001442bc4",
+      "title": "The Curator's Shadow: The Unspoken Authorship Behind Neutrality.",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website version",
+      "date": "2026-05-01T19:13:04.000+00:00",
+      "summary": "The Curator’s Shadow: The Unspoken Authorship Behind Neutrality examines the persistent fiction of curatorial neutrality within modern and contemporary museology, reframing the curator as an invisible yet decisive author of the exhibitionary encounter. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T09:56:03Z",
+      "source_publication_date": "2026-05-01T19:13:04.000+00:00",
+      "current_source_publication_date": "2026-05-01T19:13:04.000+00:00",
+      "source_modified": "2026-11-20T09:55:51.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T09:56:03Z",
+      "edition_relationship": "version_family",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+      "capture_path": "website/web-69f4f94c5be8990001442bc4.html",
+      "edition_path": "items/19963428.html"
+    },
+    {
+      "id": "web-69dfcb53e9fd500001a435ce",
+      "title": "Devotion Without Doctrine",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-04-15T17:54:19.000+00:00",
+      "summary": "The truest devotion begins without belief. It begins with looking. Not toward heaven, but toward what is here, the slow, unglamorous act of staying and looking. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-04-15T17:54:19.000+00:00",
+      "current_source_publication_date": "2026-04-15T17:54:19.000+00:00",
+      "source_modified": "2026-11-27T16:02:36.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/devotion-without-doctrine/",
+      "capture_path": "website/web-69dfcb53e9fd500001a435ce.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69d8f54fe04ced0001c95dee",
+      "title": "Exit Signs and Epiphany: Architecture of Departure",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-04-10T16:49:24.000+00:00",
+      "summary": "Every museum begins with an entrance, but its truth is told by the exit. The galleries may stage revelation, but it is the corridor leading out, the unlit hallway, the green glow above a door, where meaning either lingers or evaporates. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-04-10T16:49:24.000+00:00",
+      "current_source_publication_date": "2026-04-10T16:49:24.000+00:00",
+      "source_modified": "2026-11-27T16:02:35.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/exit-signs-and-epiphany-architecture-of-departure/",
+      "capture_path": "website/web-69d8f54fe04ced0001c95dee.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69ca5d93cb808d00010f7b9a",
+      "title": "Publications: Museum of One Press",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2026-03-30T11:42:08.000+00:00",
+      "summary": "Explore books, journal volumes, working papers, methodological supplements and published research dialogues from Museum of One. Each entry links to its publication record and edition details.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2026-03-30T11:42:08.000+00:00",
+      "current_source_publication_date": "2026-03-30T11:42:08.000+00:00",
+      "source_modified": "2026-11-27T16:00:38.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publications/",
+      "capture_path": "website/web-69ca5d93cb808d00010f7b9a.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69b47b0d2581cd0001c08119",
+      "title": "Grammar of Grief",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-03-13T21:11:19.000+00:00",
+      "summary": "When someone dies, grammar breaks first.  Tense collapses.  You don’t know whether to say is or was, love or loved.  Every verb becomes a wound in time.  Syntax itself begins to mourn.  ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-03-13T21:11:19.000+00:00",
+      "current_source_publication_date": "2026-03-13T21:11:19.000+00:00",
+      "source_modified": "2026-11-27T16:02:34.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/grammar-of-grief/",
+      "capture_path": "website/web-69b47b0d2581cd0001c08119.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6962227599234f00014899d1",
+      "title": "A Quantitative Analysis of Critical Posture in Art Writing, 1980-2025 (Dataset - 20 Critical Texts 1980–2025) v.2",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website version",
+      "date": "2026-03-01T09:39:00.000+00:00",
+      "summary": "A provisional analysis of 20 published critical texts from 1981–2025, applying five Post-Interpretive Criticism indices to compare critical posture. Includes source citations, approximate coding counts and limitations pending independent reliability testing.",
+      "subjects": [
+        "Phenomenology"
+      ],
+      "source_subjects": [
+        "Phenomenology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-03-01T09:39:00.000+00:00",
+      "current_source_publication_date": "2026-03-01T09:39:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:27.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": "exact_edition",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+      "capture_path": "website/web-6962227599234f00014899d1.html",
+      "edition_path": "items/20100139.html"
+    },
+    {
+      "id": "web-6999c0a129cb740001ba1a64",
+      "title": "On Kawara – The Devotion of Days",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-02-21T14:43:25.000+00:00",
+      "summary": "He painted time so quietly it began to resemble prayer. No subject, no symbol, no trace of biography, only the date, hand-rendered in white against a field of immaculate color.",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-02-21T14:43:25.000+00:00",
+      "current_source_publication_date": "2026-02-21T14:43:25.000+00:00",
+      "source_modified": "2026-11-27T16:02:33.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/on-kawara-the-devotion-of-days/",
+      "capture_path": "website/web-6999c0a129cb740001ba1a64.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6986742eaff8050001b18130",
+      "title": "Phenomenological Indices Analysis v.1",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2026-02-06T23:12:01.000+00:00",
+      "summary": "Five proposed PIC indices for examining presupposition, phase, residue, agency and movement in critical writing, with methodological context and limits.",
+      "subjects": [
+        "Phenomenology",
+        "Diagnostic indices"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Phenomenology",
+        "Diagnostic indices"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-02-06T23:12:01.000+00:00",
+      "current_source_publication_date": "2026-02-06T23:12:01.000+00:00",
+      "source_modified": "2026-10-21T09:55:01.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/phenomenological-indices-analysis/",
+      "capture_path": "website/web-6986742eaff8050001b18130.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6977994363b4d4000180c21c",
+      "title": "Linguistic Diagnostics Analysis Tool v.2",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-02-06T16:33:00.000+00:00",
+      "summary": "PIC diagnostic reading of rhetorical density, interpretive load, viewer displacement and ethical proximity, with procedures, rationale and limits.",
+      "subjects": [
+        "Critical language",
+        "Diagnostic instruments"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Critical language",
+        "Diagnostic instruments"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-02-06T16:33:00.000+00:00",
+      "current_source_publication_date": "2026-02-06T16:33:00.000+00:00",
+      "source_modified": "2026-10-21T09:55:00.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/linguistic-diagnostics-analysis/",
+      "capture_path": "website/web-6977994363b4d4000180c21c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69851b296aed6c000177227d",
+      "title": "Quantifying Critical Posture: A Diagnostic Analysis of Art Writing, 1980–2025 (v.2)",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2026-02-05T22:39:51.000+00:00",
+      "summary": "Contemporary art criticism faces an epistemic crisis: the erosion of interpretive authority without a corresponding shift in critical methodology. ",
+      "subjects": [
+        "Art criticism",
+        "Critical posture",
+        "Diagnostic indices"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Art criticism",
+        "Critical posture",
+        "Diagnostic indices"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:36:23Z",
+      "source_publication_date": "2026-02-05T22:39:51.000+00:00",
+      "current_source_publication_date": "2026-02-05T22:39:51.000+00:00",
+      "source_modified": "2026-11-28T11:35:44.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-28T11:36:23Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/quantifying-critical-posture-a-diagnostic-analysis-of-art-writing-1980-2025-formalizing-post-hermeneutic-phenomenology/",
+      "capture_path": "website/web-69851b296aed6c000177227d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6984e7546aed6c000177226b",
+      "title": "Extending Post-Interpretive Criticism: Additional Diagnostic Indices for Enhanced Phenomenological Fidelity in Art Criticism v.2",
+      "aliases": [
+        "Additional Diagnostic Indices",
+        "Indices paper"
+      ],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2026-02-05T19:01:07.000+00:00",
+      "summary": "Building upon the foundational framework of Post-Interpretive Criticism (PIC), which synthesizes Edmund Husserl’s phenomenological methods with Mikel Dufrenne’s aesthetics to foster ethical proximity in art encounters, this article introduces five new diagnostic indices. ",
+      "subjects": [
+        "Phenomenology"
+      ],
+      "source_subjects": [
+        "Phenomenology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:59:49Z",
+      "source_publication_date": "2026-02-05T19:01:07.000+00:00",
+      "current_source_publication_date": "2026-02-05T19:01:07.000+00:00",
+      "source_modified": "2026-11-28T11:59:13.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-28T11:59:49Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/extending-post-interpretive-criticism-additional-diagnostic-indices-for-enhanced-phenomenological-fidelity-in-art-criticism/",
+      "capture_path": "website/web-6984e7546aed6c000177226b.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6978a27c55d8e00001c06702",
+      "title": "Experimental Curatorial Space - Phenomenological Aesthetics Experience Environment Simulator",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-27T11:42:05.000+00:00",
+      "summary": "An experimental PIC research environment examining how light, scale, distance, framing, adjacency and sequence condition encounters with art.",
+      "subjects": [
+        "Phenomenological aesthetics",
+        "Curatorial research"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Phenomenological aesthetics",
+        "Curatorial research"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-01-27T11:42:05.000+00:00",
+      "current_source_publication_date": "2026-01-27T11:42:05.000+00:00",
+      "source_modified": "2026-10-21T09:54:58.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/experimental-curatorial-space-phenomenological-aesthetics-experience-environment-simulator/",
+      "capture_path": "website/web-6978a27c55d8e00001c06702.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6978051c55d8e00001c066ae",
+      "title": "Spatiotemporal Comparison",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-27T00:36:28.000+00:00",
+      "summary": "PIC research comparing historical, geographical and institutional conditions around artistic production, with source grounding and limits on inference.",
+      "subjects": [
+        "Comparative analysis",
+        "Space and time"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Comparative analysis",
+        "Space and time"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-01-27T00:36:28.000+00:00",
+      "current_source_publication_date": "2026-01-27T00:36:28.000+00:00",
+      "source_modified": "2026-10-21T09:54:57.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/spatiotemporal-comparison/",
+      "capture_path": "website/web-6978051c55d8e00001c066ae.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-697805e455d8e00001c066b2",
+      "title": "Theory Prism - Critical Analysis Framework Visualizer",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-27T00:30:18.000+00:00",
+      "summary": "Theory Prism examines what critical frameworks notice, assume and exclude, and how their claims relate to PIC’s demand for restraint and answerability.",
+      "subjects": [
+        "Critical theory",
+        "Diagnostic instruments"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Critical theory",
+        "Diagnostic instruments"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-01-27T00:30:18.000+00:00",
+      "current_source_publication_date": "2026-01-27T00:30:18.000+00:00",
+      "source_modified": "2026-10-21T09:54:55.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/theory-prism/",
+      "capture_path": "website/web-697805e455d8e00001c066b2.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69779e1f63b4d4000180c24b",
+      "title": "Encounter Differential - Attention Observation Tool",
+      "aliases": [
+        "Encounter Differential Tool"
+      ],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-26T17:03:47.000+00:00",
+      "summary": "Working prototype for comparative artwork research: 2–8 works, locked protocols, image regions, a looking glass, participant comparisons and evidence exports. Includes a worked study and FAQ.",
+      "subjects": [
+        "Attention",
+        "Encounter Differential",
+        "Diagnostic instruments"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Attention",
+        "Encounter Differential",
+        "Diagnostic instruments"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-01-26T17:03:47.000+00:00",
+      "current_source_publication_date": "2026-01-26T17:03:47.000+00:00",
+      "source_modified": "2026-10-22T21:30:56.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/encounter-differential/",
+      "capture_path": "website/web-69779e1f63b4d4000180c24b.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69779ab663b4d4000180c231",
+      "title": "The Adjacency & Contamination Mapper - Structural Relationship Calculator",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-26T16:51:36.000+00:00",
+      "summary": "The Adjacency & Contamination Mapper models relations between paired works through PIC, with explicit inputs, calculation rules and interpretive limits.",
+      "subjects": [
+        "Structural relationships",
+        "Diagnostic instruments"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Structural relationships",
+        "Diagnostic instruments"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-01-26T16:51:36.000+00:00",
+      "current_source_publication_date": "2026-01-26T16:51:36.000+00:00",
+      "source_modified": "2026-10-21T09:53:56.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-adjacency-contamination-mapper/",
+      "capture_path": "website/web-69779ab663b4d4000180c231.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6974e1f163b4d4000180c1cc",
+      "title": "Research Tools and Experiments",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-24T15:15:27.000+00:00",
+      "summary": "Research tools and experiments in critical language, viewing situations, and curatorial relations, with methods, PIC context, and limits.",
+      "subjects": [
+        "Diagnostic instruments",
+        "Research methodology"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Diagnostic instruments",
+        "Research methodology"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13T15:48:44Z",
+      "source_publication_date": "2026-01-24T15:15:27.000+00:00",
+      "current_source_publication_date": "2026-01-24T15:15:27.000+00:00",
+      "source_modified": "2026-11-13T15:48:11.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-13T15:48:44Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/analytical-diagnostic-tools/",
+      "capture_path": "website/web-6974e1f163b4d4000180c1cc.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69737fb163b4d4000180c1b4",
+      "title": "A Museum of Breath: Designing Spaces for Attention, Not Spectacle",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2026-01-23T13:13:00.000+00:00",
+      "summary": "Museums were once built for worship. Then for wealth. Then for wonder.\nNow, they are built for speed. Visitors move as currents, flowing from wall to wall, phone to phone, feeding an invisible algorithm more than their own soul.",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2026-01-23T13:13:00.000+00:00",
+      "current_source_publication_date": "2026-01-23T13:13:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:32.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/a-museum-of-breath-designing-spaces-for-attention-not-spectacle/",
+      "capture_path": "website/web-69737fb163b4d4000180c1b4.html",
+      "edition_path": null,
+      "related_publication_doi": {
+        "doi": "10.5281/zenodo.18349238",
+        "scope": "version_family",
+        "scope_label": "Related publication’s version-family DOI",
+        "reviewed": "2026-11-25",
+        "source_url": "https://www.museumofone.art/a-museum-of-breath-designing-spaces-for-attention-not-spectacle/",
+        "source_field": "citation_doi",
+        "registry_url": "https://api.datacite.org/dois/10.5281/zenodo.18349238"
+      }
+    },
+    {
+      "id": "web-69622b8199234f0001489a19",
+      "title": "From Husserl’s Mathematics to Dufrenne’s Aesthetics: Toward a Formalization of Phenomenological Aesthetics v.2",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2026-01-10T10:45:18.000+00:00",
+      "summary": "When Edmund Husserl abandoned his early project in the Philosophy of Arithmetic (1891) and turned toward phenomenology, he carried with him a mathematician’s conviction: philosophy could and should achieve the rigor of formal science.",
+      "subjects": [
+        "Phenomenology"
+      ],
+      "source_subjects": [
+        "Phenomenology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:59:49Z",
+      "source_publication_date": "2026-01-10T10:45:18.000+00:00",
+      "current_source_publication_date": "2026-01-10T10:45:18.000+00:00",
+      "source_modified": "2026-11-28T11:59:13.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-28T11:59:49Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/from-husserls-mathematics-to-dufrennes-aesthetics-toward-a-formalization-of-phenomenological-aesthetics/",
+      "capture_path": "website/web-69622b8199234f0001489a19.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-696117a199234f0001489997",
+      "title": "Measuring Proximity: A Post-Interpretive Diagnostic Experiment in Art Criticism (Post-Hermeneutic Phenomenology) v.2",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2026-01-09T15:02:52.000+00:00",
+      "summary": "A Diagnostic Lens on Ethical Witnessing in Art Criticism",
+      "subjects": [
+        "Phenomenology"
+      ],
+      "source_subjects": [
+        "Phenomenology"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": "en",
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-28T11:59:49Z",
+      "source_publication_date": "2026-01-09T15:02:52.000+00:00",
+      "current_source_publication_date": "2026-01-09T15:02:52.000+00:00",
+      "source_modified": "2026-11-28T11:59:12.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-28T11:59:49Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/measuring-proximity-a-post-interpretive-diagnostic-experiment-in-art-criticism-post-hermeneutic-phenomenology/",
+      "capture_path": "website/web-696117a199234f0001489997.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-695ccb4b9a5a0c000185b39c",
+      "title": "Diagnostic Reading",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Research tool or guide",
+      "date": "2026-01-06T09:07:50.000+00:00",
+      "summary": "A companion guide for Museum of One’s experimental Linguistic Diagnostics tool, linking its procedure, worksheet, coding manual, and supporting research.",
+      "subjects": [
+        "Diagnostic reading",
+        "Research methodology"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Diagnostic reading",
+        "Research methodology"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2026-01-06T09:07:50.000+00:00",
+      "current_source_publication_date": "2026-01-06T09:07:50.000+00:00",
+      "source_modified": "2026-10-21T10:02:54.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/diagnostic-reading/",
+      "capture_path": "website/web-695ccb4b9a5a0c000185b39c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6954c20ac5a01c0001e8e151",
+      "title": "Interpretation at Risk: Post-Interpretive Criticism After the 20th Century",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website version",
+      "date": "2025-12-31T06:13:00.000+00:00",
+      "summary": "For over seventy years, aesthetic theory in Europe and North America has operated on a shared assumption. This assumption transcends political differences, methodological divides, and institutional affiliations. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2025-12-31T06:13:00.000+00:00",
+      "current_source_publication_date": "2025-12-31T06:13:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:22.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": "version_family",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+      "capture_path": "website/web-6954c20ac5a01c0001e8e151.html",
+      "edition_path": "items/21786998.html"
+    },
+    {
+      "id": "web-6953df7c162e6f0001127b24",
+      "title": "Before Meaning, Measure - Pythagoras, Proportion, and the Ethics of Post-Interpretive Witness",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-12-30T14:48:52.000+00:00",
+      "summary": "For the Pythagoreans, number was not abstraction. Ratio was not calculation. Geometry was not technique. These were disciplines of attunement. To study proportion was to bring the self into harmony with an order that already existed, silent, exact, and indifferent to whether it was noticed. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2025-12-30T14:48:52.000+00:00",
+      "current_source_publication_date": "2025-12-30T14:48:52.000+00:00",
+      "source_modified": "2026-11-27T16:02:21.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/before-meaning-measure-pythagoras-proportion-and-the-ethics-of-post-interpretive-witness/",
+      "capture_path": "website/web-6953df7c162e6f0001127b24.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6952482ada487b0001facbae",
+      "title": "Post-Interpretive Criticism and the Seven Liberal Arts: How Ancient Disciplines Produced a Contemporary Method",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-12-29T09:39:17.000+00:00",
+      "summary": "Post-Interpretive Criticism emerges not as theory but as consequence. Drawing on the classical seven liberal arts, this essay shows how grammatical discernment, logical testing, rhetorical restraint, and proportion expose interpretive excess in contemporary art criticism.\n",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2025-12-29T09:39:17.000+00:00",
+      "current_source_publication_date": "2025-12-29T09:39:17.000+00:00",
+      "source_modified": "2026-11-27T16:02:20.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-criticism-and-the-seven-liberal-arts-how-ancient-disciplines-produced-a-contemporary-method/",
+      "capture_path": "website/web-6952482ada487b0001facbae.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-689edecfd44f0c0001110716",
+      "title": "On 'Clouded Water: The Changing of Kok River.' An Exhibition.",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-12-29T03:33:00.000+00:00",
+      "summary": "What is the worth of art that pleads for justice yet strips its subject of dignity?",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-12-29T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-12-29T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:20.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/on-clouded-water-the-changing-of-kok-river-an-exhibition/",
+      "capture_path": "website/web-689edecfd44f0c0001110716.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69402d06281254000115b51d",
+      "title": "Erased Museums: Destroyed Collections as Conceptual Inheritance",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-12-15T03:33:00.000+00:00",
+      "summary": "Behind every immaculate wall of glass, every climate-controlled vault,\nthere's the ghost of something that didn't survive - a fresco bombed,\na sculpture stolen, a civilization catalogued only by fragments. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2025-12-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-12-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:18.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/erased-museums-destroyed-collections-as-conceptual-inheritance/",
+      "capture_path": "website/web-69402d06281254000115b51d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68a05a9f2c03160001f0103c",
+      "title": "On Zaya (2025) – Marcel van Luit",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-12-01T03:33:54.000+00:00",
+      "summary": "The tiger doesn't sit like a predator but a mourner at the edge of his own legend. His gaze not threat but theorem, revisiting an equation whose answer he has long accepted but still grieves. His posture leans not towards prey but towards memory. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-12-01T03:33:54.000+00:00",
+      "current_source_publication_date": "2025-12-01T03:33:54.000+00:00",
+      "source_modified": "2026-11-27T16:01:33.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/on-zaya-2025-marcel-van-luit/",
+      "capture_path": "website/web-68a05a9f2c03160001f0103c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6918aa7492fb6b0001a23212",
+      "title": "Silence as Medium",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-11-15T03:33:00.000+00:00",
+      "summary": "This text is a sustained philosophical exploration of silence as an aesthetic, ethical, and epistemic medium. It examines silence not as the absence of sound, but as a generative presence that structures perception, meaning, and artistic encounter. \n",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2025-11-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-11-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:17.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/silence-as-medium/",
+      "capture_path": "website/web-6918aa7492fb6b0001a23212.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-69062f14160d780001313322",
+      "title": "Digital Archive Library",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-11-01T16:04:32.000+00:00",
+      "summary": "Search Museum of One’s publications, research, books and archived website records, with exact editions, source evidence and preservation metadata.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-11-01T16:04:32.000+00:00",
+      "current_source_publication_date": "2025-11-01T16:04:32.000+00:00",
+      "source_modified": "2026-11-27T16:00:34.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/digital-archive-library/",
+      "capture_path": "website/web-69062f14160d780001313322.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-689ed86dd44f0c00011106fc",
+      "title": "On Agnus by Konstantin Korobov (2022)",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-11-01T03:33:12.000+00:00",
+      "summary": "Seven bodies twist inwards, fur bristling, jaws poised, a storm of hunger bound by an unspoken law. Low growls vibrate through the pack, more command than appetite. Into a stillness that even the stillness feels alive.",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2025-11-01T03:33:12.000+00:00",
+      "current_source_publication_date": "2025-11-01T03:33:12.000+00:00",
+      "source_modified": "2026-11-20T08:52:19.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/on-agnus-by-konstantin-korobov-2022/",
+      "capture_path": "website/web-689ed86dd44f0c00011106fc.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-6902635bcd5dab00013013c3",
+      "title": "Nomadic Aesthetics: Travelling Installations as Moral Geography",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-30T03:33:00.000+00:00",
+      "summary": "Every artwork that travels carries not just its materials but the conditions of its displacement, the weather of transit, the politics of border crossings, the fatigue of repetition. Installation art, once tied to the immovable sanctity of site, now wanders.",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-30T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-30T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:11.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/nomadic-aesthetics-travelling-installations-as-moral-geography/",
+      "capture_path": "website/web-6902635bcd5dab00013013c3.html",
+      "edition_path": null,
+      "related_publication_doi": {
+        "doi": "10.5281/zenodo.17478280",
+        "scope": "version_family",
+        "scope_label": "Related publication’s version-family DOI",
+        "reviewed": "2026-11-25",
+        "source_url": "https://www.museumofone.art/nomadic-aesthetics-travelling-installations-as-moral-geography/",
+        "source_field": "citation_doi",
+        "registry_url": "https://api.datacite.org/dois/10.5281/zenodo.17478280"
+      }
+    },
+    {
+      "id": "web-68fa7a1a826882000132c356",
+      "title": "The First Pillars Raised: A Statement on the Completion of the Foundational Trilogy",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-23T03:33:00.000+00:00",
+      "summary": "With the release of Volume III – The Canon of Witnesses, the foundational trilogy of Post-Interpretive Criticism now stands complete.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:00:14Z",
+      "source_publication_date": "2025-10-23T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-23T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:00:10.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:00:14Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-first-pillars-raised-a-statement-on-the-completion-of-the-foundational-trilogy/",
+      "capture_path": "website/web-68fa7a1a826882000132c356.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bebd33ddf9260001fc7745",
+      "title": "Against the Compulsive Urge to Interpret",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-20T03:33:00.000+00:00",
+      "summary": "Art today drowns not in silence but in surplus. Walls in galleries sag beneath explanatory texts, catalogues become mausoleums of interpretation, and critics multiply interpretations until the work itself is barely visible. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-20T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-20T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:00.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/against-the-compulsive-urge-to-interpret/",
+      "capture_path": "website/web-68bebd33ddf9260001fc7745.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f5ad3f1623da00016f24f6",
+      "title": "Ethical Charter",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-10-20T03:33:00.000+00:00",
+      "summary": "The following charter was written to define how independent scholarship can operate with the same precision, transparency, and ethical discipline as any formal institution, without inheriting its hierarchies.  ",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2025-10-20T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-20T03:33:00.000+00:00",
+      "source_modified": "2026-11-04T23:11:28.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/ethical-charter/",
+      "capture_path": "website/web-68f5ad3f1623da00016f24f6.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f1d6d6b377cf0001981243",
+      "title": "The Journal of Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-10-17T03:33:00.000+00:00",
+      "summary": "Open-access serial published by Museum of One Press, with numbered volumes, founder-led editorial review, and work-specific publication and rights records.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2025-10-17T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-17T03:33:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:14.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-journal-of-post-interpretive-criticism/",
+      "capture_path": "website/web-68f1d6d6b377cf0001981243.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bebd0fddf9260001fc773c",
+      "title": "The Custodian of Consequence: Reframing the Role of the Critic",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-16T03:33:00.000+00:00",
+      "summary": "From its earliest days, art criticism carried the weight of conquest. To speak about art was never a neutral act; it was to assert dominion over what couldn’t speak back. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:59.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-custodian-of-consequence-reframing-the-role-of-the-critic/",
+      "capture_path": "website/web-68bebd0fddf9260001fc773c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bebd7dddf9260001fc774d",
+      "title": "Moral Proximity: Ethics as Method in Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website version",
+      "date": "2025-10-16T03:33:00.000+00:00",
+      "summary": "Art criticism has long been animated by the impulse to possess. To interpret is to seize, to colonize, to stand over a work and declare its meaning as if it were territory. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:00.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": "work",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/moral-proximity-ethics-as-method-in-post-interpretive-criticism/",
+      "capture_path": "website/web-68bebd7dddf9260001fc774d.html",
+      "edition_path": "items/19863790.html"
+    },
+    {
+      "id": "web-68bebe50ddf9260001fc775c",
+      "title": "Post-Interpretive Method: How to Practice Restraint in Front of a Work of Art",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2025-10-16T03:33:00.000+00:00",
+      "summary": "You Have Entered a Room. Now What?",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:02.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-method-how-to-practice-restraint-in-front-of-a-work-of-art/",
+      "capture_path": "website/web-68bebe50ddf9260001fc775c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bebe8bddf9260001fc7763",
+      "title": "Witnessing vs. Interpreting – A Post-Interpretive Comparative Exercise",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2025-10-16T03:33:00.000+00:00",
+      "summary": "An early comparative exercise exploring witnessing and interpretation, with examples from Doris Salcedo’s Shibboleth and Kimsooja’s A Needle Woman, comparison tables, and a short exercise for viewers.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:03.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/witnessing-vs-interpreting-a-post-interpretive-comparative-exercise/",
+      "capture_path": "website/web-68bebe8bddf9260001fc7763.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bebfe5ddf9260001fc7772",
+      "title": "Principles of Post-Interpretive Criticism: A Study Guide",
+      "aliases": [],
+      "collection": "Methodology",
+      "role": "Website publication",
+      "date": "2025-10-16T03:33:00.000+00:00",
+      "summary": "Post-Interpretive Criticism (PIC) isn’t a methodology one applies to a work. It’s a moral orientation, a shift in how one stands in front of a thing that breathes silence. Before the critic speaks, before the essay is begun, before the language is chosen, there is the moment of approach.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13T21:20:45Z",
+      "source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-16T03:33:00.000+00:00",
+      "source_modified": "2026-11-13T21:20:01.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-13T21:20:45Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/principles-of-post-interpretive-criticism-a-study-guide/",
+      "capture_path": "website/web-68bebfe5ddf9260001fc7772.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f006d87614760001028111",
+      "title": "Archival Partnership",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-10-15T20:43:27.000+00:00",
+      "summary": "Contact the Museum of One Research Office about archival partnerships, review copies and citation permissions.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2025-10-15T20:43:27.000+00:00",
+      "current_source_publication_date": "2025-10-15T20:43:27.000+00:00",
+      "source_modified": "2025-10-17T17:58:17.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/archival-partnership/",
+      "capture_path": "website/web-68f006d87614760001028111.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68eff47a76147600010280c9",
+      "title": "The Living Lexicon: Post-Interpretive Criticism – First Edition",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-10-15T19:24:12.000+00:00",
+      "summary": "This lexicon is not a glossary. It is a compass.It does not define to constrain, but to protect. To ensure that the language of Post-Interpretive Criticism is not diluted, misused, or torn from its root.",
+      "subjects": [
+        "Critical vocabulary",
+        "Post-Interpretive Criticism"
+      ],
+      "source_subjects": [],
+      "editorial_subjects": [
+        "Critical vocabulary",
+        "Post-Interpretive Criticism"
+      ],
+      "subject_basis": "Editorial access terms",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T19:46:55Z",
+      "source_publication_date": "2025-10-15T19:24:12.000+00:00",
+      "current_source_publication_date": "2025-10-15T19:24:12.000+00:00",
+      "source_modified": "2026-11-20T19:46:22.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T19:46:55Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-living-lexicon/",
+      "capture_path": "website/web-68eff47a76147600010280c9.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bebfbcddf9260001fc776a",
+      "title": "Language as Custody: Writing Without Harm in Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website version",
+      "date": "2025-10-15T03:33:00.000+00:00",
+      "summary": "Every sentence is a trespass, unless it’s written with permission.\nAnd permission is earned, not assumed.\nTo write about a work of art isn’t to describe it. It’s to touch it with language. And like all touch, it leaves a residue. Some hands hold gently. Others bruise.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:04.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": "work",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/language-as-custody-writing-without-harm-in-post-interpretive-criticism/",
+      "capture_path": "website/web-68bebfbcddf9260001fc776a.html",
+      "edition_path": "items/19863851.html"
+    },
+    {
+      "id": "web-68efd967761476000102800a",
+      "title": "The First Break Since Postmodernism: The Rise of Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-15T03:33:00.000+00:00",
+      "summary": "Published by Museum of One, Dorian Vale’s essay presents Post-Interpretive Criticism (PIC) as a proposed philosophical break from postmodernism and post-criticism, grounded in restraint, witness and moral proximity.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:06.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-first-break-since-postmodernism-the-rise-of-post-interpretive-criticism/",
+      "capture_path": "website/web-68efd967761476000102800a.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f463d03dbe090001d63846",
+      "title": "A Philosophical Departure from Post-Criticism",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-10-15T03:33:00.000+00:00",
+      "summary": "Post-Interpretive Criticism isn’t a style. It's not an attitude. It's not nostalgia. It's a philosophical break, born from the ethical failure of interpretation to remain proportional to the gravity of the works it touches. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:08.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-criticism-a-philosophical-departure-from-post-criticism-2/",
+      "capture_path": "website/web-68f463d03dbe090001d63846.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f8fcdf5aa4a300013f3185",
+      "title": "12 Canon of Witnesses: The Body That Dissolved Sweetly - Félix González-Torres",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-15T03:33:00.000+00:00",
+      "summary": "There’s no photographs. No bones. No grand elegy carved in bronze. Just a pile of cellophane-wrapped candy. 175 pounds when full, the healthy weight of Ross Laycock, the artist’s lover before AIDS began to devour him. ",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:10.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/12-canon-of-witnesses-the-body-that-dissolved-sweetly-felix-gonzalez-torres-2/",
+      "capture_path": "website/web-68f8fcdf5aa4a300013f3185.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68efeaad7614760001028063",
+      "title": "Archives",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-10-15T03:33:00.000+00:00",
+      "summary": "A transparent index of verified preservation records and discovery entries for the Post-Interpretive Criticism corpus (ISSN 2819-7232), spanning institutional and community repositories.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13T15:47:10Z",
+      "source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-13T15:46:38.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-13T15:47:10Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/archives-scholarly-infrastructure/",
+      "capture_path": "website/web-68efeaad7614760001028063.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f8f4c05aa4a300013f311d",
+      "title": "11 Canon of Witnesses: Tehching Hsieh - The Custodian of Time",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-13T03:33:00.000+00:00",
+      "summary": "Tehching Hsieh didn't paint. He didn't sculpt. He didn't perform in the theatrical sense. He made vows. And kept them so severely that the world mistook it for madness. But it was sincerity.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-13T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-13T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:10.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/11-canon-of-witnesses-tehching-hsieh-the-custodian-of-time/",
+      "capture_path": "website/web-68f8f4c05aa4a300013f311d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68ef9d55f07ed300016339e1",
+      "title": "Publisher Imprint",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-10-10T13:21:00.000+00:00",
+      "summary": "Museum of One Press: imprint details, responsible publisher and editor, publication identifiers, editorial practice, and work-level rights.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2025-10-10T13:21:00.000+00:00",
+      "current_source_publication_date": "2025-10-10T13:21:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:08.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/publisher/",
+      "capture_path": "website/web-68ef9d55f07ed300016339e1.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68afa3fecee39700016132d0",
+      "title": "10 Canon of Witnesses: On Ana Mendieta and the Imprint of the Unreturnable - The Trace That Would Not Fade",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-10-04T03:33:00.000+00:00",
+      "summary": "Ana Mendieta didn’t ask to be seen.\nShe asked to be traced.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-04T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-04T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:46.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/10-canon-of-witnesses-on-ana-mendieta-and-the-imprint-of-the-unreturnable-the-trace-that-would-not-fade/",
+      "capture_path": "website/web-68afa3fecee39700016132d0.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f465be3dbe090001d6386d",
+      "title": "The Living Lexicon: Post-Interpretive Criticism – First Edition",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-10-01T03:33:00.000+00:00",
+      "summary": "This lexicon is not a glossary. It's a compass. It does not define to constrain but to protect. To ensure that the language of Post-Interpretive Criticism is not diluted, misused, or torn from its root. These terms are sacred anchors, poetic, philosophical, and precise.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-10-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-10-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:09.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-living-lexicon-post-interpretive-criticism-first-edition/",
+      "capture_path": "website/web-68f465be3dbe090001d6386d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68a8a4b9f23d690001889386",
+      "title": "The Cult of the Medium – When Process Becomes Propaganda",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-30T03:33:00.000+00:00",
+      "summary": "There's a growing seduction in the art world: not of meaning, but of method. A fascination not with what the work says but rather how it was made, where it was shown, and which tools were touched. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-30T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-30T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:36.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-cult-of-the-medium-when-process-becomes-propaganda/",
+      "capture_path": "website/web-68a8a4b9f23d690001889386.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68aef9bf861c4800015937ac",
+      "title": "09 Canon of Witnesses: On Zarina Hashmi’s Home Is a Foreign Place",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-30T03:33:00.000+00:00",
+      "summary": "The room is unassuming; it doesn’t announce itself. No grand entrance, no flourish, no fanfare, no theatrical beckoning of the gaze. Its walls are white, but not the white of sterility.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-30T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-30T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:43.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/09-canon-of-witnesses-on-zarina-hashmis-home-is-a-foreign-place/",
+      "capture_path": "website/web-68aef9bf861c4800015937ac.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68aef644861c48000159378f",
+      "title": "08 Canon of Witnesses - The Language of the Crack: On Doris Salcedo’s Shibboleth",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-21T03:36:00.000+00:00",
+      "summary": "Doris Salcedo’s Shibboleth isn’t an installation. It’s a rupture. Architectural, historical, and ethical.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-21T03:36:00.000+00:00",
+      "current_source_publication_date": "2025-09-21T03:36:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:42.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/08-canon-of-witnesses-the-language-of-the-crack-on-doris-salcedos-shibboleth/",
+      "capture_path": "website/web-68aef644861c48000159378f.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-689edbb8d44f0c000111070c",
+      "title": "On 'Since I Was a Jit' by Dominic Chambers (2025).",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-15T03:33:54.000+00:00",
+      "summary": "The trees don't sway; they conspire. Limbs not lifted in praise but in a petition to some dim, unanswering sky.",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-15T03:33:54.000+00:00",
+      "current_source_publication_date": "2025-09-15T03:33:54.000+00:00",
+      "source_modified": "2026-11-27T16:01:17.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/reflections-on-dominic-chambers-since-i-was-a-jit-2025-where-the-trees-conspire-against-light/",
+      "capture_path": "website/web-689edbb8d44f0c000111070c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68aa2e8a8ca6eb00017d490e",
+      "title": "A Philosophical Departure from Post-Criticism",
+      "aliases": [
+        "Post-Interpretive Criticism",
+        "PIC"
+      ],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-15T03:33:00.000+00:00",
+      "summary": "This document delineates Post-Interpretive Criticism as a new genre: with its own philosophical ground, its own ethical stance, and its own practical consequences for institutions, curators, critics, and the future of art writing.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-25T18:43:50Z",
+      "source_publication_date": "2025-09-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-25T18:43:12.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-25T18:43:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/post-interpretive-criticism-a-philosophical-departure-from-post-criticism/",
+      "capture_path": "website/web-68aa2e8a8ca6eb00017d490e.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68f45db33dbe090001d637f8",
+      "title": "Aesthetic Recursion Theory: Recursion As Residue",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-15T03:33:00.000+00:00",
+      "summary": "To speak of recursion in art is to resist the clean arc of interpretation. It’s to acknowledge that some works don’t exist in full during their unveiling, but rather complete themselves in memory, in absence, in delay.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13T21:20:45Z",
+      "source_publication_date": "2025-09-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-13T21:19:59.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-13T21:20:45Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/aesthetic-recursion-theory-recursion-as-residue/",
+      "capture_path": "website/web-68f45db33dbe090001d637f8.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68af0e28861c4800015937fc",
+      "title": "07 Canon of Witnesses: On Christian Boltanski and the Rituals of Loss",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-14T03:33:00.000+00:00",
+      "summary": "You step in, and the walls vanish. What surrounds you now is the soft hum of metal, dust, and the quiet terror of the unspoken.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-14T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-14T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:44.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/07-canon-of-witnesses-on-christian-boltanski-and-the-rituals-of-loss/",
+      "capture_path": "website/web-68af0e28861c4800015937fc.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68afa2dfcee39700016132c4",
+      "title": "06 Canon of Witnesses: He Walked With His Eyes Closed, So the World Could See - Hiwa K",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-07T03:33:00.000+00:00",
+      "summary": "There is a man in the street, but he isn't looking ahead. His eyes are closed. His steps are uncertain. And from his face extends a welded metal rod. Rigid, delicate, absurd. ",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-07T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-07T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:45.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/06-canon-of-witnesses-he-walked-with-his-eyes-closed-so-the-world-could-see-hiwa-k/",
+      "capture_path": "website/web-68afa2dfcee39700016132c4.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68ab3cec8ca6eb00017d499b",
+      "title": "Language as a Blade: The Ethics of Precision in Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "Every critic carries a knife. Some sheath it in theory, others in flattery, but the blade is always there. Unsheathed the moment language touches the work. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:39.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/language-as-a-blade-the-ethics-of-precision-in-post-interpretive-criticism/",
+      "capture_path": "website/web-68ab3cec8ca6eb00017d499b.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68ac67cc5a185e0001a9945d",
+      "title": "Theory of Misplacement",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "This essay establishes and distinguishes that filth in art is not an essence but an invention rather a curatorial and linguistic construct. The reality is misplacement: matter judged “filthy” only when displaced from its natural or meaningful context. Museums function as laundromats of perception.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:40.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-theory-of-misplacement/",
+      "capture_path": "website/web-68ac67cc5a185e0001a9945d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68af039a861c4800015937e9",
+      "title": "05 Canon of Witnesses: The Woman Who Refused to Move, Kimsooja and the Ethics of Stillness",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "The first time you see her, she isn’t speaking. She isn’t performing. She doesn’t meet your gaze, nor offer the faintest gesture of invitation. She stands.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-09T20:13:40.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-13T16:04:55Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/canon-of-witnesses-the-woman-who-refused-to-move-kimsooja-and-the-ethics-of-stillness/",
+      "capture_path": "website/web-68af039a861c4800015937e9.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68b51b3054fa780001f7a9e2",
+      "title": "Art as Truth: A Treatise",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "From Plato’s exile of the poets to Nietzsche’s beautiful lies, from Heidegger’s temples to Adorno’s negations, from Wilde’s paradoxes to Sontag’s erotics, art has always been placed on trial. Philosophers defended it or condemned it, but all assumed one premise: that art flirts with falsehood.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:55.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/art-as-truth-a-treatise/",
+      "capture_path": "website/web-68b51b3054fa780001f7a9e2.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68b796a6823dc400019f80fa",
+      "title": "The Viewer as Evidence: A Treatise on Witness, Residue, and Critical Consequence",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "Here, the viewer is not a passive recipient, but a vessel of consequence. They don’t stand outside the work. They stand within its aftermath. And what happens to them: their pause, their breath, their silence, their refusal, becomes part of the work’s archive.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:00:14Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:00:07.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:00:14Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/finished-the-viewer-as-evidence-a-treatise-on-witness-residue-and-critical-consequence/",
+      "capture_path": "website/web-68b796a6823dc400019f80fa.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68b7c8f3823dc400019f810c",
+      "title": "Message Transfer Theory (MTT): A Treatise on the Reversal of Meaning, the Displacement of Intent, and the Object as Conduit",
+      "aliases": [
+        "Message Transfer Theory",
+        "MTT"
+      ],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "Message Transfer Theory, by contrast, elevates the act of transmission itself as the core event, not the object, not the artist, and not even the interpretation. \n",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-04T22:56:57.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/finished-message-transfer-theory-mtt-a-treatise-on-the-reversal-of-meaning-the-displacement-of-intent-and-the-object-as-conduit/",
+      "capture_path": "website/web-68b7c8f3823dc400019f810c.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68b8704a8b393a0001880caf",
+      "title": "Theory of Aesthetic Displacement",
+      "aliases": [
+        "Theory of Displacement"
+      ],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "The Theory of Aesthetic Displacement is not metaphor. It’s movement. It’s the internal migration of the viewer from one state of self to another. Subtle or severe.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:56.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/theory-of-aesthetic-displacement/",
+      "capture_path": "website/web-68b8704a8b393a0001880caf.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68b939b84df3cd0001e603d8",
+      "title": "Absential Aesthetics Theory: On Ghosts, Absence, and the Afterlife of Art",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "Absential Aesthetics Theory begins with a radical proposition: that what is missing in a work of art can speak louder than what is present. Absence isn’t a void to be filled, but a substance in itself. It has texture, temperature, ethical consequence.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:57.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/absential-aesthetics-theory-on-ghosts-absence-and-the-afterlife-of-art/",
+      "capture_path": "website/web-68b939b84df3cd0001e603d8.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68bbdec6b1e757000137538f",
+      "title": "Duchamp Made The First Cut: This Is The Second. And It Bleeds Different.",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "A radical reframing of Duchamp’s legacy through the lens of Post-Interpretive Criticism. This essay examines the second cut, not conceptual, but custodial. It bleeds different.\n",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:58.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/duchamp/",
+      "capture_path": "website/web-68bbdec6b1e757000137538f.html",
+      "edition_path": null,
+      "related_publication_doi": {
+        "doi": "10.5281/zenodo.17056223",
+        "scope": "deposited_version",
+        "scope_label": "Related publication’s deposited version DOI",
+        "reviewed": "2026-11-25",
+        "source_url": "https://www.museumofone.art/duchamp/",
+        "source_field": "citation_doi",
+        "registry_url": "https://api.datacite.org/dois/10.5281/zenodo.17056223"
+      }
+    },
+    {
+      "id": "web-68bebdd6ddf9260001fc7755",
+      "title": "The Afterlife of the Work: Viewer as Evidence in Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website version",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "Art doesn’t end when the lights dim, nor when the object is returned to its pedestal. Its most decisive movements begin after departure, in the strange residue that follows the encounter. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:02:01.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": "work",
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-afterlife-of-the-work-viewer-as-evidence-in-post-interpretive-criticism/",
+      "capture_path": "website/web-68bebdd6ddf9260001fc7755.html",
+      "edition_path": "items/19863836.html"
+    },
+    {
+      "id": "web-68f461423dbe090001d63814",
+      "title": "Formal Defence of Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:33:00.000+00:00",
+      "summary": "Post-Interpretive Criticism is not merely a reaction, it is a redirection. Emerging in the wake of exhausted interpretive traditions, this genre identifies a rupture in the relationship between art and language. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-04T23:04:13.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-05T00:37:58Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/formal-defence-of-post-interpretive-criticism/",
+      "capture_path": "website/web-68f461423dbe090001d63814.html",
+      "edition_path": null,
+      "related_publication_doi": {
+        "doi": "10.5281/zenodo.16934437",
+        "scope": "deposited_version",
+        "scope_label": "Related publication’s deposited version DOI",
+        "reviewed": "2026-11-25",
+        "source_url": "https://www.museumofone.art/formal-defence-of-post-interpretive-criticism/",
+        "source_field": "citation_doi",
+        "registry_url": "https://api.datacite.org/dois/10.5281/zenodo.16934437"
+      }
+    },
+    {
+      "id": "web-68b9431a4df3cd0001e603ea",
+      "title": "Hauntmark Theory: The Lingering Weight of Words",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-09-01T03:03:00.000+00:00",
+      "summary": "Hauntmark Theory begins here, with the idea that language, once spoken over a work of art, doesn’t simply vanish. It lingers. It imprints. It echoes. What we say about a work may elevate it, distort it, or trap it in forms it never consented to wear.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-09-01T03:03:00.000+00:00",
+      "current_source_publication_date": "2025-09-01T03:03:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:57.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/hauntmark-theory-the-lingering-weight-of-words/",
+      "capture_path": "website/web-68b9431a4df3cd0001e603ea.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68aefcde861c4800015937b7",
+      "title": "04 Canon of Witnesses: Teresa Margolles & The Ethics of Residue",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-08-30T03:33:00.000+00:00",
+      "summary": "In another world, children would’ve run through them, laughing, bursting them midair. But not here. Not in this room. Here, the body hesitated before the intellect could intervene. Not from reverence but from something older: a cellular memory of danger.",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-30T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-30T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:43.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/canon-of-witnesses-teresa-margolles/",
+      "capture_path": "website/web-68aefcde861c4800015937b7.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68aa15548ca6eb00017d48c7",
+      "title": "Doctrine: Post-Interpretive Criticism",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-08-23T19:27:01.000+00:00",
+      "summary": "Reframing Language, Witnessing, and Ethical Distance in Contemporary Art Writing",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-13",
+      "source_publication_date": "2025-08-23T19:27:01.000+00:00",
+      "current_source_publication_date": "2025-08-23T19:27:01.000+00:00",
+      "source_modified": "2026-10-22T16:28:48.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-13T16:04:55Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/doctrine-reframing-language-and-witnessing/",
+      "capture_path": "website/web-68aa15548ca6eb00017d48c7.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68a5e8e829a3e10001cfc535",
+      "title": "The Dogs Who Outlived Philosophy: On Araya Rasdjarmrearnsook’s ‘Some Unexpected Events Sometimes Bring Momentary Happiness’ (2005)",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-08-15T03:33:00.000+00:00",
+      "summary": "A post-interpretive reflection on Araya Rasdjarmrearnsook’s 2005 video work, exploring presence, mortality, and the ethical power of unspeaking beings who endure beyond language.\n",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:34.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/the-dogs-who-outlived-philosophy-on-araya-rasdjarmrearnsooks-some-unexpected-events-sometimes-bring-momentary-happiness-2005/",
+      "capture_path": "website/web-68a5e8e829a3e10001cfc535.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68a9e175144fc70001b54525",
+      "title": "Collected Works as Cognitive Trace",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-08-15T03:33:00.000+00:00",
+      "summary": "An introspective essay exploring personal art collections as unconscious autobiographies, where every object becomes a residue of thought, memory, and psychological passage.\n",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:38.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/collected-works-as-cognitive-trace/",
+      "capture_path": "website/web-68a9e175144fc70001b54525.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68afa785cee39700016132f1",
+      "title": "03 Canon of Witnesses: The Woman Who Let You Undress Her - On Yoko Ono and the Violence of Interpretation",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-08-15T03:33:00.000+00:00",
+      "summary": "Every man who steps forward with the scissors becomes more than an audience member. He becomes the narrative. And with every snip, the illusion of civility begins to tear with the fabric. ",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:52.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/canon-of-witnesses-the-woman-who-let-you-undress-her-on-yoko-ono-and-the-violence-of-interpretation/",
+      "capture_path": "website/web-68afa785cee39700016132f1.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68b31d65029e7600011cb81e",
+      "title": "Stillmark Theory: A Treatise on Presence, Vanishing, and the Discipline of the Fleeting",
+      "aliases": [
+        "Stillmark Theory",
+        "Still Make Theory"
+      ],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-08-15T03:33:00.000+00:00",
+      "summary": "Stillmark Theory reframes art as an encounter rather than an object. It’s a discipline of humility. A refusal to dominate or consume what was meant to be fleeting.",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:54.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/stillmark-theory-a-treatise-on-presence-vanishing-and-the-discipline-of-the-fleeting-2/",
+      "capture_path": "website/web-68b31d65029e7600011cb81e.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68afcd94cee3970001613320",
+      "title": "02 Canon of Witnesses: The Artist Who Refused to Show the Dead Alfredo Jaar",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-08-08T03:33:00.000+00:00",
+      "summary": "The room is black. Not symbolic black, actual, engineered absence. ",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-08T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-08T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:53.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/02-canon-of-witnesses-the-artist-who-refused-to-show-the-dead-alfredo-jaar/",
+      "capture_path": "website/web-68afcd94cee3970001613320.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68afe201cee3970001613332",
+      "title": "01 Canon of Witnesses: Araya Rasdjarmrearnsook",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-08-01T03:33:00.000+00:00",
+      "summary": "Before there was a doctrine, there was a woman kneeling beside the dead.\nBefore the term Post-Interpretive Criticism had been uttered aloud, Araya Rasdjarmrearnsook was already living it. Wordlessly. ",
+      "subjects": [
+        "Canon of Witnesses"
+      ],
+      "source_subjects": [
+        "Canon of Witnesses"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-08-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:01.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/tag-canon-of-witnesses-2/",
+      "capture_path": "website/web-68afe201cee3970001613332.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-690c8d39f1648200012ebf6d",
+      "title": "Post-Interpretive Criticism: A Doctrine of Restraint, Witness, and Moral Proximity in Contemporary Art Writing",
+      "aliases": [],
+      "collection": "Theory & treatises",
+      "role": "Website publication",
+      "date": "2025-08-01T03:33:00.000+00:00",
+      "summary": "The critic who writes within this doctrine does not bow to etiquette. They bow only to the weight of presence. They may sharpen language into a blade, but never into spectacle. ",
+      "subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "source_subjects": [
+        "Doctrine, Foundational Essays & Investigations"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:05:12Z",
+      "source_publication_date": "2025-08-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-08-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:03:34.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:05:12Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/doctrine/",
+      "capture_path": "website/web-690c8d39f1648200012ebf6d.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-689ece7dd44f0c00011106d8",
+      "title": "On 'Classon Ave' by Yongjae Kim (2023).",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-07-15T03:33:00.000+00:00",
+      "summary": "A restrained reflection on Yongjae Kim’s Classon Ave, exploring stillness, memory, and the ethics of proximity in contemporary portraiture.\n",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-07-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-07-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:32.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/on-classon-ave-by-yongjae-kim-2023/",
+      "capture_path": "website/web-689ece7dd44f0c00011106d8.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68712e0edff03d00084a63f2",
+      "title": "MUSEUM OF ONE",
+      "aliases": [],
+      "collection": null,
+      "role": "Website reference",
+      "date": "2025-07-11T03:33:00.000+00:00",
+      "summary": "Museum of One is a founder-led research and publishing institute for contemporary aesthetics, Korean experimental art, and postwar Japanese art. Its programmes, publications, and archive make the research record available to readers.",
+      "subjects": [],
+      "source_subjects": [],
+      "editorial_subjects": [],
+      "subject_basis": null,
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T08:52:50Z",
+      "source_publication_date": "2025-07-11T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-07-11T03:33:00.000+00:00",
+      "source_modified": "2026-11-20T08:52:03.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T08:52:50Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/about/",
+      "capture_path": "website/web-68712e0edff03d00084a63f2.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68a8807af23d69000188934b",
+      "title": "Fractured Curation: On the Cost of Discontinuity",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-07-01T03:33:00.000+00:00",
+      "summary": "This isn't a polite lament on the label placement or wall symmetry. It's not a critique. But a requiem. A study in narrative collapse. The moment when curatorship, once a silent steward of meaning, becomes the very hand that severs the thread. When continuity falters. Trust does not unravel loudly. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-27T16:02:13Z",
+      "source_publication_date": "2025-07-01T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-07-01T03:33:00.000+00:00",
+      "source_modified": "2026-11-27T16:01:35.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-27T16:02:13Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/fractured-curation-on-the-cost-of-discontinuity/",
+      "capture_path": "website/web-68a8807af23d69000188934b.html",
+      "edition_path": null
+    },
+    {
+      "id": "web-68ab3ecd8ca6eb00017d49af",
+      "title": "Embodied Reading: How Presence and Posture Change the Way We Read Art",
+      "aliases": [],
+      "collection": "Essays & research",
+      "role": "Website publication",
+      "date": "2025-06-15T03:33:00.000+00:00",
+      "summary": "One of the least acknowledged dimensions of criticism is the body. Not the artist’s. Not the subject’s. The body of the witness. The posture of the viewer. The orientation of their shoulders, the tension in their breath, the way they hesitate before a canvas, or don’t. ",
+      "subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "source_subjects": [
+        "Art Criticism & Reflective Field Essays"
+      ],
+      "editorial_subjects": [],
+      "subject_basis": "Public Ghost tags",
+      "source_declared_language": null,
+      "source_document_language": "en",
+      "document_language_checked": "2026-11-20T09:56:03Z",
+      "source_publication_date": "2025-06-15T03:33:00.000+00:00",
+      "current_source_publication_date": "2025-06-15T03:33:00.000+00:00",
+      "source_modified": "2026-11-20T09:55:39.000+00:00",
+      "first_captured_at": "2026-11-05T00:37:58Z",
+      "selected_captured_at": "2026-11-20T09:56:03Z",
+      "edition_relationship": null,
+      "creators": [
+        "Dorian Vale"
+      ],
+      "source_url": "https://www.museumofone.art/embodied-reading-how-presence-and-posture-change-the-way-we-read-art/",
+      "capture_path": "website/web-68ab3ecd8ca6eb00017d49af.html",
+      "edition_path": null
+    }
+  ]
+}

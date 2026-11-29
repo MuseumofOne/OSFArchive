@@ -22,7 +22,7 @@
     "type": "dataset"
   },
   "version": "",
-  "collection": "Essays & research",
+  "collection": "Methodology",
   "summary": "A deposited dataset and report examining twenty critical texts through five diagnostic indices. The institutional tools page characterizes the associated work as a single-coder pilot, rather than independent validation.",
   "subjects": [
     "Art criticism",
@@ -126,7 +126,7 @@
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -232,55 +232,8 @@
   ],
   "alternate_identifiers": [
     {
-      "identifier": "https://hcommons.org/members/dorianvale/"
-    },
-    {
-      "identifier": "https://philpeople.org/profiles/dorian-vale"
-    },
-    {
-      "identifier": "https://www.museumofone.art/"
-    },
-    {
-      "identifier": "https://independent.academia.edu/DorianVale"
-    },
-    {
-      "identifier": "https://doi.org/10.5281/zenodo.17069115"
-    },
-    {
-      "identifier": "https://doi.org/10.5281/zenodo.17078847"
-    },
-    {
-      "identifier": "https://orcid.org/0009-0004-7737-5094"
-    },
-    {
-      "identifier": "https://scholar.google.com/citations?hl=en&authuser=1&user=15tvhjAAAAAJ"
-    },
-    {
-      "identifier": "https://works.hcommons.org/records/xv2j2-g6927"
-    },
-    {
-      "identifier": "https://www.semanticscholar.org/author/Dorian-Vale/2380743266"
-    },
-    {
-      "identifier": "https://www.researchcatalogue.net/profile/?person=3919333"
-    },
-    {
-      "identifier": "https://doi.org/10.17605/OSF.IO/ZHNRE"
-    },
-    {
-      "identifier": "https://archive.org/details/osf-registrations-kve9y-v1"
-    },
-    {
-      "identifier": "2819-7232"
-    },
-    {
-      "identifier": "0000000528819728"
-    },
-    {
-      "identifier": "0000000528819787"
-    },
-    {
-      "identifier": "0000000528819744"
+      "identifier": "https://works.hcommons.org/records/xv2j2-g6927",
+      "scheme": "url"
     }
   ],
   "source_references": [
@@ -292,7 +245,7 @@
   "source_imprint": null,
   "source_contributors": [],
   "source_created": "2026-05-09T19:05:37.382757+00:00",
-  "source_modified": "2026-10-22T19:57:04.870933+00:00",
+  "source_modified": "2026-11-13T16:28:45.728898+00:00",
   "source_description_html": "<p>Title: A Quantitative Analysis of Critical Posture in Art Ariting, 1980-2025 (Dataset - 20 Critical Texts 1980&ndash;2025)</p>\n<p><br>Author:Dorian Vale</p>\n<p><br>Affiliation: Museum of One</p>\n<p><br>This dataset presents a quantitative diagnostic analysis of critical posture in contemporary art writing across a forty-five-year span (1980&ndash;2025). Using the Post-Interpretive Criticism (PIC) diagnostic framework, twenty influential texts drawn from journals, newspapers, magazines, institutional press releases, and exhibition discourse were coded sentence-by-sentence to examine how critical language positions itself in relation to artworks, viewers, and institutional authority. Five indices were applied: <span><strong>Rhetorical Density (RD)</strong></span>, <span><strong>Interpretive Load Index (ILI)</strong></span>, <span><strong>Viewer Displacement Ratio (VDR)</strong></span>, <span><strong>Ethical Proximity Score (EPS)</strong></span>, and <span><strong>Institutional Alignment Indicator (IAI)</strong></span>.</p>\n<p>Rather than evaluating interpretive correctness or aesthetic value, the framework isolates <em>how</em> critical claims are produced&mdash;measuring the balance between descriptive encounter and explanatory force, the degree of viewer displacement, the presence or absence of linguistic restraint, and the extent of institutional mediation. The dataset demonstrates that high rhetorical intensity does not necessarily correlate with high interpretive extraction, and that ostensibly &ldquo;plain&rdquo; theoretical language frequently produces maximal displacement. Across historical periods, the results reveal recurring postures&mdash;verdict-driven criticism, theory-dominated explanation, affective populism, and market-aligned promotion&mdash;each identifiable through distinct metric profiles.</p>\n<p>The findings provide quantitative support for a central claim of Post-Interpretive Criticism: that the ethical stakes of art writing reside not in what criticism concludes, but in how closely it remains to the conditions of encounter. This dataset is offered as a reflective and exploratory diagnostic resource, not a prescriptive model, contributing a formal complement to phenomenological and post-hermeneutic approaches in contemporary aesthetics.</p>\n<p>&nbsp;</p>\n<p>This entry is connected to a series of original theories and treatises forming the foundation of the Post-Interpretive Criticism movement (Q136308909), authored by Dorian Vale (Q136308916) and published by Museum of One (Q136308879). These include: Stillmark Theory (Q136328254), Hauntmark Theory (Q136328273), Absential Aesthetic Theory (Q136328330), Viewer-as-Evidence Theory (Q136328828), Message-Transfer Theory (Q136329002), Aesthetic Displacement Theory (Q136329014), Theory of Misplacement (Q136329054), and _Art as Truth: A Treatise_ (Q136329071), _Aesthetic Recursion Theory_ (Q136339843), The Journal of Post-Interpretive Criticism (Q136530009), Canon of Witnesses (Q136565881),Interpretive Load Index (ILI) (Q137709526), Viewer Displacement Ratio (VDR) (Q137709583) , Ethical Proximity Score (EPS) (Q137709600) , Institutional Alignment Indicator (IAI) (Q137709608), Post-Hermeneutic Phenomenology (Q137711946)</p>\n<p>ISSN 2819-7232</p>\n<p>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen. This name is used for all official publications, essays, and theoretical works indexed through DOI-linked repositories including Zenodo, OSF, PhilPapers, and SSRN.</p>\n<p><a href=\"https://orcid.org/0009-0004-7737-5094\">ORCID: 0009-0004-7737-5094</a></p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -307,7 +260,7 @@
     "source_snapshot": "source/20100139.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "https://hcommons.org/members/dorianvale/",
@@ -432,7 +385,7 @@
   ],
   "extent": "1 digital file; 506516 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -605,29 +558,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "20100139",
-    "title": "A Quantitative Analysis of Critical Posture in Art Writing, 1980-2025 (Dataset - 20 Critical Texts 1980–2025) v.2",
-    "accession": "MOO-CAT-012",
-    "pdf_url": "../assets/documents/20100139.pdf",
-    "source_url": "https://zenodo.org/api/records/20100139/files/A%20Quantitative%20Analysis%20of%20Critical%20Posture%20in%20Art%20Writing,%201981%E2%80%932025%20(v.2).pdf/content",
-    "zenodo_url": "https://zenodo.org/records/20100139",
-    "source_filename": "A Quantitative Analysis of Critical Posture in Art Writing, 1981–2025 (v.2).pdf",
-    "checksum": "md5:10d88e31592df0f1a2470ec95b96bb1c",
-    "sha256": "223c4cf7b6d70c207c37d38df3165b553eb589743cc5ad6d658c7a1c49412c92",
-    "bytes": 506516,
-    "page_count": 45,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 45,
   "field_assertions": [
     {
       "field": "title",
@@ -635,35 +611,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "A Quantitative Analysis of Critical Posture in Art Writing, 1980-2025 (Dataset - 20 Critical Texts 1980–2025) v.2",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.20100139",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026-02-09",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.18205642",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "creators",
@@ -676,7 +652,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -757,7 +733,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -767,7 +743,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -783,35 +759,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-05-09T19:05:37.382757+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-10-22T19:57:04.870933+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/20100139",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -819,7 +788,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -827,7 +796,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -835,7 +804,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -864,7 +833,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -877,21 +846,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
-      "value": "Essays & research",
+      "value": "Methodology",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
@@ -900,7 +869,7 @@
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -908,7 +877,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -916,7 +885,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -926,7 +895,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -934,7 +903,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -959,7 +928,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -979,7 +948,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "contributor_roles",
@@ -996,7 +965,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20100139",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -1008,9 +977,17 @@
         "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "status": "institutional_context_relationship",
@@ -1026,9 +1003,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1049,7 +1027,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "status": "institutional_context_relationship",
@@ -1065,9 +1050,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1085,7 +1071,7 @@
           "url": "vocabulary.html#art-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:art-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Art Criticism"
           ],
@@ -1104,7 +1090,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1114,7 +1100,7 @@
           "url": "vocabulary.html#research-methods",
           "persistent_id": "urn:museum-of-one:vocabulary:research-methods",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Procedures for conducting, documenting, or evaluating an inquiry.",
           "scope_note": "Use for methodological discussion; narrower local terms distinguish coding, agreement, and exploratory study.",
@@ -1132,7 +1118,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1142,7 +1128,7 @@
           "url": "vocabulary.html#critical-language",
           "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The terms and linguistic choices through which critical claims are made.",
           "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1159,7 +1145,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1169,7 +1155,7 @@
           "url": "vocabulary.html#pilot-study",
           "persistent_id": "urn:museum-of-one:vocabulary:pilot-study",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "An exploratory study used to investigate a research approach on a limited sample.",
           "scope_note": "For this corpus, retain the source qualification that the quantitative study is a single-coder pilot; do not imply independent validation.",
@@ -1185,7 +1171,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1203,7 +1189,7 @@
           "url": "vocabulary.html#genre-dataset",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-dataset",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Datasets"
           ],
@@ -1219,7 +1205,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1257,7 +1243,7 @@
         },
         "arrangement": {
           "status": "local_editorial",
-          "grouping": "Essays & research",
+          "grouping": "Methodology",
           "statement": "A browsing grouping, not an original fonds or archival series."
         },
         "responsible_service": {
@@ -1406,6 +1392,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1426,9 +1456,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1446,9 +1477,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1483,6 +1515,35 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "alternate_identifiers",
+      "value": [
+        {
+          "identifier": "https://works.hcommons.org/records/xv2j2-g6927",
+          "scheme": "url"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100139",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100139",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:28:45.728898+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20100139",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1540,6 +1601,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "20100139",
+    "title": "A Quantitative Analysis of Critical Posture in Art Writing, 1980-2025 (Dataset - 20 Critical Texts 1980–2025) v.2",
+    "accession": "MOO-CAT-012",
+    "pdf_url": "../assets/documents/20100139.pdf",
+    "source_url": "https://zenodo.org/api/records/20100139/files/A%20Quantitative%20Analysis%20of%20Critical%20Posture%20in%20Art%20Writing,%201981%E2%80%932025%20(v.2).pdf/content",
+    "zenodo_url": "https://zenodo.org/records/20100139",
+    "source_filename": "A Quantitative Analysis of Critical Posture in Art Writing, 1981–2025 (v.2).pdf",
+    "checksum": "md5:10d88e31592df0f1a2470ec95b96bb1c",
+    "sha256": "223c4cf7b6d70c207c37d38df3165b553eb589743cc5ad6d658c7a1c49412c92",
+    "bytes": 506516,
+    "page_count": 45,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 45,
   "osf_copy": {
     "archive_id": "20100139",
     "edition_doi": "10.5281/zenodo.20100139",
@@ -1562,9 +1644,17 @@
       "source_url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1577,7 +1667,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1589,7 +1686,7 @@
       "url": "vocabulary.html#art-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:art-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Art Criticism"
       ],
@@ -1608,7 +1705,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1618,7 +1715,7 @@
       "url": "vocabulary.html#research-methods",
       "persistent_id": "urn:museum-of-one:vocabulary:research-methods",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Procedures for conducting, documenting, or evaluating an inquiry.",
       "scope_note": "Use for methodological discussion; narrower local terms distinguish coding, agreement, and exploratory study.",
@@ -1636,7 +1733,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1646,7 +1743,7 @@
       "url": "vocabulary.html#critical-language",
       "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The terms and linguistic choices through which critical claims are made.",
       "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1663,7 +1760,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1673,7 +1770,7 @@
       "url": "vocabulary.html#pilot-study",
       "persistent_id": "urn:museum-of-one:vocabulary:pilot-study",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "An exploratory study used to investigate a research approach on a limited sample.",
       "scope_note": "For this corpus, retain the source qualification that the quantitative study is a single-coder pilot; do not imply independent validation.",
@@ -1689,7 +1786,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1701,7 +1798,7 @@
       "url": "vocabulary.html#genre-dataset",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-dataset",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Datasets"
       ],
@@ -1717,17 +1814,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -1759,7 +1855,7 @@
     },
     "arrangement": {
       "status": "local_editorial",
-      "grouping": "Essays & research",
+      "grouping": "Methodology",
       "statement": "A browsing grouping, not an original fonds or archival series."
     },
     "responsible_service": {
@@ -1810,9 +1906,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1830,9 +1927,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/a-quantitative-analysis-of-critical-posture-in-art-writing-1980-2025-dataset-20-critical-texts-1980-2025/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

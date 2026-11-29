@@ -166,6 +166,12 @@
       "relation": "references",
       "resource_type": "other",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://hal.science/hal-05803897",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url"
     }
   ],
   "alternate_identifiers": [],
@@ -184,7 +190,7 @@
   "source_imprint": {},
   "source_contributors": [],
   "source_created": "2026-10-17T02:14:15.319009+00:00",
-  "source_modified": "2026-10-17T06:40:32.872759+00:00",
+  "source_modified": "2026-11-10T11:41:41.513479+00:00",
   "source_description_html": "<p>This working paper develops a claim-specific criterion of historical answerability through engagement with Reiko Tomii&rsquo;s scholarship on operation in postwar Japanese art. It asks when evidence concerning exhibition, documentation, and artistic organization requires an art-historical account to reconsider the boundary of the work it claims to explain.</p>\n<p>The principal case is Shiraga Kazuo&rsquo;s Challenging Mud. Tomii&rsquo;s accounts of material preparation and anticipated display are read beside Namiko Kunimoto&rsquo;s analysis of action, object, agency, and selfhood. Further investigations address press presentation and photographic selection, Hi Red Center and GUN, conditions of authorization, and the differentiation of events and photographic records in museum cataloguing. The comparison does not presume a disagreement between Tomii and Kunimoto or equate evidence of preparation with complete predetermination.</p>\n<p>The method distinguishes attribution, justification, and historical accuracy. Before evaluating a challenge, it fixes a proposition&rsquo;s referent, meaning, scope, certainty, and evidential basis. Retention, limitation, revision, and suspension identify possible consequences of evidence without becoming compulsory stages or an aesthetic scoring system. The analysis separates a supported preparation-display relation from stronger claims about intention and distinguishes documentation&rsquo;s original public operation from the reach of its later historical testimony.</p>\n<p>The contribution is a disciplined account of inferential reach within the historical problems Tomii&rsquo;s research makes visible. It also refines the application of restraint in Post-Interpretive Criticism: the amount of explanation cannot be prescribed before its evidential function is examined. This is a source-critical study of published arguments, not an independently inspected archival reconstruction or an empirical study of museum audiences. The criterion remains open to further cases and scholarly revision.</p>\n<p>Research Working Paper No. 1. Version 1.0. 10 pages.</p>\n<p>Independent working paper by Dorian Vale, developed following discussion and feedback from Reiko Tomii. Tomii is not a coauthor. Her feedback is not represented as endorsement or formal peer review. Private correspondence and meeting records are not reproduced.</p>\n<p>Research programme and detailed study overview: https://www.museumofone.art/reiko-tomii/&nbsp;</p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -197,98 +203,226 @@
       "accession"
     ],
     "source_snapshot": "source/23428974.json",
-    "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
+    "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04.",
+    "metadata_refresh": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://zenodo.org/api/records/23428974",
+      "source_modified": "2026-11-10T11:41:41.513479+00:00",
+      "source_snapshot": "source/23428974-2026-11-11.json",
+      "source_snapshot_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/23428974-2026-11-11.json",
+      "source_snapshot_sha256": "f5f001d984019fe1b709460c5a6a0f46ff66edebc4e9f97d764549e0a41c498a",
+      "original_snapshot_preserved": "source/23428974.json",
+      "original_snapshot_sha256": "79d02c6e5c7023798bb537b3218c0ae667c037330d593428a6c9751661b8eefe",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "fields": [
+        "related_identifiers",
+        "relations",
+        "source_modified",
+        "source_review",
+        "record_reviewed"
+      ],
+      "note": "Typed repository relationships reconciled on the same deposited edition. Original source snapshot, PDF bytes, creator statement, principal title, DOI, concept DOI, version, rights and publication date remain unchanged."
+    },
+    "repository_copy_review": {
+      "reviewed": "2026-11-11",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "note": "Verified public access records are linked to the existing selected edition. Original source snapshots, DOI, concept DOI, title, authorship, contribution roles, scholarly version, publication date, rights and original PDF remain unchanged.",
+      "additional_representation_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+      "kcworks_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json"
+    },
+    "institutional_metadata_review": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://www.museumofone.art/answerability/",
+      "source_sha256": "ec75a409dd82cb5f79c68de6bdbf3bfef32e774c0b7da6889c5a90f84878b53a",
+      "retrieved_at": "2026-11-11T14:49:23.319136+00:00",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json",
+      "fields": [
+        "institutional_metadata",
+        "research context",
+        "authorship and publisher responsibility",
+        "repository access links"
+      ],
+      "note": "The public publisher record preserves its original scholarly title, edition date, genre, DOI, rights and PDF while making source-backed roles, research context and repository/archive access explicit. Website modification time is not used as a scholarly publication date."
+    }
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-11",
   "relations": [
     {
       "identifier": "https://www.museumofone.art/reiko-tomii/",
       "relation": "isDescribedBy",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://www.museumofone.art/answerability/",
       "relation": "isDescribedBy",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://www.museumofone.art/research-working-papers/",
       "relation": "isPartOf",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "10.22501/rc.4965738",
       "relation": "isVariantFormOf",
       "resource_type": "publication-workingpaper",
-      "scheme": "doi"
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://www.historians.org/resource/statement-on-standards-of-professional-conduct/",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "10.1111/j.1467-8365.2012.00951.x",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "doi"
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://www.moma.org/collection/works/127373",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://www.aaa-a.org/programs/conversation-with-reiko-tomii",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://www.aaa-a.org/programs/i-challenged-mud-after",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "https://field-journal.com/issue-7/localizing-socially-engaged-art-some-observations-on-collective-operations-in-prewar-and-postwar-japan/",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "url"
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "10.37050/wpc-co-01_05",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "doi"
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "10.1017/CBO9780511498381",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "doi"
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/23428974"
     },
     {
       "identifier": "10.5281/zenodo.18104019",
       "relation": "references",
       "resource_type": "other",
-      "scheme": "doi"
+      "scheme": "doi",
+      "source_url": "https://zenodo.org/api/records/23428974"
+    },
+    {
+      "identifier": "https://hal.science/hal-05803897",
+      "relation": "isDescribedBy",
+      "resource_type": "other",
+      "scheme": "url",
+      "source_url": "https://zenodo.org/api/records/23428974"
+    },
+    {
+      "identifier": "https://osf.io/zhnre/files/pd958",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://osf.io/download/pd958/",
+      "evidence_scope": "exact_edition",
+      "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work."
+    },
+    {
+      "identifier": "https://philarchive.org/rec/VALAED-3",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://philarchive.org/rec/VALAED-3",
+      "note": "Existing record retains an earlier DOCX and links the publisher PDF. The DOCX is a variant access representation, not a byte-identical copy of the preserved PDF. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity."
+    },
+    {
+      "identifier": "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+      "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."
+    },
+    {
+      "identifier": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+      "evidence_scope": "exact_edition",
+      "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+    },
+    {
+      "identifier": "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+      "evidence_scope": "exact_edition",
+      "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9."
+    },
+    {
+      "identifier": "https://archive.org/details/answerability-working-paper-01-v-1-0",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/metadata/answerability-working-paper-01-v-1-0",
+      "note": "Public Internet Archive bibliographic item and file listing. File identity is independently established by the separately linked, checksum-verified PDF."
+    },
+    {
+      "identifier": "https://works.hcommons.org/records/ft9g1-z8j46",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/ft9g1-z8j46",
+      "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+    },
+    {
+      "identifier": "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content",
+      "evidence_scope": "exact_edition",
+      "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9. No new record DOI or file version is implied."
     }
   ],
   "institutional_metadata": {
     "title": "Answerability: Exhibition, Documentation, and Historical Evidence in Postwar Japanese Art",
     "author": "Dorian Vale",
     "web_publication": "2026-10-17T05:27:38.000Z",
-    "web_updated": "2026-11-02T20:40:46.000Z",
+    "web_updated": "2026-11-11T14:48:40.000Z",
     "linked_zenodo_dois": [
       "10.5281/zenodo.23428974"
     ],
-    "reviewed": "2026-11-04",
+    "reviewed": "2026-11-11",
     "source_url": "https://www.museumofone.art/answerability/"
   },
   "research_programmes": [
@@ -309,7 +443,7 @@
   ],
   "extent": "1 digital file; 208809 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-11",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -373,6 +507,81 @@
       "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.",
       "sources": [
         "https://zenodo.org/records/23428974"
+      ]
+    },
+    {
+      "event_id": "repository-links-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Reconcile current typed repository relationships on the existing deposited edition",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+      "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+      "fields": [
+        "related_identifiers",
+        "relations",
+        "source_modified",
+        "source_review",
+        "record_reviewed",
+        "provenance.metadata_refresh"
+      ],
+      "sources": [
+        "https://zenodo.org/api/records/23428974",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/23428974-2026-11-11.json",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+      ],
+      "note": "HAL is a bibliographic notice, not evidence of a hosted full-text copy. The existing Research Catalogue relation remains isVariantFormOf; no new DOI is registered."
+    },
+    {
+      "event_id": "cross-repository-access-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Link independently verified repository access records for the existing edition",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+      "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+      "fields": [
+        "relations",
+        "field_assertions",
+        "source_review",
+        "provenance.repository_copy_review",
+        "record_reviewed"
+      ],
+      "sources": [
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+        "https://osf.io/zhnre/files/pd958",
+        "https://osf.io/download/pd958/",
+        "https://api.osf.io/v2/custom_file_metadata_records/pd958/",
+        "https://philarchive.org/rec/VALAED-3",
+        "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+        "https://www.researchcatalogue.net/researches/4965738",
+        "https://doi.org/10.22501/rc.4965738",
+        "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+        "https://archive.org/details/answerability-working-paper-01-v-1-0",
+        "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+        "https://archive.org/metadata/answerability-working-paper-01-v-1-0",
+        "https://hal.science/hal-05803897",
+        "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+        "https://works.hcommons.org/records/ft9g1-z8j46",
+        "https://works.hcommons.org/api/records/ft9g1-z8j46",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+        "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content"
+      ],
+      "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+    },
+    {
+      "event_id": "publisher-record-alignment-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+      "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+      "fields": [
+        "institutional_metadata",
+        "provenance.institutional_metadata_review"
+      ],
+      "sources": [
+        "https://www.museumofone.art/answerability/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
       ]
     },
     {
@@ -484,27 +693,6 @@
       ]
     }
   ],
-  "reading_copy": {
-    "id": "23428974",
-    "title": "Answerability: Exhibition, Documentation, and Historical Evidence in Postwar Japanese Art",
-    "accession": "MOO-CAT-006",
-    "pdf_url": "../assets/documents/23428974.pdf",
-    "source_url": "https://zenodo.org/api/records/23428974/files/Answerability_Working_Paper_01_v1_0.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/23428974",
-    "source_filename": "Answerability_Working_Paper_01_v1_0.pdf",
-    "checksum": "md5:908dc7989ef983324ddcba78684aee12",
-    "sha256": "079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9",
-    "bytes": 208809,
-    "page_count": 10,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
-      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 10,
   "field_assertions": [
     {
       "field": "title",
@@ -512,42 +700,42 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_title",
       "value": "Answerability: Exhibition, Documentation, and Historical Evidence in Postwar Japanese Art",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.23428974",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "date",
       "value": "2026-10-17",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "version",
       "value": "1.0",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.23428973",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "creators",
@@ -560,7 +748,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "keywords",
@@ -602,14 +790,14 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "language",
       "value": "eng",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "license",
@@ -619,7 +807,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "files",
@@ -635,35 +823,35 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_created",
       "value": "2026-10-17T02:14:15.319009+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_modified",
-      "value": "2026-10-17T06:40:32.872759+00:00",
+      "value": "2026-11-10T11:41:41.513479+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-11",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-11",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "author",
@@ -671,7 +859,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "publisher",
@@ -679,7 +867,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "orcid",
@@ -687,7 +875,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "orcid_authority",
@@ -716,7 +904,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "subjects",
@@ -729,21 +917,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "collection",
       "value": "Essays & research",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/answerability/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "date_precision",
@@ -751,7 +939,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "medium",
@@ -759,7 +947,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "digital_formats",
@@ -769,7 +957,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "extent",
@@ -777,7 +965,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "digital_extent",
@@ -802,7 +990,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "identifier_validation",
@@ -822,7 +1010,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "contributor_roles",
@@ -839,7 +1027,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23428974",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "research_programme:https://www.museumofone.art/reiko-tomii/",
@@ -854,7 +1042,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -866,9 +1054,17 @@
         "source_url": "https://www.museumofone.art/answerability/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/answerability/",
       "status": "institutional_context_relationship",
@@ -884,9 +1080,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/answerability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -907,7 +1104,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/answerability/",
       "status": "institutional_context_relationship",
@@ -923,9 +1127,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/answerability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -943,9 +1148,17 @@
         "source_url": "https://www.museumofone.art/answerability/",
         "note": "The abstract identifies Shiraga Kazuo’s Challenging Mud as the principal case.",
         "variants": [
-          "Kazuo Shiraga"
+          "Kazuo Shiraga",
+          "白髪一雄"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Shiraga Kazuo"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/answerability/",
       "status": "institutional_context_relationship",
@@ -961,9 +1174,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/answerability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Shiraga Kazuo"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -981,7 +1195,14 @@
         "source_url": "https://www.museumofone.art/answerability/",
         "note": "The paper engages Tomii’s scholarship and records discussion and feedback. The source explicitly states that Tomii is not a coauthor and that no blanket endorsement or formal peer review is implied.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Reiko Tomii"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/answerability/",
       "status": "institutional_context_relationship",
@@ -997,9 +1218,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/answerability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Reiko Tomii"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1017,7 +1239,14 @@
         "source_url": "https://www.museumofone.art/answerability/",
         "note": "The abstract identifies Kunimoto’s analysis as scholarship read alongside Tomii’s work; no coauthorship is asserted.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Namiko Kunimoto"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/answerability/",
       "status": "institutional_context_relationship",
@@ -1033,9 +1262,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/answerability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Namiko Kunimoto"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1053,7 +1283,14 @@
         "source_url": "https://www.museumofone.art/answerability/",
         "note": "The abstract identifies the title and artist. Different executions and the relationship between action and displayed result are examined in the paper; this record does not merge those events into a single documented object.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/answerability/",
+          "precision": "named occurrence",
+          "text_quote": "Challenging Mud"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/answerability/",
       "status": "institutional_context_relationship",
@@ -1069,9 +1306,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/answerability/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Challenging Mud"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1089,7 +1327,7 @@
           "url": "vocabulary.html#postwar-japanese-art",
           "persistent_id": "urn:museum-of-one:vocabulary:postwar-japanese-art",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Art in Japan considered in relation to the period after the Second World War.",
           "scope_note": "A contextual historical access point. The item description identifies the practices and dates actually discussed.",
@@ -1103,7 +1341,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1113,7 +1351,7 @@
           "url": "vocabulary.html#historical-evidence",
           "persistent_id": "urn:museum-of-one:vocabulary:historical-evidence",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Evidence used to support or constrain accounts of past artistic activity.",
           "scope_note": "Use for methodological discussion of what an art-historical claim can substantiate.",
@@ -1129,7 +1367,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1139,7 +1377,7 @@
           "url": "vocabulary.html#exhibition-histories",
           "persistent_id": "urn:museum-of-one:vocabulary:exhibition-histories",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Exhibition history"
           ],
@@ -1157,7 +1395,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1167,7 +1405,7 @@
           "url": "vocabulary.html#documentation",
           "persistent_id": "urn:museum-of-one:vocabulary:documentation",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The recording and preservation of information about art, events, or practices.",
           "scope_note": "Use for discussion of documentary processes and their limitations; related to Documentary evidence.",
@@ -1184,7 +1422,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1202,7 +1440,7 @@
           "url": "vocabulary.html#genre-working-paper",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Working papers"
           ],
@@ -1218,7 +1456,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1296,6 +1534,81 @@
           "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.",
           "sources": [
             "https://zenodo.org/records/23428974"
+          ]
+        },
+        {
+          "event_id": "repository-links-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Reconcile current typed repository relationships on the existing deposited edition",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared current public Zenodo metadata with the preserved initial source response and verified unchanged edition identifiers and PDF fixity",
+          "date_kind": "Local catalogue metadata review; not a new publication, deposit, edition or acquisition date",
+          "fields": [
+            "related_identifiers",
+            "relations",
+            "source_modified",
+            "source_review",
+            "record_reviewed",
+            "provenance.metadata_refresh"
+          ],
+          "sources": [
+            "https://zenodo.org/api/records/23428974",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/23428974-2026-11-11.json",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json"
+          ],
+          "note": "HAL is a bibliographic notice, not evidence of a hosted full-text copy. The existing Research Catalogue relation remains isVariantFormOf; no new DOI is registered."
+        },
+        {
+          "event_id": "cross-repository-access-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Link independently verified repository access records for the existing edition",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+          "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+          "fields": [
+            "relations",
+            "field_assertions",
+            "source_review",
+            "provenance.repository_copy_review",
+            "record_reviewed"
+          ],
+          "sources": [
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+            "https://osf.io/zhnre/files/pd958",
+            "https://osf.io/download/pd958/",
+            "https://api.osf.io/v2/custom_file_metadata_records/pd958/",
+            "https://philarchive.org/rec/VALAED-3",
+            "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+            "https://www.researchcatalogue.net/researches/4965738",
+            "https://doi.org/10.22501/rc.4965738",
+            "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+            "https://archive.org/details/answerability-working-paper-01-v-1-0",
+            "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+            "https://archive.org/metadata/answerability-working-paper-01-v-1-0",
+            "https://hal.science/hal-05803897",
+            "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+            "https://works.hcommons.org/records/ft9g1-z8j46",
+            "https://works.hcommons.org/api/records/ft9g1-z8j46",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+            "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content"
+          ],
+          "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+        },
+        {
+          "event_id": "publisher-record-alignment-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+          "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+          "fields": [
+            "institutional_metadata",
+            "provenance.institutional_metadata_review"
+          ],
+          "sources": [
+            "https://www.museumofone.art/answerability/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
           ]
         },
         {
@@ -1450,9 +1763,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/answerability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1470,9 +1784,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/answerability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1490,9 +1805,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/answerability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Shiraga Kazuo"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1510,9 +1826,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/answerability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Reiko Tomii"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1530,9 +1847,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/answerability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Namiko Kunimoto"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1550,9 +1868,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/answerability/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Challenging Mud"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1574,7 +1893,7 @@
               "10.5281/zenodo.23428974"
             ]
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-11",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1584,6 +1903,181 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "relations",
+      "value": [
+        {
+          "identifier": "https://www.museumofone.art/reiko-tomii/",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://www.museumofone.art/answerability/",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://www.museumofone.art/research-working-papers/",
+          "relation": "isPartOf",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "10.22501/rc.4965738",
+          "relation": "isVariantFormOf",
+          "resource_type": "publication-workingpaper",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://www.historians.org/resource/statement-on-standards-of-professional-conduct/",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "10.1111/j.1467-8365.2012.00951.x",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://www.moma.org/collection/works/127373",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://www.aaa-a.org/programs/conversation-with-reiko-tomii",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://www.aaa-a.org/programs/i-challenged-mud-after",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://field-journal.com/issue-7/localizing-socially-engaged-art-some-observations-on-collective-operations-in-prewar-and-postwar-japan/",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "10.37050/wpc-co-01_05",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "10.1017/CBO9780511498381",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "10.5281/zenodo.18104019",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "doi",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://hal.science/hal-05803897",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url",
+          "source_url": "https://zenodo.org/api/records/23428974"
+        },
+        {
+          "identifier": "https://osf.io/zhnre/files/pd958",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://osf.io/download/pd958/",
+          "evidence_scope": "exact_edition",
+          "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work."
+        },
+        {
+          "identifier": "https://philarchive.org/rec/VALAED-3",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://philarchive.org/rec/VALAED-3",
+          "note": "Existing record retains an earlier DOCX and links the publisher PDF. The DOCX is a variant access representation, not a byte-identical copy of the preserved PDF. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity."
+        },
+        {
+          "identifier": "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.academia.edu/179095266/Answerability_Exhibition_Documentation_and_Historical_Evidence_in_Postwar_Japanese_Art",
+          "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."
+        },
+        {
+          "identifier": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965738&simple-media=4965754",
+          "evidence_scope": "exact_edition",
+          "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+        },
+        {
+          "identifier": "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/download/answerability-working-paper-01-v-1-0/Answerability_Working_Paper_01_v1_0.pdf",
+          "evidence_scope": "exact_edition",
+          "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9."
+        },
+        {
+          "identifier": "https://archive.org/details/answerability-working-paper-01-v-1-0",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/metadata/answerability-working-paper-01-v-1-0",
+          "note": "Public Internet Archive bibliographic item and file listing. File identity is independently established by the separately linked, checksum-verified PDF."
+        },
+        {
+          "identifier": "https://works.hcommons.org/records/ft9g1-z8j46",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/ft9g1-z8j46",
+          "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+        },
+        {
+          "identifier": "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/ft9g1-z8j46/files/Answerability_Working_Paper_01_v1_0.pdf/content",
+          "evidence_scope": "exact_edition",
+          "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 208809 bytes; SHA-256 079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9. No new record DOI or file version is implied."
+        }
+      ],
+      "source_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "status": "source_qualified_bibliographic_context",
+      "reviewed": "2026-11-11",
+      "note": "Source-derived related identifiers and independently verified contextual relationships remain distinct. OSF is linked as an exact-edition access copy after a public download and byte-for-byte comparison with the preserved canonical PDF. This does not assign the OSF collection DOI or project-wide licence to the individual work."
     },
     {
       "field": "reading_copy",
@@ -1641,6 +2135,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "23428974",
+    "title": "Answerability: Exhibition, Documentation, and Historical Evidence in Postwar Japanese Art",
+    "accession": "MOO-CAT-006",
+    "pdf_url": "../assets/documents/23428974.pdf",
+    "source_url": "https://zenodo.org/api/records/23428974/files/Answerability_Working_Paper_01_v1_0.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/23428974",
+    "source_filename": "Answerability_Working_Paper_01_v1_0.pdf",
+    "checksum": "md5:908dc7989ef983324ddcba78684aee12",
+    "sha256": "079dcc91558e146ca7f9c204d5441c3fe6f9958ca4668700bcc0016766c75ad9",
+    "bytes": 208809,
+    "page_count": 10,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 10,
   "osf_copy": {
     "archive_id": "23428974",
     "edition_doi": "10.5281/zenodo.23428974",
@@ -1663,9 +2178,17 @@
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/answerability/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1678,7 +2201,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/answerability/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "shiraga-kazuo",
@@ -1688,9 +2218,17 @@
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "The abstract identifies Shiraga Kazuo’s Challenging Mud as the principal case.",
       "variants": [
-        "Kazuo Shiraga"
+        "Kazuo Shiraga",
+        "白髪一雄"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/answerability/",
+        "precision": "named occurrence",
+        "text_quote": "Shiraga Kazuo"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "reiko-tomii",
@@ -1700,7 +2238,14 @@
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "The paper engages Tomii’s scholarship and records discussion and feedback. The source explicitly states that Tomii is not a coauthor and that no blanket endorsement or formal peer review is implied.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/answerability/",
+        "precision": "named occurrence",
+        "text_quote": "Reiko Tomii"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "namiko-kunimoto",
@@ -1710,7 +2255,14 @@
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "The abstract identifies Kunimoto’s analysis as scholarship read alongside Tomii’s work; no coauthorship is asserted.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/answerability/",
+        "precision": "named occurrence",
+        "text_quote": "Namiko Kunimoto"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "challenging-mud",
@@ -1720,7 +2272,14 @@
       "source_url": "https://www.museumofone.art/answerability/",
       "note": "The abstract identifies the title and artist. Different executions and the relationship between action and displayed result are examined in the paper; this record does not merge those events into a single documented object.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/answerability/",
+        "precision": "named occurrence",
+        "text_quote": "Challenging Mud"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1732,7 +2291,7 @@
       "url": "vocabulary.html#postwar-japanese-art",
       "persistent_id": "urn:museum-of-one:vocabulary:postwar-japanese-art",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Art in Japan considered in relation to the period after the Second World War.",
       "scope_note": "A contextual historical access point. The item description identifies the practices and dates actually discussed.",
@@ -1746,7 +2305,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1756,7 +2315,7 @@
       "url": "vocabulary.html#historical-evidence",
       "persistent_id": "urn:museum-of-one:vocabulary:historical-evidence",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Evidence used to support or constrain accounts of past artistic activity.",
       "scope_note": "Use for methodological discussion of what an art-historical claim can substantiate.",
@@ -1772,7 +2331,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1782,7 +2341,7 @@
       "url": "vocabulary.html#exhibition-histories",
       "persistent_id": "urn:museum-of-one:vocabulary:exhibition-histories",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Exhibition history"
       ],
@@ -1800,7 +2359,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1810,7 +2369,7 @@
       "url": "vocabulary.html#documentation",
       "persistent_id": "urn:museum-of-one:vocabulary:documentation",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The recording and preservation of information about art, events, or practices.",
       "scope_note": "Use for discussion of documentary processes and their limitations; related to Documentary evidence.",
@@ -1827,7 +2386,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1839,7 +2398,7 @@
       "url": "vocabulary.html#genre-working-paper",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Working papers"
       ],
@@ -1855,17 +2414,18 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-11",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "repository-links-reconciliation-2026-11-11",
+      "cross-repository-access-reconciliation-2026-11-11",
+      "publisher-record-alignment-2026-11-11"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -1966,9 +2526,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1986,9 +2547,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2006,9 +2568,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Shiraga Kazuo"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2026,9 +2589,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Reiko Tomii"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2046,9 +2610,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Namiko Kunimoto"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2066,9 +2631,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/answerability/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Challenging Mud"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2090,7 +2656,7 @@
           "10.5281/zenodo.23428974"
         ]
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-11",
       "reviewer": null,
       "unknowns": [
         "reviewer"

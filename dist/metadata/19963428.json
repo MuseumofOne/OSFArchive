@@ -9,11 +9,13 @@
     {
       "name": "Vale, Dorian",
       "affiliation": "Museum of One",
-      "orcid": "0009-0004-7737-5094"
-    },
-    {
-      "name": "Museum of One",
-      "affiliation": null
+      "orcid": "0009-0004-7737-5094",
+      "identifiers": [
+        {
+          "identifier": "0000000528819744",
+          "scheme": "isni"
+        }
+      ]
     }
   ],
   "doi": "10.5281/zenodo.19963428",
@@ -132,11 +134,11 @@
   "institutional_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
   "corroboration": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
   "discrepancies": [
-    "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately."
+    "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged."
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -222,22 +224,8 @@
   ],
   "alternate_identifiers": [
     {
-      "identifier": "2819-7232"
-    },
-    {
-      "identifier": "0000000528819728"
-    },
-    {
-      "identifier": "0000000528819787"
-    },
-    {
-      "identifier": "0000000528819744"
-    },
-    {
-      "identifier": "https://www.museumofone.art"
-    },
-    {
-      "identifier": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/"
+      "identifier": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+      "scheme": "url"
     }
   ],
   "source_references": [
@@ -262,9 +250,21 @@
     "title": "Journal of Post-Interpretive Criticism"
   },
   "source_imprint": null,
-  "source_contributors": [],
+  "source_contributors": [
+    {
+      "name": "Museum of One",
+      "affiliation": null,
+      "identifiers": [
+        {
+          "identifier": "0000000528819728",
+          "scheme": "isni"
+        }
+      ],
+      "type": "Hosting institution"
+    }
+  ],
   "source_created": "2026-05-02T00:09:25.313806+00:00",
-  "source_modified": "2026-05-02T00:09:25.743533+00:00",
+  "source_modified": "2026-11-13T16:26:43.813153+00:00",
   "source_description_html": "<p class=\"p1\"><em>The Curator&rsquo;s Shadow: The Unspoken Authorship Behind Neutrality</em> examines the persistent fiction of curatorial neutrality within modern and contemporary museology, reframing the curator as an invisible yet decisive author of the exhibitionary encounter. Drawing on historical analysis from Enlightenment-era taxonomic displays to contemporary global curatorial practice, the article argues that neutrality operates not as absence, but as a rhetorical and institutional posture that conceals authorship while intensifying its power. Through a Post-Interpretive Criticism framework, the exhibition is reconceived as a spatial text in which sequencing, lighting, distance, and omission function as syntactic and ethical decisions rather than logistical ones.</p>\n<p class=\"p1\">The study traces how curatorial authority evolved from custodianship of objects to governance of narrative, revealing the exhibition as a structured field of visibility shaped by ideological, architectural, and institutional inheritances, including colonial epistemologies and modernist claims to universality. By analyzing the curatorial role as a form of &ldquo;moral choreography,&rdquo; the article foregrounds how exhibition design mediates the viewer&rsquo;s encounter with trauma, beauty, and knowledge, determining whether the experience produces reverence, detachment, or consumption.</p>\n<p class=\"p1\">Engaging key figures such as Harald Szeemann, Okwui Enwezor, and Hans-Ulrich Obrist, the article situates the shift from curatorial invisibility to auteurship, identifying the contemporary challenge as neither neutrality nor self-display, but the cultivation of disciplined authorship. Within this context, Post-Interpretive Criticism proposes an ethical reorientation: the curator as witness rather than interpreter, whose task is to preserve the conditions of meaning rather than impose it.</p>\n<p class=\"p1\">The article further introduces the concept of &ldquo;curatorial shadow&rdquo; as a diagnostic lens for evaluating institutional power, where silence, absence, and spatial arrangement are treated as forms of authorship with measurable ethical consequences. It argues for a redefinition of neutrality as ego-restraint rather than objectivity, and for the transformation of exhibition-making into an ethics of care grounded in humility, proximity, and responsibility.</p>\n<p class=\"p2\">Ultimately, the article positions curatorial practice as a threshold condition&mdash;an act of structuring encounter without closure&mdash;where the success of an exhibition is measured not by the clarity of its message, but by its capacity to sustain the viewer&rsquo;s presence without domination. In doing so, it contributes to the broader Post-Interpretive movement by extending its principles beyond criticism into the architecture of display, offering a philosophical and methodological foundation for ethically attuned exhibition-making in the twenty-first century.</p>\n<p class=\"p1\">Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen. This name is used for all official publications, essays, and theoretical works indexed through DOI-linked repositories including Zenodo, OSF, PhilPapers, and SSRN.</p>\n<p class=\"p1\">Post-Interpretive Criticism, Stillmark Theory, Message-Transfer Theory, MTT, Misplacement, Displacement, Aesthetic Displacement Theory, Theory of Misplacement, Absential Aesthetics, Witness Aesthetics, Adab for Art, Hauntmark Theory, Spiritual Criticism, Presence-Based Criticism, Custodianship of Art, Art as Ontology, Aesthetic Recursion Theory, Aesthetic Recursion, Viewer as Evidence Theory, Restraint in front of art, Moral proximity, Interpretive silence, Erasure as ethics, Temporal scarcity, Silence as method, Ontology of beauty, Aesthetic mercy, Language as violence, Art encounter ethics, Epistemology of witness, Philosophy of Art, Aesthetics, Art Theory, Contemporary Aesthetics, Comparative Aesthetics, Phenomenology and Art, Ethics in Art Criticism, Interpretation and Meaning, Criticism and Reception Theory, Epistemology of Art, Visual Culture Studies, Dorian Vale, Founder of Post-Interpretive Criticism, Post-Aesthetic Critic, Independent Philosopher of Art, Museum of One, Art Writer and Theorist, Aesthetic Philosopher, Custodian of Witness Aesthetics, Spiritual Aesthetics Movement, The Doctrine of Post-Interpretive Criticism, The Custodian&rsquo;s Oath, The Canon of Witnesses, Art as Truth, Art as Presence, The Viewer as Evidence, Interpretation vs. Witnessing, Language as Custody, Erasure as Afterlife, Museum of One Manifesto, Alternative art criticism, New art criticism movement, Ethical art theory, Criticism beyond interpretation, Slow looking philosophy, Quiet philosophy of art, Radical art restraint, Witness over interpretation, Interpretive Restraint, The Journal of Post-Interpretive criticism, The Journal of Post-Interpretive criticism ISSN 2819-7232), The Journal of Post-Interpretive Criticism (<span class=\"s1\">Q136530009), </span>&nbsp;<span class=\"s2\">Interpretive Load Index (ILI)&nbsp;</span><span class=\"s3\">(Q137709526), </span><span class=\"s2\">Viewer Displacement Ratio (VDR)&nbsp;</span><span class=\"s3\">(Q137709583)</span>&nbsp;, <span class=\"s2\">Ethical Proximity Score (EPS)&nbsp;</span><span class=\"s3\">(Q137709600)</span>&nbsp;, Institutional Alignment Indicator (IAI)&nbsp;<span class=\"s1\">(Q137709608), </span></p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -279,7 +279,7 @@
     "source_snapshot": "source/19963428.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "https://www.museumofone.art",
@@ -390,7 +390,7 @@
   ],
   "extent": "1 digital file; 400025 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -437,9 +437,9 @@
     },
     {
       "name": "Museum of One",
-      "source_category": "creator",
-      "source_role": null,
-      "role_label": "Creator (role not supplied)",
+      "source_category": "contributor",
+      "source_role": "Hosting institution",
+      "role_label": "Hosting institution",
       "affiliation_as_supplied": null,
       "source_url": "https://zenodo.org/records/19963428"
     }
@@ -571,29 +571,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "19963428",
-    "title": "The Curator's Shadow: The Unspoken Authorship Behind Neutrality.",
-    "accession": "MOO-CAT-010",
-    "pdf_url": "../assets/documents/19963428.pdf",
-    "source_url": "https://zenodo.org/api/records/19963428/files/The%20Curator%E2%80%99s%20Shadow%20%E2%80%93%20the%20unspoken%20authorship%20behind%20neutrality.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/19963428",
-    "source_filename": "The Curator’s Shadow – the unspoken authorship behind neutrality.pdf",
-    "checksum": "md5:60e68ced54424e21fcd7d42f6f3c8bf5",
-    "sha256": "020a9a33056674df08b8ac699ff0976cda380ede6e5b9684368ce8dc53c6be7c",
-    "bytes": 400025,
-    "page_count": 6,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 6,
   "field_assertions": [
     {
       "field": "title",
@@ -601,52 +624,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "The Curator's Shadow: The Unspoken Authorship Behind Neutrality.",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.19963428",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2025-05-01",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.19957859",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "creators",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "affiliation": "Museum of One",
-          "orcid": "0009-0004-7737-5094"
-        },
-        {
-          "name": "Museum of One",
-          "affiliation": null
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -732,7 +738,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -742,7 +748,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -758,35 +764,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-05-02T00:09:25.313806+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-05-02T00:09:25.743533+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19963428",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -794,7 +793,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -802,7 +801,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -810,7 +809,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -839,7 +838,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -852,30 +851,30 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Essays & research",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
       "value": [
-        "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately."
+        "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged."
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -883,7 +882,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19963428",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -891,7 +890,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19963428",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -901,7 +900,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19963428",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -909,7 +908,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19963428",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -934,7 +933,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/19963428",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -954,32 +953,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/19963428",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "contributor_roles",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": "Museum of One",
-          "source_url": "https://zenodo.org/records/19963428"
-        },
-        {
-          "name": "Museum of One",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": null,
-          "source_url": "https://zenodo.org/records/19963428"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/19963428",
-      "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-witness-material-memory/",
@@ -994,7 +968,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -1006,9 +980,17 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "status": "institutional_context_relationship",
@@ -1024,9 +1006,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1047,7 +1030,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "status": "institutional_context_relationship",
@@ -1063,9 +1053,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1083,7 +1074,14 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The essay connects Szeemann with When Attitudes Become Form; this is critical discussion, not an institutional affiliation.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Harald Szeemann"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "status": "institutional_context_relationship",
@@ -1099,9 +1097,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Harald Szeemann"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1119,7 +1118,14 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The essay connects Enwezor with Documenta 11; this is critical discussion, not an institutional affiliation.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Okwui Enwezor"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "status": "institutional_context_relationship",
@@ -1135,9 +1141,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Okwui Enwezor"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1155,7 +1162,14 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The essay names this exhibition in its discussion of Harald Szeemann and curatorial authorship.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "When Attitudes Become Form"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "status": "institutional_context_relationship",
@@ -1171,9 +1185,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "When Attitudes Become Form"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1191,7 +1206,14 @@
         "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
         "note": "The essay names this exhibition in its discussion of Okwui Enwezor and curatorial context.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "precision": "named occurrence",
+          "text_quote": "Documenta 11"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "status": "institutional_context_relationship",
@@ -1207,9 +1229,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Documenta 11"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1227,7 +1250,7 @@
           "url": "vocabulary.html#curatorial-practice",
           "persistent_id": "urn:museum-of-one:vocabulary:curatorial-practice",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The selection, organisation, and presentation of art in exhibitions.",
           "scope_note": "Use for inquiry into curatorial decisions and their effects on an encounter with art.",
@@ -1245,7 +1268,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1255,7 +1278,7 @@
           "url": "vocabulary.html#exhibition-design",
           "persistent_id": "urn:museum-of-one:vocabulary:exhibition-design",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The spatial and material arrangements through which exhibitions present works.",
           "scope_note": "Use for analysis of sequence, lighting, distance, and other presentation decisions.",
@@ -1273,7 +1296,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1283,7 +1306,7 @@
           "url": "vocabulary.html#institutional-critique",
           "persistent_id": "urn:museum-of-one:vocabulary:institutional-critique",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Critical examination of the authority and practices of art institutions.",
           "scope_note": "Use as a subject heading for inquiry into institutional framing; it does not classify a deposited essay as an artwork in that tradition.",
@@ -1299,7 +1322,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1309,7 +1332,7 @@
           "url": "vocabulary.html#authorship",
           "persistent_id": "urn:museum-of-one:vocabulary:authorship",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The attribution and exercise of creative or intellectual agency.",
           "scope_note": "Use for discussion of curatorial or critical authorship; named creators belong in agent authority records.",
@@ -1323,7 +1346,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1341,7 +1364,7 @@
           "url": "vocabulary.html#genre-journal-article",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Journal articles"
           ],
@@ -1368,7 +1391,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1555,6 +1578,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1600,9 +1667,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1620,9 +1688,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1640,9 +1709,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Harald Szeemann"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1660,9 +1730,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Okwui Enwezor"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1680,9 +1751,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "When Attitudes Become Form"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1700,9 +1772,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Documenta 11"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1734,6 +1807,100 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "alternate_identifiers",
+      "value": [
+        {
+          "identifier": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+          "scheme": "url"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19963428",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "contributor_roles",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "source_category": "creator",
+          "source_role": null,
+          "role_label": "Creator (role not supplied)",
+          "affiliation_as_supplied": "Museum of One",
+          "source_url": "https://zenodo.org/records/19963428"
+        },
+        {
+          "name": "Museum of One",
+          "source_category": "contributor",
+          "source_role": "Hosting institution",
+          "role_label": "Hosting institution",
+          "affiliation_as_supplied": null,
+          "source_url": "https://zenodo.org/records/19963428"
+        }
+      ],
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/19963428",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": "Museum of One",
+          "orcid": "0009-0004-7737-5094",
+          "identifiers": [
+            {
+              "identifier": "0000000528819744",
+              "scheme": "isni"
+            }
+          ]
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19963428",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19963428",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_contributors",
+      "value": [
+        {
+          "name": "Museum of One",
+          "affiliation": null,
+          "identifiers": [
+            {
+              "identifier": "0000000528819728",
+              "scheme": "isni"
+            }
+          ],
+          "type": "Hosting institution"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19963428",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:26:43.813153+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/19963428",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1791,6 +1958,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "19963428",
+    "title": "The Curator's Shadow: The Unspoken Authorship Behind Neutrality.",
+    "accession": "MOO-CAT-010",
+    "pdf_url": "../assets/documents/19963428.pdf",
+    "source_url": "https://zenodo.org/api/records/19963428/files/The%20Curator%E2%80%99s%20Shadow%20%E2%80%93%20the%20unspoken%20authorship%20behind%20neutrality.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/19963428",
+    "source_filename": "The Curator’s Shadow – the unspoken authorship behind neutrality.pdf",
+    "checksum": "md5:60e68ced54424e21fcd7d42f6f3c8bf5",
+    "sha256": "020a9a33056674df08b8ac699ff0976cda380ede6e5b9684368ce8dc53c6be7c",
+    "bytes": 400025,
+    "page_count": 6,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 6,
   "osf_copy": {
     "archive_id": "19963428",
     "edition_doi": "10.5281/zenodo.19963428",
@@ -1813,9 +2001,17 @@
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1828,7 +2024,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "harald-szeemann",
@@ -1838,7 +2041,14 @@
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "The essay connects Szeemann with When Attitudes Become Form; this is critical discussion, not an institutional affiliation.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+        "precision": "named occurrence",
+        "text_quote": "Harald Szeemann"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "okwui-enwezor",
@@ -1848,7 +2058,14 @@
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "The essay connects Enwezor with Documenta 11; this is critical discussion, not an institutional affiliation.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+        "precision": "named occurrence",
+        "text_quote": "Okwui Enwezor"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "when-attitudes-become-form",
@@ -1858,7 +2075,14 @@
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "The essay names this exhibition in its discussion of Harald Szeemann and curatorial authorship.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+        "precision": "named occurrence",
+        "text_quote": "When Attitudes Become Form"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "documenta-11",
@@ -1868,7 +2092,14 @@
       "source_url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
       "note": "The essay names this exhibition in its discussion of Okwui Enwezor and curatorial context.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
+        "precision": "named occurrence",
+        "text_quote": "Documenta 11"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1880,7 +2111,7 @@
       "url": "vocabulary.html#curatorial-practice",
       "persistent_id": "urn:museum-of-one:vocabulary:curatorial-practice",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The selection, organisation, and presentation of art in exhibitions.",
       "scope_note": "Use for inquiry into curatorial decisions and their effects on an encounter with art.",
@@ -1898,7 +2129,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1908,7 +2139,7 @@
       "url": "vocabulary.html#exhibition-design",
       "persistent_id": "urn:museum-of-one:vocabulary:exhibition-design",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The spatial and material arrangements through which exhibitions present works.",
       "scope_note": "Use for analysis of sequence, lighting, distance, and other presentation decisions.",
@@ -1926,7 +2157,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1936,7 +2167,7 @@
       "url": "vocabulary.html#institutional-critique",
       "persistent_id": "urn:museum-of-one:vocabulary:institutional-critique",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Critical examination of the authority and practices of art institutions.",
       "scope_note": "Use as a subject heading for inquiry into institutional framing; it does not classify a deposited essay as an artwork in that tradition.",
@@ -1952,7 +2183,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1962,7 +2193,7 @@
       "url": "vocabulary.html#authorship",
       "persistent_id": "urn:museum-of-one:vocabulary:authorship",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The attribution and exercise of creative or intellectual agency.",
       "scope_note": "Use for discussion of curatorial or critical authorship; named creators belong in agent authority records.",
@@ -1976,7 +2207,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1988,7 +2219,7 @@
       "url": "vocabulary.html#genre-journal-article",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Journal articles"
       ],
@@ -2015,17 +2246,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -2126,9 +2356,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2146,9 +2377,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2166,9 +2398,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Harald Szeemann"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2186,9 +2419,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Okwui Enwezor"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2206,9 +2440,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "When Attitudes Become Form"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2226,9 +2461,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/the-curators-shadow-the-unspoken-authorship-behind-neutrality/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Documenta 11"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

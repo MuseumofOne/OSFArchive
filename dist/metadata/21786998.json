@@ -58,7 +58,7 @@
   "discrepancies": [],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -81,7 +81,7 @@
     }
   ],
   "source_created": "2026-08-04T07:48:39.211908+00:00",
-  "source_modified": "2026-10-15T12:20:13.956799+00:00",
+  "source_modified": "2026-11-13T16:29:15.516458+00:00",
   "source_description_html": "<p><strong>Title:</strong></p>\n<p><strong>Interpretation at Risk: Post‑Interpretive Criticism After the 20th Century</strong></p>\n<p><strong>Author:</strong></p>\n<p>Dorian Vale</p>\n<p><strong>Affiliation:</strong></p>\n<p>Museum of One &mdash; Registered Archive and Independent Research Institute for Contemporary Aesthetics</p>\n<p><strong>Abstract:</strong></p>\n<p>This essay establishes Post‑Interpretive Criticism as a formal break with the dominant aesthetic consensus of the late twentieth century, which treated meaning as something produced through mediation rather than encountered through structure. Surveying post‑1950 traditions across structuralism, hermeneutics, phenomenology, critical theory, and post‑structuralism, the essay identifies a shared assumption underlying their disagreements: interpretation functions as the necessary and ethically justified ground of meaning. Post‑Interpretive Criticism rejects this premise not by proposing an alternative theory of meaning‑production, but by questioning whether production itself is the correct frame.</p>\n<p>The essay argues that interpretation is not neutral, inevitable, or inherently liberatory, but structurally hazardous. Language, when introduced prematurely or excessively, alters the proportions of the aesthetic encounter, collapsing interval, crowding distance, and displacing presence with discourse. Meaning, on this account, does not originate in interpretation but in a relational field between work and witness that possesses structure prior to mediation. Interpretation is therefore recast as an intervention rather than a foundation&mdash;one that must justify itself ethically by preserving proportion rather than overwhelming it.</p>\n<p>Positioning Post‑Interpretive Criticism against the historical conditions that necessitated interpretive excess in the post‑war period, the essay argues that contemporary aesthetics now faces the inverse problem: interpretive saturation. Where interpretation once functioned as moral responsibility, it now frequently preempts encounter, substituting commentary for perception. Drawing careful distinctions from phenomenological aesthetics, the essay emphasizes that description of experience is insufficient without a discipline governing speech. Post‑Interpretive Criticism introduces restraint as method, silence as ethical posture, and proportion as evaluative criterion.</p>\n<p>The essay concludes by outlining the institutional, pedagogical, and critical consequences of adopting Post‑Interpretive Criticism, including reduced interpretive authority, contraction of discourse, and the re‑training of attention prior to articulation. It does not argue for universal application, but claims necessity under specific contemporary conditions. Interpretation, once required, is now placed at risk&mdash;not because meaning has vanished, but because the encounter has returned as the primary site of aesthetic responsibility.</p>\n<p><strong>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen.</strong></p>\n<p>First published by Museum of One on 31 December 2025. Stable work DOI: <a href=\"https://doi.org/10.5281/zenodo.18104019\">10.5281/zenodo.18104019</a></p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -96,7 +96,7 @@
     "source_snapshot": "source/21786998.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "2819-7232",
@@ -123,7 +123,7 @@
   ],
   "extent": "1 digital file; 229568 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -317,29 +317,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "21786998",
-    "title": "Interpretation at Risk: Post-Interpretive Criticism After the 20th Century",
-    "accession": "MOO-CAT-013",
-    "pdf_url": "../assets/documents/21786998.pdf",
-    "source_url": "https://zenodo.org/api/records/21786998/files/Interpretation%20at%20Risk%20Post-Interpretive%20Criticism%20After%20the%2020th%20Century.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/21786998",
-    "source_filename": "Interpretation at Risk Post-Interpretive Criticism After the 20th Century.pdf",
-    "checksum": "md5:d18570c20f85fd773c64d6f7730443d3",
-    "sha256": "925b0b72d3349f32d6dbbc595baea96390439e36275d576a6d33fa4ce1fe3ff8",
-    "bytes": 229568,
-    "page_count": 6,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 6,
   "field_assertions": [
     {
       "field": "title",
@@ -347,35 +370,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Interpretation at Risk: Post-Interpretive Criticism After the 20th Century",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.21786998",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2025-12-31",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.18104019",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "creators",
@@ -388,7 +411,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -402,7 +425,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -412,7 +435,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -428,35 +451,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-08-04T07:48:39.211908+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-10-15T12:20:13.956799+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/21786998",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -464,7 +480,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -472,7 +488,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -480,7 +496,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -509,7 +525,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -522,21 +538,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Theory & treatises",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -544,7 +560,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -552,7 +568,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -562,7 +578,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -570,7 +586,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -595,7 +611,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -621,7 +637,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "contributor_roles",
@@ -646,7 +662,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "serial",
@@ -661,7 +677,7 @@
       "status": "source_declared_relationship",
       "source_url": "https://zenodo.org/records/21786998",
       "note": "Serial context is attached only where the repository declares the ISSN relationship.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -673,9 +689,17 @@
         "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "status": "institutional_context_relationship",
@@ -691,9 +715,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -714,7 +739,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "status": "institutional_context_relationship",
@@ -730,9 +762,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -750,7 +783,7 @@
           "url": "vocabulary.html#aesthetic-theory",
           "persistent_id": "urn:museum-of-one:vocabulary:aesthetic-theory",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Theoretical propositions about how art is encountered, understood, or valued.",
           "scope_note": "Use for explicit theoretical argument; distinguish the wider field of Aesthetics.",
@@ -766,7 +799,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -776,7 +809,7 @@
           "url": "vocabulary.html#interpretation",
           "persistent_id": "urn:museum-of-one:vocabulary:interpretation",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The production and negotiation of meaning in encounters with art.",
           "scope_note": "Use for discussion of interpretive activity and its limits; separate from the specific local Post-Interpretive Criticism framework.",
@@ -792,7 +825,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -802,7 +835,7 @@
           "url": "vocabulary.html#critical-language",
           "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The terms and linguistic choices through which critical claims are made.",
           "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -819,7 +852,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -829,7 +862,7 @@
           "url": "vocabulary.html#post-interpretive-criticism",
           "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "PIC",
             "Post Interpretive Criticism"
@@ -851,7 +884,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -869,7 +902,7 @@
           "url": "vocabulary.html#genre-journal-article",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Journal articles"
           ],
@@ -896,7 +929,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1083,6 +1116,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1103,9 +1180,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1123,9 +1201,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1157,6 +1236,22 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21786998",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:29:15.516458+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21786998",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1214,6 +1309,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "21786998",
+    "title": "Interpretation at Risk: Post-Interpretive Criticism After the 20th Century",
+    "accession": "MOO-CAT-013",
+    "pdf_url": "../assets/documents/21786998.pdf",
+    "source_url": "https://zenodo.org/api/records/21786998/files/Interpretation%20at%20Risk%20Post-Interpretive%20Criticism%20After%20the%2020th%20Century.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/21786998",
+    "source_filename": "Interpretation at Risk Post-Interpretive Criticism After the 20th Century.pdf",
+    "checksum": "md5:d18570c20f85fd773c64d6f7730443d3",
+    "sha256": "925b0b72d3349f32d6dbbc595baea96390439e36275d576a6d33fa4ce1fe3ff8",
+    "bytes": 229568,
+    "page_count": 6,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 6,
   "osf_copy": {
     "archive_id": "21786998",
     "edition_doi": "10.5281/zenodo.21786998",
@@ -1236,9 +1352,17 @@
       "source_url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1251,7 +1375,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1263,7 +1394,7 @@
       "url": "vocabulary.html#aesthetic-theory",
       "persistent_id": "urn:museum-of-one:vocabulary:aesthetic-theory",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Theoretical propositions about how art is encountered, understood, or valued.",
       "scope_note": "Use for explicit theoretical argument; distinguish the wider field of Aesthetics.",
@@ -1279,7 +1410,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1289,7 +1420,7 @@
       "url": "vocabulary.html#interpretation",
       "persistent_id": "urn:museum-of-one:vocabulary:interpretation",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The production and negotiation of meaning in encounters with art.",
       "scope_note": "Use for discussion of interpretive activity and its limits; separate from the specific local Post-Interpretive Criticism framework.",
@@ -1305,7 +1436,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1315,7 +1446,7 @@
       "url": "vocabulary.html#critical-language",
       "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The terms and linguistic choices through which critical claims are made.",
       "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1332,7 +1463,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1342,7 +1473,7 @@
       "url": "vocabulary.html#post-interpretive-criticism",
       "persistent_id": "urn:museum-of-one:vocabulary:post-interpretive-criticism",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "PIC",
         "Post Interpretive Criticism"
@@ -1364,7 +1495,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1376,7 +1507,7 @@
       "url": "vocabulary.html#genre-journal-article",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Journal articles"
       ],
@@ -1403,17 +1534,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -1496,9 +1626,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1516,9 +1647,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/interpretation-at-risk-post-interpretive-criticism-after-the-20th-century/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

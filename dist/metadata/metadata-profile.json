@@ -49,7 +49,10 @@
         "Book",
         "Journal article",
         "Working paper",
-        "Dataset"
+        "Dataset",
+        "Technical note",
+        "Research dialogue",
+        "Other"
       ]
     },
     "zenodo_url": {

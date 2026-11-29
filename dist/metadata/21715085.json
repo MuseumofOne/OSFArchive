@@ -9,11 +9,13 @@
     {
       "name": "Vale, Dorian",
       "affiliation": null,
-      "orcid": "0009-0004-7737-5094"
-    },
-    {
-      "name": "Museum of One",
-      "affiliation": null
+      "orcid": "0009-0004-7737-5094",
+      "identifiers": [
+        {
+          "identifier": "0000000528819744",
+          "scheme": "isni"
+        }
+      ]
     }
   ],
   "doi": "10.5281/zenodo.21715085",
@@ -135,12 +137,12 @@
   "institutional_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
   "corroboration": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
   "discrepancies": [
-    "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately.",
+    "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged.",
     "The Museum of One web record is dated 29 July 2026; this selected Zenodo edition gives 31 July 2026. These describe separate publication records."
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": null,
   "related_identifiers": [
     {
@@ -244,20 +246,7 @@
       "scheme": "url"
     }
   ],
-  "alternate_identifiers": [
-    {
-      "identifier": "2819-7232"
-    },
-    {
-      "identifier": "0000000528819728"
-    },
-    {
-      "identifier": "0000000528819787"
-    },
-    {
-      "identifier": "0000000528819744"
-    }
-  ],
+  "alternate_identifiers": [],
   "source_references": [
     "https://www.museumofone.art"
   ],
@@ -265,9 +254,21 @@
     "title": "Journal of Post-Interpretive Criticism"
   },
   "source_imprint": null,
-  "source_contributors": [],
+  "source_contributors": [
+    {
+      "name": "Museum of One",
+      "affiliation": null,
+      "identifiers": [
+        {
+          "identifier": "0000000528819728",
+          "scheme": "isni"
+        }
+      ],
+      "type": "Hosting institution"
+    }
+  ],
   "source_created": "2026-07-31T06:35:35.777378+00:00",
-  "source_modified": "2026-07-31T06:35:36.092919+00:00",
+  "source_modified": "2026-11-13T16:27:10.316138+00:00",
   "source_description_html": "<p class=\"p1\"><strong>Abstract</strong></p>\n<p class=\"p3\">This essay examines material deterioration in contemporary art as an ethical and aesthetic condition rather than a conservation problem. Challenging the museum&rsquo;s traditional commitment to permanence, it argues that entropy, material fatigue, and physical decay can function as intrinsic components of artistic meaning rather than accidental losses requiring restoration. Drawing upon principles of Post-Interpretive Criticism, the essay proposes that deterioration constitutes evidence of an artwork&rsquo;s temporal existence and should be approached through witnessing rather than interpretive recovery.</p>\n<p class=\"p3\">Through discussions of works by Eva Hesse, Gordon Matta-Clark, Joseph Beuys, Anselm Kiefer, Dieter Roth, Anya Gallaccio, Felix Gonzalez-Torres, and Zoe Leonard, the essay explores how unstable materials&mdash;including latex, fat, organic matter, flowers, candy, and architectural interventions&mdash;redefine the relationship between object, institution, and viewer. It argues that museums often operate within a preservation paradigm that privileges permanence, stability, and market value, while overlooking the ethical significance of material transformation. Cases of conservation intervention further reveal the tension between institutional stewardship and artistic intentions that incorporate impermanence.</p>\n<p class=\"p3\">Rather than treating physical degradation as damage or failure, the essay frames material fatigue as a visible record of time, encounter, and existence. It proposes that criticism should abandon the pursuit of hidden meanings in favor of attentive witnessing, where cracks, fading pigments, decomposition, and structural instability become legitimate aesthetic events. In this framework, decay functions not as the negation of the artwork but as part of its continuing presence.</p>\n<p class=\"p4\">By repositioning entropy as an ethical condition of viewing, the essay contributes to contemporary debates in aesthetics, conservation ethics, museum studies, material culture, and conceptual art. It advances the view that the moral responsibility of both institutions and critics is not to deny mortality through preservation alone, but to recognize impermanence as an essential dimension of artistic experience.</p>\n<ul>\n<li><span class=\"s1\"><strong>Title:</strong></span> <span class=\"s1\"><em>Art That Falls Apart: Material Fatigue as Moral Statement</em></span></li>\n<li><span class=\"s1\"><strong>Creator:</strong></span><span class=\"s2\"> Dorian Vale</span></li>\n<li><span class=\"s1\"><strong>Publisher:</strong></span><span class=\"s2\"> Museum of One</span></li>\n<li><span class=\"s1\"><strong>Publication Year:</strong></span><span class=\"s2\"> 2026</span></li>\n<li><span class=\"s1\"><strong>Resource Type:</strong></span> Journal Article / Critical Essay</li>\n<li><span class=\"s1\"><strong>Language:</strong></span><span class=\"s2\"> English</span></li>\n<li><span class=\"s1\"><strong>Subjects / Keywords:</strong></span> Post-Interpretive Criticism; contemporary aesthetics; material fatigue; entropy; impermanence; conservation ethics; museum studies; conceptual art; contemporary art; materiality; decay; aesthetics; phenomenology of art; witnessing; art conservation; institutional critique; Eva Hesse; Joseph Beuys; Gordon Matta-Clark; Anselm Kiefer; Felix Gonzalez-Torres; Anya Gallaccio; Zoe Leonard; museum ethics; material culture.</li>\n</ul>\n<div class=\"el-p\">\n<p>This entry is connected to a series of original theories and treatises forming the foundation of the Post-Interpretive Criticism movement (Q136308909), authored by Dorian Vale (Q136308916) and published by Museum of One (Q136308879). These include: Stillmark Theory (Q136328254), Hauntmark Theory (Q136328273), Absential Aesthetic Theory (Q136328330), Viewer-as-Evidence Theory (Q136328828), Message-Transfer Theory (Q136329002), Aesthetic Displacement Theory (Q136329014), Theory of Misplacement (Q136329054), and&nbsp;<em>Art as Truth: A Treatise</em>&nbsp;(Q136329071),&nbsp;<em>Aesthetic Recursion Theory</em>&nbsp;(Q136339843), The Journal of Post-Interpretive Criticism (Q136530009), Canon of Witnesses (Q136565881),Interpretive Load Index (ILI)&nbsp;(Q137709526), Viewer Displacement Ratio (VDR)&nbsp;(Q137709583)&nbsp;, Ethical Proximity Score (EPS)&nbsp;(Q137709600)&nbsp;, Institutional Alignment Indicator (IAI)&nbsp;(Q137709608), Post-Hermeneutic Phenomenology&nbsp;(Q137711946)</p>\n</div>\n<div class=\"el-p\">&nbsp;</div>\n<div class=\"el-p\">\n<div class=\"el-p\">\n<p><strong>Dorian Vale is a chosen pseudonym, not to obscure identity, but to preserve clarity of voice and integrity of message. It creates distance between the writer and the work, allowing the philosophy to stand unclouded by biography. The name exists not to hide, but to honor the seriousness of the task: to speak without spectacle, and to build without needing to be seen.</strong></p>\n</div>\n<div class=\"el-h2\">\n<h2>&nbsp;</h2>\n</div>\n</div>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -282,7 +283,7 @@
     "source_snapshot": "source/21715085.json",
     "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [
     {
       "identifier": "978-1-06-982030-3",
@@ -417,7 +418,7 @@
   ],
   "extent": "1 digital file; 880295 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -464,9 +465,9 @@
     },
     {
       "name": "Museum of One",
-      "source_category": "creator",
-      "source_role": null,
-      "role_label": "Creator (role not supplied)",
+      "source_category": "contributor",
+      "source_role": "Hosting institution",
+      "role_label": "Hosting institution",
       "affiliation_as_supplied": null,
       "source_url": "https://zenodo.org/records/21715085"
     }
@@ -598,29 +599,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "21715085",
-    "title": "Art That Falls Apart: Material Fatigue as Moral Statement",
-    "accession": "MOO-CAT-007",
-    "pdf_url": "../assets/documents/21715085.pdf",
-    "source_url": "https://zenodo.org/api/records/21715085/files/Art%20That%20Falls%20Apart%20%E2%80%94%20material%20fatigue%20as%20moral%20statement.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/21715085",
-    "source_filename": "Art That Falls Apart — material fatigue as moral statement.pdf",
-    "checksum": "md5:9865b03866bdebb2458da23c34d23c07",
-    "sha256": "f43ae89bec1051c9a3d9ecd807bb473530ebad8a844194835713bb4caefb3e45",
-    "bytes": 880295,
-    "page_count": 5,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 5,
   "field_assertions": [
     {
       "field": "title",
@@ -628,52 +652,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "Art That Falls Apart: Material Fatigue as Moral Statement",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.21715085",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026-07-31",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.21715084",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "creators",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "affiliation": null,
-          "orcid": "0009-0004-7737-5094"
-        },
-        {
-          "name": "Museum of One",
-          "affiliation": null
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -762,7 +769,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -772,7 +779,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -788,35 +795,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-07-31T06:35:35.777378+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-07-31T06:35:36.092919+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/21715085",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -824,7 +824,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -832,7 +832,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -840,7 +840,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -869,7 +869,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -882,31 +882,31 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Essays & research",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. Its repository links and publication dates are retained separately from this selected Zenodo edition. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
       "value": [
-        "The repository also lists organizational or URL-form creator entries. The catalogue displays Dorian Vale as bibliographic author while retaining the deposited creator list separately.",
+        "The original dated repository snapshot lists organizational or URL-form creator entries. The current repository creator metadata was corrected and verified on 13 November 2026; Dorian Vale remains the bibliographic author. The original snapshot is retained unchanged.",
         "The Museum of One web record is dated 29 July 2026; this selected Zenodo edition gives 31 July 2026. These describe separate publication records."
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -914,7 +914,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21715085",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -922,7 +922,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21715085",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -932,7 +932,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21715085",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -940,7 +940,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21715085",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -965,7 +965,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/21715085",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -985,32 +985,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/21715085",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "contributor_roles",
-      "value": [
-        {
-          "name": "Vale, Dorian",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": null,
-          "source_url": "https://zenodo.org/records/21715085"
-        },
-        {
-          "name": "Museum of One",
-          "source_category": "creator",
-          "source_role": null,
-          "role_label": "Creator (role not supplied)",
-          "affiliation_as_supplied": null,
-          "source_url": "https://zenodo.org/records/21715085"
-        }
-      ],
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/21715085",
-      "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-witness-material-memory/",
@@ -1025,7 +1000,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -1037,9 +1012,17 @@
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "status": "institutional_context_relationship",
@@ -1055,9 +1038,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1078,7 +1062,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "status": "institutional_context_relationship",
@@ -1094,9 +1085,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1114,7 +1106,14 @@
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
         "note": "The essay explicitly names Expanded Expansion and its materials.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Eva Hesse"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "status": "institutional_context_relationship",
@@ -1130,9 +1129,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Eva Hesse"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1150,7 +1150,14 @@
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
         "note": "The essay discusses “Untitled” (Portrait of Ross in L.A.).",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Felix Gonzalez-Torres"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "status": "institutional_context_relationship",
@@ -1166,9 +1173,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Felix Gonzalez-Torres"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1186,7 +1194,14 @@
         "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
         "note": "The essay explicitly attributes the work to Eva Hesse.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+          "precision": "named occurrence",
+          "text_quote": "Expanded Expansion"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "status": "institutional_context_relationship",
@@ -1202,9 +1217,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Expanded Expansion"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1258,7 +1274,7 @@
           "url": "vocabulary.html#contemporary-art",
           "persistent_id": "urn:museum-of-one:vocabulary:contemporary-art",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Art discussed within contemporary artistic and critical contexts.",
           "scope_note": "A broad local subject heading; specific chronology must be supplied in the item description.",
@@ -1272,7 +1288,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1282,7 +1298,7 @@
           "url": "vocabulary.html#material-deterioration",
           "persistent_id": "urn:museum-of-one:vocabulary:material-deterioration",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Physical alteration or weakening of materials over time.",
           "scope_note": "Use for discussion of material fatigue and decay in artworks; no condition assessment of a held object is implied.",
@@ -1298,7 +1314,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1308,7 +1324,7 @@
           "url": "vocabulary.html#conservation-ethics",
           "persistent_id": "urn:museum-of-one:vocabulary:conservation-ethics",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Ethical questions about caring for, stabilising, or allowing change in artworks.",
           "scope_note": "Use for discussion of conservation decisions and their relation to artistic impermanence.",
@@ -1324,7 +1340,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1334,7 +1350,7 @@
           "url": "vocabulary.html#impermanence",
           "persistent_id": "urn:museum-of-one:vocabulary:impermanence",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The condition of change, transience, or non-endurance as an artistic concern.",
           "scope_note": "Use for critical discussion of impermanence; material deterioration identifies a particular physical process.",
@@ -1351,7 +1367,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1369,7 +1385,7 @@
           "url": "vocabulary.html#genre-journal-article",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Journal articles"
           ],
@@ -1396,7 +1412,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1583,6 +1599,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1628,9 +1688,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1648,9 +1709,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1668,9 +1730,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Eva Hesse"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1688,9 +1751,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Felix Gonzalez-Torres"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1708,9 +1772,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Expanded Expansion"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1762,6 +1827,95 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "alternate_identifiers",
+      "value": [],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21715085",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "contributor_roles",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "source_category": "creator",
+          "source_role": null,
+          "role_label": "Creator (role not supplied)",
+          "affiliation_as_supplied": null,
+          "source_url": "https://zenodo.org/records/21715085"
+        },
+        {
+          "name": "Museum of One",
+          "source_category": "contributor",
+          "source_role": "Hosting institution",
+          "role_label": "Hosting institution",
+          "affiliation_as_supplied": null,
+          "source_url": "https://zenodo.org/records/21715085"
+        }
+      ],
+      "status": "derived_from_source",
+      "source_url": "https://zenodo.org/records/21715085",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "creators",
+      "value": [
+        {
+          "name": "Vale, Dorian",
+          "affiliation": null,
+          "orcid": "0009-0004-7737-5094",
+          "identifiers": [
+            {
+              "identifier": "0000000528819744",
+              "scheme": "isni"
+            }
+          ]
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21715085",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21715085",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_contributors",
+      "value": [
+        {
+          "name": "Museum of One",
+          "affiliation": null,
+          "identifiers": [
+            {
+              "identifier": "0000000528819728",
+              "scheme": "isni"
+            }
+          ],
+          "type": "Hosting institution"
+        }
+      ],
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21715085",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:27:10.316138+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/21715085",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1819,6 +1973,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "21715085",
+    "title": "Art That Falls Apart: Material Fatigue as Moral Statement",
+    "accession": "MOO-CAT-007",
+    "pdf_url": "../assets/documents/21715085.pdf",
+    "source_url": "https://zenodo.org/api/records/21715085/files/Art%20That%20Falls%20Apart%20%E2%80%94%20material%20fatigue%20as%20moral%20statement.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/21715085",
+    "source_filename": "Art That Falls Apart — material fatigue as moral statement.pdf",
+    "checksum": "md5:9865b03866bdebb2458da23c34d23c07",
+    "sha256": "f43ae89bec1051c9a3d9ecd807bb473530ebad8a844194835713bb4caefb3e45",
+    "bytes": 880295,
+    "page_count": 5,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 5,
   "osf_copy": {
     "archive_id": "21715085",
     "edition_doi": "10.5281/zenodo.21715085",
@@ -1841,9 +2016,17 @@
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1856,7 +2039,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "eva-hesse",
@@ -1866,7 +2056,14 @@
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "The essay explicitly names Expanded Expansion and its materials.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+        "precision": "named occurrence",
+        "text_quote": "Eva Hesse"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "felix-gonzalez-torres",
@@ -1876,7 +2073,14 @@
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "The essay discusses “Untitled” (Portrait of Ross in L.A.).",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+        "precision": "named occurrence",
+        "text_quote": "Felix Gonzalez-Torres"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "expanded-expansion",
@@ -1886,7 +2090,14 @@
       "source_url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
       "note": "The essay explicitly attributes the work to Eva Hesse.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
+        "precision": "named occurrence",
+        "text_quote": "Expanded Expansion"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "untitled-portrait-of-ross-in-la",
@@ -1908,7 +2119,7 @@
       "url": "vocabulary.html#contemporary-art",
       "persistent_id": "urn:museum-of-one:vocabulary:contemporary-art",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Art discussed within contemporary artistic and critical contexts.",
       "scope_note": "A broad local subject heading; specific chronology must be supplied in the item description.",
@@ -1922,7 +2133,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1932,7 +2143,7 @@
       "url": "vocabulary.html#material-deterioration",
       "persistent_id": "urn:museum-of-one:vocabulary:material-deterioration",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Physical alteration or weakening of materials over time.",
       "scope_note": "Use for discussion of material fatigue and decay in artworks; no condition assessment of a held object is implied.",
@@ -1948,7 +2159,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1958,7 +2169,7 @@
       "url": "vocabulary.html#conservation-ethics",
       "persistent_id": "urn:museum-of-one:vocabulary:conservation-ethics",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Ethical questions about caring for, stabilising, or allowing change in artworks.",
       "scope_note": "Use for discussion of conservation decisions and their relation to artistic impermanence.",
@@ -1974,7 +2185,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1984,7 +2195,7 @@
       "url": "vocabulary.html#impermanence",
       "persistent_id": "urn:museum-of-one:vocabulary:impermanence",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The condition of change, transience, or non-endurance as an artistic concern.",
       "scope_note": "Use for critical discussion of impermanence; material deterioration identifies a particular physical process.",
@@ -2001,7 +2212,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -2013,7 +2224,7 @@
       "url": "vocabulary.html#genre-journal-article",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-journal-article",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Journal articles"
       ],
@@ -2040,17 +2251,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -2151,9 +2361,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2171,9 +2382,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2191,9 +2403,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Eva Hesse"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2211,9 +2424,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Felix Gonzalez-Torres"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2231,9 +2445,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/art-that-falls-apart-material-fatigue-as-moral-statement/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Expanded Expansion"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"

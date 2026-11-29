@@ -1,0 +1,35 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://archive.museumofone.art/iiif/collection.json",
+  "type": "Collection",
+  "label": {
+    "en": [
+      "Museum of One — released document images"
+    ]
+  },
+  "summary": {
+    "en": [
+      "Approved page images with document-specific scope, original custody and rights retained in each catalogue record. Static full-image Presentation manifests; no Image API service is asserted."
+    ]
+  },
+  "items": [
+    {
+      "id": "https://archive.museumofone.art/iiif/rai-main-paper-v1/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Relational Archival Investigation: Identity, Chronology, and Historical Judgment in Korean Experimental Art — selected page images"
+        ]
+      }
+    },
+    {
+      "id": "https://archive.museumofone.art/iiif/rai-documentary-supplement-v1/manifest.json",
+      "type": "Manifest",
+      "label": {
+        "en": [
+          "Documentary Evidence and Source Comparisons: Supplement 1 to Relational Archival Investigation — selected page images"
+        ]
+      }
+    }
+  ]
+}

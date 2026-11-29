@@ -206,5 +206,83 @@
     "bytes": 253299,
     "verified_at": "2026-11-05",
     "public_project": "zhnre"
+  },
+  {
+    "archive_id": "24088563",
+    "edition_doi": "10.5281/zenodo.24088563",
+    "osf_file_id": "6af1fbaf9a59a9f56db8c3a4",
+    "osf_guid": "wrbkx",
+    "osf_url": "https://osf.io/zhnre/files/wrbkx",
+    "osf_download_url": "https://osf.io/download/wrbkx/",
+    "osf_version": 1,
+    "sha256": "44df66915879ff3ee3127b17d98d960baf47d9d71685a1c0c3c89b2a1c4e6661",
+    "bytes": 361169,
+    "verified_at": "2026-11-11T13:29:26.917443+00:00",
+    "public_project": "zhnre"
+  },
+  {
+    "archive_id": "24088574",
+    "edition_doi": "10.5281/zenodo.24088574",
+    "osf_file_id": "6af1fbafa24596b11253bbf8",
+    "osf_guid": "b86dp",
+    "osf_url": "https://osf.io/zhnre/files/b86dp",
+    "osf_download_url": "https://osf.io/download/b86dp/",
+    "osf_version": 1,
+    "sha256": "c4358a5f6f736700bfdd298cb4bbaac372b954929723bad4c1eb06bb28c15a46",
+    "bytes": 334348,
+    "verified_at": "2026-11-11T13:29:27.750736+00:00",
+    "public_project": "zhnre"
+  },
+  {
+    "archive_id": "24088573",
+    "edition_doi": "10.5281/zenodo.24088573",
+    "osf_file_id": "6af1fbaf5d50b310f653bbf6",
+    "osf_guid": "x8tpa",
+    "osf_url": "https://osf.io/zhnre/files/x8tpa",
+    "osf_download_url": "https://osf.io/download/x8tpa/",
+    "osf_version": 1,
+    "sha256": "1f9f7018a3f023afc5ab7cba6851c15a4b96f394ebcdad6e16f9c734ffbb264c",
+    "bytes": 219814,
+    "verified_at": "2026-11-11T13:29:26.927645+00:00",
+    "public_project": "zhnre"
+  },
+  {
+    "archive_id": "24095308",
+    "edition_doi": "10.5281/zenodo.24095308",
+    "osf_file_id": "6af25473a3d6d3ca16b8c6cf",
+    "osf_guid": "mdtq3",
+    "osf_url": "https://osf.io/zhnre/files/mdtq3",
+    "osf_download_url": "https://osf.io/download/mdtq3/",
+    "osf_version": 2,
+    "sha256": "5d15719fd4b14ee14cf36d699b729b36a4cab19e2b4fbb19ca7147621f366497",
+    "bytes": 336198,
+    "verified_at": "2026-11-11T13:29:26.329236+00:00",
+    "public_project": "zhnre"
+  },
+  {
+    "archive_id": "24095953",
+    "edition_doi": "10.5281/zenodo.24095953",
+    "osf_file_id": "6af2814cb8b4a12059b8c407",
+    "osf_guid": "g9zru",
+    "osf_url": "https://osf.io/zhnre/files/g9zru",
+    "osf_download_url": "https://osf.io/download/g9zru/",
+    "osf_version": 1,
+    "sha256": "69ee1b25702685db6ffd43557e40b66d1ab28757c41690455d601d2cd2131b60",
+    "bytes": 309812,
+    "verified_at": "2026-11-11T13:29:44.537816+00:00",
+    "public_project": "zhnre"
+  },
+  {
+    "archive_id": "24130993",
+    "edition_doi": "10.5281/zenodo.24130993",
+    "osf_file_id": "6af46b127d10b80745eb3043",
+    "osf_guid": "3zk8h",
+    "osf_url": "https://osf.io/zhnre/files/3zk8h",
+    "osf_download_url": "https://osf.io/download/3zk8h/",
+    "osf_version": 1,
+    "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4",
+    "bytes": 139737,
+    "verified_at": "2026-11-11T13:29:44.593142+00:00",
+    "public_project": "zhnre"
   }
 ]

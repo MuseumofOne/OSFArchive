@@ -21,7 +21,7 @@
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.19864115"
       },
-      "lastReviewed": "2026-11-04",
+      "lastReviewed": "2026-11-13",
       "breadcrumb": {
         "@id": "https://archive.museumofone.art/items/19864115.html#breadcrumb"
       }
@@ -64,7 +64,7 @@
         "propertyID": "Local catalogue identifier",
         "value": "MOO-CAT-002"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-11-13",
       "isBasedOn": [
         {
           "@id": "https://zenodo.org/records/19864115"
@@ -282,6 +282,7 @@
         "value": "10.5281/zenodo.19864115"
       },
       "datePublished": "2025",
+      "inLanguage": "en",
       "keywords": [
         "Post-Interpretive Criticism",
         "art criticism",
@@ -381,7 +382,7 @@
         "@id": "https://zenodo.org/#repository"
       },
       "dateCreated": "2026-04-28T19:19:00.113516+00:00",
-      "dateModified": "2026-10-15T12:15:14.061006+00:00"
+      "dateModified": "2026-11-13T16:29:01.048598+00:00"
     },
     {
       "@type": "Organization",

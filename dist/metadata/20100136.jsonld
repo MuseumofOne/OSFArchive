@@ -21,7 +21,7 @@
       "about": {
         "@id": "https://doi.org/10.5281/zenodo.20100136"
       },
-      "lastReviewed": "2026-11-04",
+      "lastReviewed": "2026-11-13",
       "breadcrumb": {
         "@id": "https://archive.museumofone.art/items/20100136.html#breadcrumb"
       }
@@ -64,7 +64,7 @@
         "propertyID": "Local catalogue identifier",
         "value": "MOO-CAT-011"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-11-13",
       "isBasedOn": [
         {
           "@id": "https://zenodo.org/records/20100136"
@@ -136,7 +136,7 @@
       }
     },
     {
-      "@type": "DataDownload",
+      "@type": "MediaObject",
       "@id": "https://archive.museumofone.art/items/20100136.html#file-1",
       "contentUrl": "https://zenodo.org/api/records/20100136/files/Diagnostics%20Without%20Possession%20-%20An%20Operational%20Manual%20for%20Post-Interpretive%20Criticism.pdf/content",
       "name": "Diagnostics Without Possession - An Operational Manual for Post-Interpretive Criticism.pdf",
@@ -165,6 +165,19 @@
           "url": "https://www.museumofone.art/research-methods/#programme-record"
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://archive.museumofone.art/items/20100136.html#source-contributor-2",
+      "name": "Museum of One"
+    },
+    {
+      "@type": "Role",
+      "@id": "https://archive.museumofone.art/items/20100136.html#source-role-2",
+      "roleName": "Hosting institution",
+      "contributor": {
+        "@id": "https://archive.museumofone.art/items/20100136.html#source-contributor-2"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -230,7 +243,7 @@
       "description": "Byte-identical access copy verified 2026-11-05. Deposit timestamps are not publication dates; consult the file's rights notices."
     },
     {
-      "@type": "Dataset",
+      "@type": "CreativeWork",
       "@id": "https://doi.org/10.5281/zenodo.20100136",
       "name": "Diagnostics Without Possession: An Operational Manual for Post-Interpretive Criticism (Operational reference for inter-rater reliability)",
       "mainEntityOfPage": {
@@ -243,6 +256,7 @@
         "value": "10.5281/zenodo.20100136"
       },
       "datePublished": "2026-02-09",
+      "inLanguage": "en",
       "keywords": [
         "Post-Interpretive Criticism",
         "Stillmark Theory",
@@ -342,9 +356,9 @@
           "@id": "https://osf.io/zhnre/files/jn7p6#file"
         }
       ],
-      "distribution": [
+      "contributor": [
         {
-          "@id": "https://archive.museumofone.art/items/20100136.html#file-1"
+          "@id": "https://archive.museumofone.art/items/20100136.html#source-role-2"
         }
       ]
     },
@@ -359,7 +373,7 @@
         "@id": "https://zenodo.org/#repository"
       },
       "dateCreated": "2026-05-09T19:04:52.528705+00:00",
-      "dateModified": "2026-05-09T19:04:52.862725+00:00"
+      "dateModified": "2026-11-13T16:26:57.139514+00:00"
     },
     {
       "@type": "Organization",

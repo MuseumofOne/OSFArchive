@@ -210,9 +210,30 @@
       "accession"
     ],
     "source_snapshot": "source/23430200.json",
-    "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04."
+    "institutional_review": "Reviewed page-level title, author and repository links in saved public institutional HTML, 2026-11-04.",
+    "repository_copy_review": {
+      "reviewed": "2026-11-11",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "note": "Verified public access records are linked to the existing selected edition. Original source snapshots, DOI, concept DOI, title, authorship, contribution roles, scholarly version, publication date, rights and original PDF remain unchanged.",
+      "additional_representation_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+      "kcworks_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json"
+    },
+    "institutional_metadata_review": {
+      "reviewed": "2026-11-11",
+      "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
+      "source_sha256": "090283a3b7b37427829ab7c67979c1a9eeb586dc49e658f6a6297a25d7b2acfd",
+      "retrieved_at": "2026-11-11T14:49:23.271313+00:00",
+      "review_evidence": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json",
+      "fields": [
+        "institutional_metadata",
+        "research context",
+        "authorship and publisher responsibility",
+        "repository access links"
+      ],
+      "note": "The public publisher record preserves its original scholarly title, edition date, genre, DOI, rights and PDF while making source-backed roles, research context and repository/archive access explicit. Website modification time is not used as a scholarly publication date."
+    }
   },
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-11",
   "relations": [
     {
       "identifier": "https://www.museumofone.art/research-critical-language/",
@@ -297,17 +318,93 @@
       "relation": "references",
       "resource_type": "other",
       "scheme": "url"
+    },
+    {
+      "identifier": "https://osf.io/zhnre/files/6jnp5",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://osf.io/download/6jnp5/",
+      "evidence_scope": "exact_edition",
+      "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work."
+    },
+    {
+      "identifier": "https://philarchive.org/rec/VALATI-7",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://philarchive.org/rec/VALATI-7",
+      "note": "Existing preferred PhilArchive record; metadata reviewed and updated without creating a new record or edition. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity."
+    },
+    {
+      "identifier": "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+      "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."
+    },
+    {
+      "identifier": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+      "evidence_scope": "exact_edition",
+      "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+    },
+    {
+      "identifier": "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+      "evidence_scope": "exact_edition",
+      "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716."
+    },
+    {
+      "identifier": "https://archive.org/details/after-the-interpretation-changes-working-paper-2-v-1.0",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://archive.org/metadata/after-the-interpretation-changes-working-paper-2-v-1.0",
+      "note": "Public Internet Archive bibliographic item and file listing. File identity is independently established by the separately linked, checksum-verified PDF."
+    },
+    {
+      "identifier": "https://hal.science/hal-05803957",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+      "note": "HAL bibliographic notice verified by its public API: exact title, sole author Dorian Vale and canonical edition DOI. No HAL-hosted full-text file is asserted."
+    },
+    {
+      "identifier": "https://works.hcommons.org/records/8cgp5-p1p74",
+      "relation": "isDescribedBy",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/8cgp5-p1p74",
+      "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+    },
+    {
+      "identifier": "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other",
+      "scheme": "url",
+      "source_url": "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content",
+      "evidence_scope": "exact_edition",
+      "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716. No new record DOI or file version is implied."
     }
   ],
   "institutional_metadata": {
     "title": "After the Interpretation Changes: Correction, Completion, and the Circulation of Museum Titles",
     "author": "Dorian Vale",
     "web_publication": "2026-10-17T05:28:12.000Z",
-    "web_updated": "2026-11-02T20:38:02.000Z",
+    "web_updated": "2026-11-11T14:49:02.000Z",
     "linked_zenodo_dois": [
       "10.5281/zenodo.23430200"
     ],
-    "reviewed": "2026-11-04",
+    "reviewed": "2026-11-11",
     "source_url": "https://www.museumofone.art/after-the-interpretation-changes/"
   },
   "research_programmes": [
@@ -328,7 +425,7 @@
   ],
   "extent": "1 digital file; 180105 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-11",
   "date_precision": "day",
   "alternate_titles": [],
   "digital_extent": {
@@ -392,6 +489,59 @@
       "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.",
       "sources": [
         "https://zenodo.org/records/23430200"
+      ]
+    },
+    {
+      "event_id": "cross-repository-access-reconciliation-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Link independently verified repository access records for the existing edition",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+      "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+      "fields": [
+        "relations",
+        "field_assertions",
+        "source_review",
+        "provenance.repository_copy_review",
+        "record_reviewed"
+      ],
+      "sources": [
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+        "https://osf.io/zhnre/files/6jnp5",
+        "https://osf.io/download/6jnp5/",
+        "https://api.osf.io/v2/custom_file_metadata_records/6jnp5/",
+        "https://philarchive.org/rec/VALATI-7",
+        "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+        "https://www.researchcatalogue.net/researches/4965790",
+        "https://doi.org/10.22501/rc.4965790",
+        "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+        "https://archive.org/details/after-the-interpretation-changes-working-paper-2-v-1.0",
+        "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+        "https://archive.org/metadata/after-the-interpretation-changes-working-paper-2-v-1.0",
+        "https://hal.science/hal-05803957",
+        "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+        "https://works.hcommons.org/records/8cgp5-p1p74",
+        "https://works.hcommons.org/api/records/8cgp5-p1p74",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+        "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content"
+      ],
+      "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+    },
+    {
+      "event_id": "publisher-record-alignment-2026-11-11",
+      "date": "2026-11-11",
+      "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+      "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+      "fields": [
+        "institutional_metadata",
+        "provenance.institutional_metadata_review"
+      ],
+      "sources": [
+        "https://www.museumofone.art/after-the-interpretation-changes/",
+        "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
       ]
     },
     {
@@ -503,27 +653,6 @@
       ]
     }
   ],
-  "reading_copy": {
-    "id": "23430200",
-    "title": "After the Interpretation Changes: Correction, Completion, and the Circulation of Museum Titles",
-    "accession": "MOO-CAT-005",
-    "pdf_url": "../assets/documents/23430200.pdf",
-    "source_url": "https://zenodo.org/api/records/23430200/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/23430200",
-    "source_filename": "After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
-    "checksum": "md5:aa7d5753758bf6e178342117ef9ad3db",
-    "sha256": "272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716",
-    "bytes": 180105,
-    "page_count": 10,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
-      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 10,
   "field_assertions": [
     {
       "field": "title",
@@ -531,42 +660,42 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_title",
       "value": "After the Interpretation Changes: Correction, Completion, and the Circulation of Museum Titles",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.23430200",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "date",
       "value": "2026-10-17",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "version",
       "value": "1.0",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.23430199",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "creators",
@@ -579,7 +708,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "keywords",
@@ -626,14 +755,14 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "language",
       "value": "eng",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "license",
@@ -643,7 +772,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "files",
@@ -659,35 +788,35 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_created",
       "value": "2026-10-17T04:35:17.777799+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_modified",
       "value": "2026-10-17T06:42:45.273937+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-11",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-11",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "author",
@@ -695,7 +824,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "publisher",
@@ -703,7 +832,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "orcid",
@@ -711,7 +840,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "orcid_authority",
@@ -740,7 +869,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "subjects",
@@ -753,21 +882,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "collection",
       "value": "Essays & research",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "date_precision",
@@ -775,7 +904,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "medium",
@@ -783,7 +912,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "digital_formats",
@@ -793,7 +922,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "extent",
@@ -801,7 +930,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "digital_extent",
@@ -826,7 +955,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "identifier_validation",
@@ -846,7 +975,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "contributor_roles",
@@ -863,7 +992,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/23430200",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-critical-language/",
@@ -878,7 +1007,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-11"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -890,9 +1019,17 @@
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "status": "institutional_context_relationship",
@@ -908,9 +1045,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -931,7 +1069,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "status": "institutional_context_relationship",
@@ -947,9 +1092,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -967,7 +1113,14 @@
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
         "note": "The abstract identifies Simon Maris as the artist of the portrait now titled Isabella.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Simon Maris"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "status": "institutional_context_relationship",
@@ -983,9 +1136,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Simon Maris"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1003,9 +1157,17 @@
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
         "note": "The source records scholarly correspondence and a critical response. It explicitly states that Markov is not a coauthor and that this is not formal peer review or agreement with every proposal.",
         "variants": [
-          "Alexander V. Markov"
+          "Alexander V. Markov",
+          "Александр Викторович Марков"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Alexander Viktorovich Markov"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "status": "institutional_context_relationship",
@@ -1021,9 +1183,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Alexander Viktorovich Markov"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1041,7 +1204,14 @@
         "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
         "note": "The abstract identifies the current title and artist. The changing catalogue title is the subject of the paper; historic terminology is not adopted as the preferred label.",
         "variants": [],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "precision": "named occurrence",
+          "text_quote": "Isabella"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "status": "institutional_context_relationship",
@@ -1057,9 +1227,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Isabella"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1077,7 +1248,7 @@
           "url": "vocabulary.html#museum-cataloguing",
           "persistent_id": "urn:museum-of-one:vocabulary:museum-cataloguing",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Museum cataloging"
           ],
@@ -1097,7 +1268,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1107,7 +1278,7 @@
           "url": "vocabulary.html#critical-language",
           "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "The terms and linguistic choices through which critical claims are made.",
           "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1124,7 +1295,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1134,7 +1305,7 @@
           "url": "vocabulary.html#documentary-evidence",
           "persistent_id": "urn:museum-of-one:vocabulary:documentary-evidence",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Documents considered as support for an interpretive or historical claim.",
           "scope_note": "Use when the evidentiary function of records is central, rather than the production of documentation alone.",
@@ -1151,7 +1322,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1161,7 +1332,7 @@
           "url": "vocabulary.html#title-correction",
           "persistent_id": "urn:museum-of-one:vocabulary:title-correction",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Revision of an object title or identification in a descriptive record.",
           "scope_note": "Use for research on corrections and their subsequent circulation; assignment does not state that every cited institution has adopted a correction.",
@@ -1177,7 +1348,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1195,7 +1366,7 @@
           "url": "vocabulary.html#genre-working-paper",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Working papers"
           ],
@@ -1211,7 +1382,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1289,6 +1460,59 @@
           "note": "Original repository description exposed visibly and in structured data; deposited title, dates, roles and rights retained. Byte-identical sibling PDF access URL supports citation discovery. Dataset distributions describe actual PDF files.",
           "sources": [
             "https://zenodo.org/records/23430200"
+          ]
+        },
+        {
+          "event_id": "cross-repository-access-reconciliation-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Link independently verified repository access records for the existing edition",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Compared public repository metadata and downloaded access-copy bytes with the preserved canonical edition",
+          "date_kind": "Local catalogue relationship review; not a new scholarly edition or publication date",
+          "fields": [
+            "relations",
+            "field_assertions",
+            "source_review",
+            "provenance.repository_copy_review",
+            "record_reviewed"
+          ],
+          "sources": [
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+            "https://osf.io/zhnre/files/6jnp5",
+            "https://osf.io/download/6jnp5/",
+            "https://api.osf.io/v2/custom_file_metadata_records/6jnp5/",
+            "https://philarchive.org/rec/VALATI-7",
+            "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+            "https://www.researchcatalogue.net/researches/4965790",
+            "https://doi.org/10.22501/rc.4965790",
+            "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/repository-access-representations-2026-11-11.json",
+            "https://archive.org/details/after-the-interpretation-changes-working-paper-2-v-1.0",
+            "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+            "https://archive.org/metadata/after-the-interpretation-changes-working-paper-2-v-1.0",
+            "https://hal.science/hal-05803957",
+            "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+            "https://works.hcommons.org/records/8cgp5-p1p74",
+            "https://works.hcommons.org/api/records/8cgp5-p1p74",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/kcworks-publication-copy-review-2026-11-11.json",
+            "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content"
+          ],
+          "note": "File copies are distinguished from bibliographic notices, repository variants and containing collections. The original repository snapshots and PDF remain unchanged."
+        },
+        {
+          "event_id": "publisher-record-alignment-2026-11-11",
+          "date": "2026-11-11",
+          "action": "Verify the published work page after scholarly metadata and repository-link alignment",
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Fresh public HTTP retrieval and comparison of scholarly metadata, publication dates, creator and contributor roles, institutional affiliation, repository identifiers and available preservation evidence.",
+          "date_kind": "Publisher web-record metadata review; not a new scholarly edition or original publication date",
+          "fields": [
+            "institutional_metadata",
+            "provenance.institutional_metadata_review"
+          ],
+          "sources": [
+            "https://www.museumofone.art/after-the-interpretation-changes/",
+            "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publisher-publication-alignment-review-2026-11-11.json"
           ]
         },
         {
@@ -1443,9 +1667,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1463,9 +1688,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1483,9 +1709,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Simon Maris"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1503,9 +1730,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Alexander Viktorovich Markov"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1523,9 +1751,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Isabella"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1547,7 +1776,7 @@
               "10.5281/zenodo.23430200"
             ]
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-11",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1557,6 +1786,175 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "relations",
+      "value": [
+        {
+          "identifier": "https://www.museumofone.art/research-critical-language/",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "10.22501/rc.4965790",
+          "relation": "isVariantFormOf",
+          "resource_type": "publication-workingpaper",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://www.museumofone.art/after-the-interpretation-changes/",
+          "relation": "isDescribedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://www.museumofone.art/research-working-papers/",
+          "relation": "isPartOf",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://id.rijksmuseum.nl/200109696",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://www.rijksmuseum.nl/en/research/our-research/overarching/terminology",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "10.52476/trb.9685",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://id.rijksmuseum.nl/300304730",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://nltimes.nl/2015/12/09/rijksmuseum-stripping-insensitive-words-artwork-titles-descriptions",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://www.theguardian.com/artanddesign/jonathanjonesblog/2015/dec/15/artworks-racist-titles-rijksmuseum-amsterdam",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://id.rijksmuseum.nl/200839673",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://www.leidenarthistoryblog.nl/articles/presenting-the-colonial-past-in-the-museum",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://www.europeana.eu/nl/item/90402/SK_A_2931",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://commons.wikimedia.org/wiki/File:Jonge_vrouw_met_waaier,_SK-A-2931.jpg",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://osf.io/zhnre/files/6jnp5",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://osf.io/download/6jnp5/",
+          "evidence_scope": "exact_edition",
+          "note": "Publicly downloaded OSF copy is byte-identical to the preserved version 1.0 PDF: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716. This is an access copy of the selected edition. The OSF project DOI identifies the containing collection, not this individual work."
+        },
+        {
+          "identifier": "https://philarchive.org/rec/VALATI-7",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://philarchive.org/rec/VALATI-7",
+          "note": "Existing preferred PhilArchive record; metadata reviewed and updated without creating a new record or edition. This relationship describes the public bibliographic/access record and does not assert independently verified bitstream identity."
+        },
+        {
+          "identifier": "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.academia.edu/179106531/After_the_Interpretation_Changes_Correction_Completion_and_the_Circulation_of_Museum_Titles",
+          "note": "Existing public Academia.edu bibliographic and access record, verified without creating a duplicate deposit. This descriptive relationship does not assert byte-identical PDF preservation."
+        },
+        {
+          "identifier": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://www.researchcatalogue.net/text-editor/simple-media-resource?research=4965790&simple-media=4965815",
+          "evidence_scope": "exact_edition",
+          "note": "Public Research Catalogue PDF access copy independently downloaded and verified against the preserved canonical edition: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716. Exact-edition identity applies to this selected document, not to the containing exposition or a multi-paper bundle."
+        },
+        {
+          "identifier": "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/download/after-the-interpretation-changes-working-paper-2-v-1.0/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+          "evidence_scope": "exact_edition",
+          "note": "The selected Internet Archive PDF was independently downloaded and is byte-identical to the preserved canonical version 1.0: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716."
+        },
+        {
+          "identifier": "https://archive.org/details/after-the-interpretation-changes-working-paper-2-v-1.0",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://archive.org/metadata/after-the-interpretation-changes-working-paper-2-v-1.0",
+          "note": "Public Internet Archive bibliographic item and file listing. File identity is independently established by the separately linked, checksum-verified PDF."
+        },
+        {
+          "identifier": "https://hal.science/hal-05803957",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://api.archives-ouvertes.fr/search/?q=halId_s%3A%28hal-05858135+OR+hal-05858137+OR+hal-05858139+OR+hal-05858316+OR+hal-05858731+OR+hal-05803897+OR+hal-05803957+OR+hal-05860223%29&fl=halId_s%2Ctitle_s%2CdoiId_s%2Curi_s%2CauthFullName_s%2CauthStructName_s%2Cfiles_s%2CfileMain_s%2CsubmitType_s%2CdocType_s%2CpublicationDate_s%2CproducedDate_s&rows=50&wt=json",
+          "note": "HAL bibliographic notice verified by its public API: exact title, sole author Dorian Vale and canonical edition DOI. No HAL-hosted full-text file is asserted."
+        },
+        {
+          "identifier": "https://works.hcommons.org/records/8cgp5-p1p74",
+          "relation": "isDescribedBy",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/8cgp5-p1p74",
+          "note": "Existing public KCWorks bibliographic/access record reuses the canonical Zenodo DOI as an external identifier. The selected PDF is independently verified through its direct file link; repository metadata is separately reviewed and does not replace canonical authorship, affiliation or publisher statements."
+        },
+        {
+          "identifier": "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content",
+          "relation": "isIdenticalTo",
+          "resource_type": "publication-other",
+          "scheme": "url",
+          "source_url": "https://works.hcommons.org/api/records/8cgp5-p1p74/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content",
+          "evidence_scope": "exact_edition",
+          "note": "The existing KCWorks PDF was independently downloaded and is byte-identical to the preserved canonical edition: 180105 bytes; SHA-256 272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716. No new record DOI or file version is implied."
+        }
+      ],
+      "source_url": "https://github.com/MuseumofOne/OSFArchive/blob/main/data/source/publication-repository-reconciliation-2026-11-11.json",
+      "status": "source_qualified_bibliographic_context",
+      "reviewed": "2026-11-11",
+      "note": "Source-derived related identifiers and independently verified contextual relationships remain distinct. OSF is linked as an exact-edition access copy after a public download and byte-for-byte comparison with the preserved canonical PDF. This does not assign the OSF collection DOI or project-wide licence to the individual work."
     },
     {
       "field": "reading_copy",
@@ -1614,6 +2012,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "23430200",
+    "title": "After the Interpretation Changes: Correction, Completion, and the Circulation of Museum Titles",
+    "accession": "MOO-CAT-005",
+    "pdf_url": "../assets/documents/23430200.pdf",
+    "source_url": "https://zenodo.org/api/records/23430200/files/After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/23430200",
+    "source_filename": "After_the_Interpretation_Changes_Working_Paper_2_v1.0.pdf",
+    "checksum": "md5:aa7d5753758bf6e178342117ef9ad3db",
+    "sha256": "272b077f00db6a02d04c03b87608a0ab8cc34972b11759e51b7ece3890228716",
+    "bytes": 180105,
+    "page_count": 10,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 10,
   "osf_copy": {
     "archive_id": "23430200",
     "edition_doi": "10.5281/zenodo.23430200",
@@ -1636,9 +2055,17 @@
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1651,7 +2078,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "simon-maris",
@@ -1661,7 +2095,14 @@
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "The abstract identifies Simon Maris as the artist of the portrait now titled Isabella.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+        "precision": "named occurrence",
+        "text_quote": "Simon Maris"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "alexander-viktorovich-markov",
@@ -1671,9 +2112,17 @@
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "The source records scholarly correspondence and a critical response. It explicitly states that Markov is not a coauthor and that this is not formal peer review or agreement with every proposal.",
       "variants": [
-        "Alexander V. Markov"
+        "Alexander V. Markov",
+        "Александр Викторович Марков"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+        "precision": "named occurrence",
+        "text_quote": "Alexander Viktorovich Markov"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "isabella",
@@ -1683,7 +2132,14 @@
       "source_url": "https://www.museumofone.art/after-the-interpretation-changes/",
       "note": "The abstract identifies the current title and artist. The changing catalogue title is the subject of the paper; historic terminology is not adopted as the preferred label.",
       "variants": [],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/after-the-interpretation-changes/",
+        "precision": "named occurrence",
+        "text_quote": "Isabella"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [],
@@ -1695,7 +2151,7 @@
       "url": "vocabulary.html#museum-cataloguing",
       "persistent_id": "urn:museum-of-one:vocabulary:museum-cataloguing",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Museum cataloging"
       ],
@@ -1715,7 +2171,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1725,7 +2181,7 @@
       "url": "vocabulary.html#critical-language",
       "persistent_id": "urn:museum-of-one:vocabulary:critical-language",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "The terms and linguistic choices through which critical claims are made.",
       "scope_note": "Use for publications examining wording, descriptive authority, restraint, or the circulation of interpretation.",
@@ -1742,7 +2198,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1752,7 +2208,7 @@
       "url": "vocabulary.html#documentary-evidence",
       "persistent_id": "urn:museum-of-one:vocabulary:documentary-evidence",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Documents considered as support for an interpretive or historical claim.",
       "scope_note": "Use when the evidentiary function of records is central, rather than the production of documentation alone.",
@@ -1769,7 +2225,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -1779,7 +2235,7 @@
       "url": "vocabulary.html#title-correction",
       "persistent_id": "urn:museum-of-one:vocabulary:title-correction",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Revision of an object title or identification in a descriptive record.",
       "scope_note": "Use for research on corrections and their subsequent circulation; assignment does not state that every cited institution has adopted a correction.",
@@ -1795,7 +2251,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -1807,7 +2263,7 @@
       "url": "vocabulary.html#genre-working-paper",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-working-paper",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Working papers"
       ],
@@ -1823,17 +2279,17 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-11",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "cross-repository-access-reconciliation-2026-11-11",
+      "publisher-record-alignment-2026-11-11"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -1934,9 +2390,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1954,9 +2411,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1974,9 +2432,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Simon Maris"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -1994,9 +2453,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Alexander Viktorovich Markov"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2014,9 +2474,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/after-the-interpretation-changes/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Isabella"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2038,7 +2499,7 @@
           "10.5281/zenodo.23430200"
         ]
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-11",
       "reviewer": null,
       "unknowns": [
         "reviewer"

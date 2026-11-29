@@ -60,7 +60,7 @@
   ],
   "orcid": "0009-0004-7737-5094",
   "publisher": "Museum of One",
-  "language": null,
+  "language": "en",
   "isbn": "978-1-06-982034-1",
   "related_identifiers": [],
   "alternate_identifiers": [
@@ -79,7 +79,7 @@
     }
   ],
   "source_created": "2026-05-25T17:57:02.477362+00:00",
-  "source_modified": "2026-10-15T23:24:10.711327+00:00",
+  "source_modified": "2026-11-13T16:29:10.696382+00:00",
   "source_description_html": "<p class=\"p1\"><strong>The Moral Evidence of Space: Architecture, Power, and the Ethics of Witnessing</strong> by Dorian Vale is a major philosophical and architectural treatise that expands the framework of Post-Interpretive Criticism into the spatial domain, arguing that architecture must be understood not merely as aesthetic production or functional design, but as a system of moral choreography acting directly upon the human body. Drawing from architectural history, phenomenology, spatial theory, ethics, theology, and critical aesthetics, the book proposes that built environments do not simply contain human life; they actively shape posture, perception, obedience, dignity, and emotional possibility.</p>\n<p class=\"p1\">Rejecting the interpretive traditions that reduce architecture to symbolism, style, or semiotic analysis, Vale develops a witness-based methodology centered on bodily testimony and spatial encounter. The text argues that space operates prior to language and often beyond conscious interpretation, producing ethical and psychological effects before the inhabitant can conceptualize them. From Paleolithic caves and Mesopotamian ziggurats to Gothic cathedrals, imperial complexes, corporate glass towers, hospitals, prisons, welfare offices, and public housing projects, the book traces an unbroken lineage of spatial systems that choreograph human behavior through scale, light, threshold, surveillance, circulation, elevation, enclosure, and access.</p>\n<p class=\"p1\">Central to the work is the claim that architecture is the oldest technology of moral formation. The text reframes buildings not as neutral containers but as active ethical agents that distribute visibility, shame, reverence, exclusion, and belonging through material conditions. Vale introduces concepts such as &ldquo;moral choreography,&rdquo; &ldquo;custodial space,&rdquo; &ldquo;architectures of obedience,&rdquo; and &ldquo;space as moral evidence,&rdquo; arguing that the body itself functions as the primary archive of architectural truth. Against traditions of detached architectural interpretation, the book positions testimony, presence, restraint, and witness as the proper ethical stance of criticism.</p>\n<p class=\"p1\">The work also critiques the modern fiction of neutral design, exposing how institutional and bureaucratic architectures frequently disguise systems of behavioral control beneath the language of efficiency, transparency, optimization, and functionality. By examining how spatial arrangements condition emotional and social realities, the book situates architecture within broader questions of governance, hierarchy, surveillance, ritual, and power. Simultaneously, it identifies counter-traditions of custodial architecture&mdash;spaces designed not to dominate the body but to shelter dignity, contemplation, and human presence.</p>\n<p class=\"p1\">Blending philosophical inquiry with literary prose,&nbsp;<span class=\"s1\"><em>The Moral Evidence of Space</em></span> establishes a new branch of Post-Interpretive Criticism focused on spatial ethics and the phenomenology of built environments. It positions architecture not as a passive backdrop to history but as one of the primary forces through which civilizations produce forms of subjectivity, obedience, exclusion, and transcendence. The book contributes to contemporary debates in architecture, critical theory, aesthetics, urban studies, museum studies, phenomenology, and ethics by proposing a new framework for understanding how space acts upon human beings before interpretation begins.</p>\n<p>First published by Museum of One in 2026. Stable work DOI: <a href=\"https://doi.org/10.5281/zenodo.20095467\">10.5281/zenodo.20095467</a></p>",
   "provenance": {
     "repository": "Zenodo REST API response supplied in query.json",
@@ -97,7 +97,7 @@
   "cover": "assets/moral-evidence-space.jpg",
   "cover_alt": "Published cover of The Moral Evidence of Space: Architecture, Power, and the Ethics of Witnessing (A Post-Interpretive Study)",
   "cover_source": "https://www.museumofone.art/",
-  "source_review": "2026-11-04",
+  "source_review": "2026-11-13",
   "relations": [],
   "first_edition": "First edition; institutional publication date 2026-05-09",
   "institutional_metadata": {
@@ -133,7 +133,7 @@
   ],
   "extent": "1 digital file; 2713642 bytes",
   "medium": "Digital document",
-  "record_reviewed": "2026-11-04",
+  "record_reviewed": "2026-11-13",
   "date_precision": "day",
   "alternate_titles": [
     {
@@ -348,29 +348,52 @@
       "sources": [
         "metadata/osf-editions.json"
       ]
+    },
+    {
+      "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+      "date": "2026-11-13",
+      "action": "Reconcile current repository metadata after verified metadata-only corrections",
+      "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+      "fields": [
+        "alternate_identifiers",
+        "contributor_roles",
+        "creators",
+        "discrepancies",
+        "identifier_validation",
+        "isbn_applicability",
+        "language",
+        "record_reviewed",
+        "related_identifiers",
+        "relations",
+        "source_contributors",
+        "source_identifiers",
+        "source_journal",
+        "source_modified",
+        "source_resource_type",
+        "source_review",
+        "type"
+      ],
+      "responsible_service": "Museum of One Digital Archive Library",
+      "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+      "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+      "sources": [
+        "https://zenodo.org/records/19864099",
+        "https://zenodo.org/records/19864115",
+        "https://zenodo.org/records/23395654",
+        "https://zenodo.org/records/20383926",
+        "https://zenodo.org/records/21715085",
+        "https://zenodo.org/records/21241866",
+        "https://zenodo.org/records/20593003",
+        "https://zenodo.org/records/19963428",
+        "https://zenodo.org/records/20100136",
+        "https://zenodo.org/records/20100139",
+        "https://zenodo.org/records/21786998",
+        "https://zenodo.org/records/19863790",
+        "https://zenodo.org/records/19863836",
+        "https://zenodo.org/records/19863851"
+      ]
     }
   ],
-  "reading_copy": {
-    "id": "20383926",
-    "title": "The Moral Evidence of Space: Architecture, Power, and the Ethics of Witnessing (A Post-Interpretive Study)",
-    "accession": "MOO-CAT-004",
-    "pdf_url": "../assets/documents/20383926.pdf",
-    "source_url": "https://zenodo.org/api/records/20383926/files/The%20Moral%20Evidance%20of%20Space.pdf/content",
-    "zenodo_url": "https://zenodo.org/records/20383926",
-    "source_filename": "The Moral Evidance of Space.pdf",
-    "checksum": "md5:23cdeec1af0577374dc9b05cb22a8f2e",
-    "sha256": "49a76d86a81fc40c6baec3429cfb21c47582a35414f4715504d2c239b5fca5f7",
-    "bytes": 2713642,
-    "page_count": 196,
-    "verified_at": "2026-11-04",
-    "checksum_match": true,
-    "rights": {
-      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "url": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    "role": "Local reading copy; original repository file retained unchanged"
-  },
-  "page_count": 196,
   "field_assertions": [
     {
       "field": "title",
@@ -378,35 +401,35 @@
       "status": "catalogue_title",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Local display title; the deposited title is retained separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_title",
       "value": "The Moral Evidence of Space: Architecture, Power, and the Ethics of Witnessing (A Post-Interpretive Study)",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "doi",
       "value": "10.5281/zenodo.20383926",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date",
       "value": "2026-05-09",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "conceptdoi",
       "value": "10.5281/zenodo.20095467",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "creators",
@@ -419,7 +442,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "keywords",
@@ -433,7 +456,7 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "license",
@@ -443,7 +466,7 @@
       },
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "files",
@@ -459,35 +482,28 @@
       ],
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_created",
       "value": "2026-05-25T17:57:02.477362+00:00",
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
-    },
-    {
-      "field": "source_modified",
-      "value": "2026-10-15T23:24:10.711327+00:00",
-      "status": "source_transcription",
-      "source_url": "https://zenodo.org/records/20383926",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "record_modified",
-      "value": "2026-11-05",
+      "value": "2026-11-13",
       "status": "derived_from_description_history",
       "note": "Latest documented local description event; not a publication, repository or source-review date.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "source_review",
-      "value": "2026-11-04",
+      "value": "2026-11-13",
       "status": "catalogue_source_review",
       "note": "Review of descriptive sources; not the creation or modification date of the work or repository record.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "author",
@@ -495,7 +511,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "publisher",
@@ -503,7 +519,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Institutional responsibility statement; original repository creator roles remain separate.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "first_edition",
@@ -511,7 +527,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "edition_statement",
@@ -519,7 +535,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "isbn",
@@ -527,7 +543,7 @@
       "status": "institutional_context",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Consult the linked edition record; a repository version is not a new book edition.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid",
@@ -535,7 +551,7 @@
       "status": "source_linked_identifier",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Creator identifier supplied by the linked sources; no affiliation or endorsement is inferred.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "orcid_authority",
@@ -564,7 +580,7 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Catalogue-editor summary based on the linked work; not an original publisher abstract.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "subjects",
@@ -577,21 +593,21 @@
       "status": "editorial_enrichment",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Local discovery terms; no controlled-vocabulary assignment is claimed.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "collection",
       "value": "Books & volumes",
       "status": "editorial_grouping",
       "note": "A local browsing collection, not an original repository collection.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "corroboration",
       "value": "Museum of One’s matching publication page confirms Dorian Vale’s authorship and the work’s institutional context. It links the selected Zenodo edition DOI. Web-record dates are not treated as dates of the deposited edition. Source review: 4 November 2026.",
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "discrepancies",
@@ -600,7 +616,7 @@
       ],
       "status": "catalogue_review_note",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "alternate_titles",
@@ -614,7 +630,7 @@
       "status": "source_qualified_title_variants",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Each variant retains its own source and scope; a web page title is not a title-page transcription.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "date_precision",
@@ -622,7 +638,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Precision reported exactly as supplied; missing month or day is not filled.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "medium",
@@ -630,7 +646,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_formats",
@@ -640,7 +656,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "extent",
@@ -648,7 +664,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "digital_extent",
@@ -673,7 +689,7 @@
       "status": "derived_from_source",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Digital medium and extent derived from repository file metadata; no physical custody is implied. MIME may be inferred from filename. Repository checksums are transcribed; reading-copy verification, where available, is recorded separately.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "identifier_validation",
@@ -702,7 +718,7 @@
       "status": "local_syntax_validation",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Checksum/syntax validation does not verify registration, assignment or edition applicability.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "contributor_roles",
@@ -727,7 +743,7 @@
       "status": "source_transcription",
       "source_url": "https://zenodo.org/records/20383926",
       "note": "Creator and contributor roles are transcribed, not inferred from names or affiliations.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "authority_links",
@@ -754,7 +770,7 @@
       "status": "source_qualified_external_context",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "External records have separate status and edition scope; links are not endorsements or equivalence assertions.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "research_programme:https://www.museumofone.art/research-witness-material-memory/",
@@ -769,7 +785,7 @@
       "status": "institutional_work_relationship",
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "Programme relationship and stage follow the work-specific institutional badge; publication does not imply a completed programme or collaboration.",
-      "reviewed": "2026-11-04"
+      "reviewed": "2026-11-13"
     },
     {
       "field": "entity_link:dorian-vale:author",
@@ -781,9 +797,17 @@
         "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
         "note": "The matching institutional publication record credits Dorian Vale as author.",
         "variants": [
-          "Vale, Dorian"
+          "Vale, Dorian",
+          "Tarique"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "status": "institutional_context_relationship",
@@ -799,9 +823,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Dorian Vale"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -822,7 +847,14 @@
           "MuseumofOne",
           "MUSEUM OF ONE"
         ],
-        "evidence_scope": "work"
+        "evidence_scope": "work",
+        "source_location": {
+          "kind": "web_page",
+          "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
+        },
+        "reviewed": "2026-11-05"
       },
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "status": "institutional_context_relationship",
@@ -838,9 +870,10 @@
         "source_location": {
           "kind": "web_page",
           "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-          "precision": "page"
+          "precision": "named occurrence",
+          "text_quote": "Museum of One"
         },
-        "reviewed": "2026-11-04",
+        "reviewed": "2026-11-05",
         "reviewer": null,
         "unknowns": [
           "reviewer"
@@ -1397,7 +1430,7 @@
           "url": "vocabulary.html#architecture",
           "persistent_id": "urn:museum-of-one:vocabulary:architecture",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Buildings and the built environment as subjects of critical study.",
           "scope_note": "Use for the subject of a publication, not to classify the deposited document as a building.",
@@ -1414,7 +1447,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1424,7 +1457,7 @@
           "url": "vocabulary.html#spatial-experience",
           "persistent_id": "urn:museum-of-one:vocabulary:spatial-experience",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Bodily and perceptual experience of built or arranged space.",
           "scope_note": "Use for critical study of scale, light, thresholds, and access; related to Architecture and Exhibition design.",
@@ -1441,7 +1474,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1451,7 +1484,7 @@
           "url": "vocabulary.html#power-and-institutions",
           "persistent_id": "urn:museum-of-one:vocabulary:power-and-institutions",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [],
           "definition": "Relations of authority as exercised through institutional structures and spaces.",
           "scope_note": "Use for inquiry into access, surveillance, ordering, and authority; not an institutional affiliation field.",
@@ -1467,7 +1500,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         },
         {
@@ -1477,7 +1510,7 @@
           "url": "vocabulary.html#ethics-of-witnessing",
           "persistent_id": "urn:museum-of-one:vocabulary:ethics-of-witnessing",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "ethics of witnessing"
           ],
@@ -1496,7 +1529,7 @@
             "status": "local_editorial_access_term",
             "input_field": "subjects",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1514,7 +1547,7 @@
           "url": "vocabulary.html#genre-book",
           "persistent_id": "urn:museum-of-one:vocabulary:genre-book",
           "scheme": "museum-of-one-discovery-vocabulary",
-          "scheme_version": 4,
+          "scheme_version": 6,
           "alternative_labels": [
             "Books",
             "Digital book"
@@ -1542,7 +1575,7 @@
             "status": "local_editorial_access_term",
             "input_field": "type",
             "editorial_owner": "Museum of One Digital Archive Library",
-            "reviewed": "2026-11-04"
+            "reviewed": "2026-11-11"
           }
         }
       ],
@@ -1729,6 +1762,50 @@
           "sources": [
             "metadata/osf-editions.json"
           ]
+        },
+        {
+          "event_id": "current-repository-metadata-reconciliation-2026-11-13",
+          "date": "2026-11-13",
+          "action": "Reconcile current repository metadata after verified metadata-only corrections",
+          "note": "Current creator/contributor roles, language, alternate identifiers and the affected source journal, related-identifier and resource-type fields were checked against public Zenodo records. Field assertions distinguish this current review from the original dated metadata snapshots, which remain unchanged. Publication titles, authorship, dates, DOI/version identities, descriptions and deposited PDF bytes are unchanged. The operational manual remains distinct from its sibling dataset.",
+          "fields": [
+            "alternate_identifiers",
+            "contributor_roles",
+            "creators",
+            "discrepancies",
+            "identifier_validation",
+            "isbn_applicability",
+            "language",
+            "record_reviewed",
+            "related_identifiers",
+            "relations",
+            "source_contributors",
+            "source_identifiers",
+            "source_journal",
+            "source_modified",
+            "source_resource_type",
+            "source_review",
+            "type"
+          ],
+          "responsible_service": "Museum of One Digital Archive Library",
+          "method": "Source-qualified current metadata projection with independent public readback, regression checks and file/source preservation guards",
+          "date_kind": "Catalogue description event; not a publication, deposit, acquisition or new edition date",
+          "sources": [
+            "https://zenodo.org/records/19864099",
+            "https://zenodo.org/records/19864115",
+            "https://zenodo.org/records/23395654",
+            "https://zenodo.org/records/20383926",
+            "https://zenodo.org/records/21715085",
+            "https://zenodo.org/records/21241866",
+            "https://zenodo.org/records/20593003",
+            "https://zenodo.org/records/19963428",
+            "https://zenodo.org/records/20100136",
+            "https://zenodo.org/records/20100139",
+            "https://zenodo.org/records/21786998",
+            "https://zenodo.org/records/19863790",
+            "https://zenodo.org/records/19863836",
+            "https://zenodo.org/records/19863851"
+          ]
         }
       ],
       "source_url": "https://archive.museumofone.art/policies.html",
@@ -1774,9 +1851,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Dorian Vale"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1794,9 +1872,10 @@
           "source_location": {
             "kind": "web_page",
             "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-            "precision": "page"
+            "precision": "named occurrence",
+            "text_quote": "Museum of One"
           },
-          "reviewed": "2026-11-04",
+          "reviewed": "2026-11-05",
           "reviewer": null,
           "unknowns": [
             "reviewer"
@@ -1828,6 +1907,22 @@
       ],
       "status": "typed_evidence_projection",
       "note": "Stable, typed assertions retain source scope and explicit unknown review metadata."
+    },
+    {
+      "field": "language",
+      "value": "en",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20383926",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
+    },
+    {
+      "field": "source_modified",
+      "value": "2026-11-13T16:29:10.696382+00:00",
+      "status": "source_transcription",
+      "source_url": "https://zenodo.org/records/20383926",
+      "note": "Current public repository metadata checked on 13 November 2026 after a metadata-only correction. Original dated metadata snapshot, publication dates, DOI identity and deposited files are retained unchanged.",
+      "reviewed": "2026-11-13"
     },
     {
       "field": "reading_copy",
@@ -1885,6 +1980,27 @@
       "note": "Anonymous OSF download SHA-256 and byte count matched the selected DOI edition reading copy. OSF is an access location, not a new edition or rights grant."
     }
   ],
+  "reading_copy": {
+    "id": "20383926",
+    "title": "The Moral Evidence of Space: Architecture, Power, and the Ethics of Witnessing (A Post-Interpretive Study)",
+    "accession": "MOO-CAT-004",
+    "pdf_url": "../assets/documents/20383926.pdf",
+    "source_url": "https://zenodo.org/api/records/20383926/files/The%20Moral%20Evidance%20of%20Space.pdf/content",
+    "zenodo_url": "https://zenodo.org/records/20383926",
+    "source_filename": "The Moral Evidance of Space.pdf",
+    "checksum": "md5:23cdeec1af0577374dc9b05cb22a8f2e",
+    "sha256": "49a76d86a81fc40c6baec3429cfb21c47582a35414f4715504d2c239b5fca5f7",
+    "bytes": 2713642,
+    "page_count": 196,
+    "verified_at": "2026-11-04",
+    "checksum_match": true,
+    "rights": {
+      "label": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "role": "Local reading copy; original repository file retained unchanged"
+  },
+  "page_count": 196,
   "osf_copy": {
     "archive_id": "20383926",
     "edition_doi": "10.5281/zenodo.20383926",
@@ -1907,9 +2023,17 @@
       "source_url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
       "note": "The matching institutional publication record credits Dorian Vale as author.",
       "variants": [
-        "Vale, Dorian"
+        "Vale, Dorian",
+        "Tarique"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
+      },
+      "reviewed": "2026-11-05"
     },
     {
       "id": "museum-of-one",
@@ -1922,7 +2046,14 @@
         "MuseumofOne",
         "MUSEUM OF ONE"
       ],
-      "evidence_scope": "work"
+      "evidence_scope": "work",
+      "source_location": {
+        "kind": "web_page",
+        "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
+      },
+      "reviewed": "2026-11-05"
     }
   ],
   "contents": [
@@ -2466,7 +2597,7 @@
       "url": "vocabulary.html#architecture",
       "persistent_id": "urn:museum-of-one:vocabulary:architecture",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Buildings and the built environment as subjects of critical study.",
       "scope_note": "Use for the subject of a publication, not to classify the deposited document as a building.",
@@ -2483,7 +2614,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2493,7 +2624,7 @@
       "url": "vocabulary.html#spatial-experience",
       "persistent_id": "urn:museum-of-one:vocabulary:spatial-experience",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Bodily and perceptual experience of built or arranged space.",
       "scope_note": "Use for critical study of scale, light, thresholds, and access; related to Architecture and Exhibition design.",
@@ -2510,7 +2641,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2520,7 +2651,7 @@
       "url": "vocabulary.html#power-and-institutions",
       "persistent_id": "urn:museum-of-one:vocabulary:power-and-institutions",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [],
       "definition": "Relations of authority as exercised through institutional structures and spaces.",
       "scope_note": "Use for inquiry into access, surveillance, ordering, and authority; not an institutional affiliation field.",
@@ -2536,7 +2667,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     },
     {
@@ -2546,7 +2677,7 @@
       "url": "vocabulary.html#ethics-of-witnessing",
       "persistent_id": "urn:museum-of-one:vocabulary:ethics-of-witnessing",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "ethics of witnessing"
       ],
@@ -2565,7 +2696,7 @@
         "status": "local_editorial_access_term",
         "input_field": "subjects",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
@@ -2577,7 +2708,7 @@
       "url": "vocabulary.html#genre-book",
       "persistent_id": "urn:museum-of-one:vocabulary:genre-book",
       "scheme": "museum-of-one-discovery-vocabulary",
-      "scheme_version": 4,
+      "scheme_version": 6,
       "alternative_labels": [
         "Books",
         "Digital book"
@@ -2605,17 +2736,16 @@
         "status": "local_editorial_access_term",
         "input_field": "type",
         "editorial_owner": "Museum of One Digital Archive Library",
-        "reviewed": "2026-11-04"
+        "reviewed": "2026-11-11"
       }
     }
   ],
-  "vocabulary_version": 4,
-  "record_modified": "2026-11-05",
+  "vocabulary_version": 6,
+  "record_modified": "2026-11-13",
   "record_modified_provenance": {
     "status": "derived_from_description_history",
     "event_ids": [
-      "search-description-2026-11-05",
-      "osf-exact-edition-access-2026-11-05"
+      "current-repository-metadata-reconciliation-2026-11-13"
     ],
     "note": "Latest documented local description event; not a publication, repository or source-review date."
   },
@@ -2716,9 +2846,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Dorian Vale"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
@@ -2736,9 +2867,10 @@
       "source_location": {
         "kind": "web_page",
         "url": "https://www.museumofone.art/publication-moral-evidence-of-space/",
-        "precision": "page"
+        "precision": "named occurrence",
+        "text_quote": "Museum of One"
       },
-      "reviewed": "2026-11-04",
+      "reviewed": "2026-11-05",
       "reviewer": null,
       "unknowns": [
         "reviewer"
