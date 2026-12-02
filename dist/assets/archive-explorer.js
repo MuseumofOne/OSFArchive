@@ -47,7 +47,15 @@ function mount(root){
  function show(view,{push=false,focus=false}={}){
   state.view=VIEWS.has(view)?view:'overview';$$('[data-ax-panel]').forEach(panel=>panel.hidden=panel.dataset.axPanel!==state.view);$$('[data-ax-view]').forEach(link=>{if(link.dataset.axView===state.view)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
   if(state.view==='catalogue')filters();if(state.view==='reading')renderReading();if(state.view==='discover'){const form=$('[data-discovery-form]');form.elements.namedItem('q').value=state.dq||'';form.elements.namedItem('kind').value=state.dk||'';const collection=form.elements.namedItem('collection');if(collection)collection.value=state.dc||'';form.elements.namedItem('fulltext').checked=Boolean(state.fulltext);win.MuseumResearchDiscovery?.mount($('[data-research-discovery]'));form.dispatchEvent(new win.Event('input',{bubbles:true}));}
-  setHash(push);if(focus){const panel=$('[data-ax-panel="'+state.view+'"]'),target=panel.querySelector('input,select,h3');if(target){if(target.tagName==='H3')target.tabIndex=-1;target.focus({preventScroll:true});panel.scrollIntoView({behavior:'auto',block:'start'});}}
+  setHash(push);
+  if(focus){
+   const panel=$('[data-ax-panel="'+state.view+'"]');
+   const target=panel.querySelector(state.view==='reading'?'.ax-section-head :is(h2,h3)':'input,select,h3');
+   if(target){
+    if(target.matches('h2,h3'))target.tabIndex=-1;
+    target.focus({preventScroll:true});panel.scrollIntoView({behavior:'auto',block:'start'});
+   }
+  }
  }
  function syncTableFocus(region){region.tabIndex=region.scrollWidth>region.clientWidth?0:-1;}
  function clearComparison(){
@@ -142,7 +150,9 @@ function mount(root){
   if(state.view==='reading')renderReading();
  }
  const controller={show,root,updateRecords,get records(){return records.slice();}};
- controllers.set(root,controller);sync();show(state.view);return controller;
+ controllers.set(root,controller);sync();
+ show(state.view,{focus:win.location.hash.startsWith('#ax:')&&state.view==='reading'});
+ return controller;
 }
 return{STORAGE,shelfIds,handoffURL,readState,stateHash,mount};
 });

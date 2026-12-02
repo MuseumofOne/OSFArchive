@@ -6,6 +6,16 @@ on:
       - 'data/**'
       - 'dist/assets/documents/**'
       - 'scripts/stewardship.py'
+      - '.github/workflows/fixity.yml'
+      - '.github/workflows/pages.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'dist/assets/documents/**'
+      - 'scripts/stewardship.py'
+      - '.github/workflows/fixity.yml'
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,7 +30,7 @@ jobs:
       - name: Verify recorded content baseline
         run: python scripts/stewardship.py --verify
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && github.event_name != 'pull_request'
         with:
           name: archive-integrity-evidence
           path: data/stewardship.json

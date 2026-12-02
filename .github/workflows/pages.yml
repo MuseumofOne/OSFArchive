@@ -26,9 +26,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify the recorded archive baseline before reconciliation
+        run: python scripts/stewardship.py --verify
       - name: Install verification dependencies
         run: python -m pip install -r requirements-test.txt -r requirements-sync.txt
       - name: Restore encrypted synchronization checkpoint
+        id: restore_checkpoint
         if: github.event_name != 'pull_request'
         run: python scripts/website_state.py pull
       - name: Reconcile current public Ghost posts and pages
@@ -39,7 +42,7 @@ jobs:
           python scripts/website_sync.py
           python scripts/check_website_sync.py
       - name: Save encrypted revisions and stable mappings
-        if: always() && github.event_name != 'pull_request'
+        if: always() && steps.restore_checkpoint.outcome == 'success' && github.event_name != 'pull_request'
         run: python scripts/website_state.py push
       - name: Capture the public homepage carousel
         if: github.event_name != 'pull_request'
