@@ -15,7 +15,7 @@ from urllib.parse import urlsplit
 
 from integration_search import load_source_snapshots, public_export_eligible, searchable_text
 from identities import institutional_scope
-from publication_arrangement import TITLE_ALIASES, canonical_key
+from publication_arrangement import TITLE_ALIASES, canonical_key, edition_publication_kinds
 
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_VERSION = 2
@@ -102,6 +102,7 @@ def build_research_discovery(records, entities, vocab, programmes, origin, *, ro
     programme_urls = {p['url'] for p in public_programmes}
     programme_ids = {urlsplit(u).path.rstrip('/').split('/')[-1] for u in programme_urls}
     inventory = {canonical_key(row["source_url"]): row for row in website_inventory}
+    edition_kinds = edition_publication_kinds(website_inventory, by_id.values())
     publications_by_source = defaultdict(list)
     rows = []
     for rid, record in by_id.items():
@@ -118,6 +119,8 @@ def build_research_discovery(records, entities, vocab, programmes, origin, *, ro
                    identifiers=_texts([rid, record.get('accession'), record.get('doi'), record.get('conceptdoi'), record.get('isbn')]),
                    sources=[_source(record['zenodo_url'], 'Repository edition', reviewed=record.get('source_review', ''))],
                    search_text=searchable_text(discovery_record))
+        if rid in edition_kinds:
+            row['publication_kind'] = edition_kinds[rid]
         source = _url(record.get('institutional_url'))
         if source:
             parsed_source = urlsplit(source)
@@ -200,6 +203,9 @@ def build_research_discovery(records, entities, vocab, programmes, origin, *, ro
         row = _record('programme:' + pid, 'programme', programme['title'], origin + '/programmes.html#' + pid, programme.get('description') or programme.get('summary') or programme.get('status', ''))
         row.update(identity=programme['url'], status=programme.get('status', ''), identifiers=_texts([programme.get(k) for k in ('pirr_reference', 'pirr_project_id')]),
                    sources=[_source(programme['source_url'], 'Published programme record', reviewed=programme['reviewed'])])
+        entry = inventory.get(canonical_key(programme['url']))
+        if entry and 'publication_kind' in entry:
+            row['publication_kind'] = entry['publication_kind']
         for rid, record in by_id.items():
             for link in record.get('research_programmes', []):
                 if link.get('url') == programme['url'] and _url(link.get('source_url')):
@@ -224,6 +230,8 @@ def build_research_discovery(records, entities, vocab, programmes, origin, *, ro
                    sources=[_source(address, 'Public Ghost page', reviewed=page['reviewed'], sha256=page['source_sha256'])],
                    search_text=' '.join(_texts([page['title'], row['summary'], page.get('text'), page.get('author')])),
                    source_sha256=page['source_sha256'])
+        if 'publication_kind' in page:
+            row['publication_kind'] = page['publication_kind']
         source_key = canonical_key(address)
         entry = inventory.get(source_key)
         if entry:

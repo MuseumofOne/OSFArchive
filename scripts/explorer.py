@@ -11,6 +11,7 @@ from pathlib import Path
 from image_dimensions import attributes
 from integration_search import searchable_text
 from publication_arrangement import collection_link
+from publication_presentation import kind_attributes, kind_label
 
 
 def e(value):
@@ -43,13 +44,17 @@ def render_explorer(records, programmes, origin, *, standalone=False, collection
     model=[]
     for r in records:
         row={k:r.get(k) for k in ['id','accession','title','short_title','author','date','date_precision','type','collection','summary','subjects','doi','conceptdoi','isbn','language','medium','digital_formats','extent','license','institutional_url','zenodo_url','research_programmes','edition_statement','first_edition']}
+        kind = r.get('publication_kind')
+        if kind_attributes(kind):
+            row['publication_kind'] = kind
         row['id']=str(r['id']);model.append(row)
     def card(r):
         rid=str(r['id']);title=r.get('short_title') or r['title']
+        kind = r.get('publication_kind')
         image=(f'<img src="{asset(r["cover"])}" alt="{e(r.get("cover_alt") or "Published cover of "+r["title"])}" loading="lazy" decoding="async"{attributes(Path(__file__).resolve().parents[1]/"dist"/r["cover"])}>' if r.get('cover') else f'<div class="ax-type-cover"><span>Museum of One<br>Archival Library</span><strong>{e(title)}</strong><small>{e(r["author"])}</small></div>')
         search=searchable_text(r)
         read=f'<a data-ax-handoff href="{e(dest("read/"+rid+".html"))}">Read · {r["page_count"]} pp. ↗</a>' if r.get('reading_copy') else ''
-        return f'''<article class="ax-card" data-ax-record="{rid}" data-search="{e(search)}" data-collection="{e(r['collection'])}" data-type="{e(r['type'])}" data-year="{e(r['date'][:4])}" data-title="{e(r['title'])}" data-date="{e(r['date'])}"><div class="ax-reference"><span>{e(r['accession'])}</span><span>Item / PDF</span></div><a class="ax-cover" data-ax-handoff href="{e(dest('items/'+rid+'.html'))}">{image}</a><div class="ax-card-copy"><p class="ax-label">{e(r['type'])} · {e(r['date'])}</p><h3><a data-ax-handoff href="{e(dest('items/'+rid+'.html'))}">{e(title)}</a></h3><p class="ax-card-author">{e(r['author'])}</p><p class="ax-card-summary">{e(r['summary'])}</p><div class="ax-card-actions">{read}<button type="button" data-ax-save="{rid}" aria-pressed="false" aria-label="Save {e(title)} to reading list">＋ Save</button></div></div></article>'''
+        return f'''<article class="ax-card" data-ax-record="{rid}" data-search="{e(search)}" data-collection="{e(r['collection'])}" data-type="{e(r['type'])}" data-year="{e(r['date'][:4])}" data-title="{e(r['title'])}" data-date="{e(r['date'])}"{kind_attributes(kind)}><div class="ax-reference"><span>{e(r['accession'])}</span><span>Item / PDF</span></div><a class="ax-cover" data-ax-handoff href="{e(dest('items/'+rid+'.html'))}">{image}</a><div class="ax-card-copy"><p class="ax-label">{kind_label(kind, r['type'])} · {e(r['date'])}</p><h3><a data-ax-handoff href="{e(dest('items/'+rid+'.html'))}">{e(title)}</a></h3><p class="ax-card-author">{e(r['author'])}</p><p class="ax-card-summary">{e(r['summary'])}</p><div class="ax-card-actions">{read}<button type="button" data-ax-save="{rid}" aria-pressed="false" aria-label="Save {e(title)} to reading list">＋ Save</button></div></div></article>'''
     def nav(label,view,path,extra=''):
         return f'<a href="{e(dest(path))}" data-ax-view="{view}"{extra}>{label}</a>'
     html=f'''<section class="archive-explorer" id="archive-explorer" data-archive-explorer data-standalone="{str(standalone).lower()}" data-origin="{e(origin)}" aria-label="Interactive archive explorer">

@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import parse_qs, urljoin, urlsplit, urlencode
+from urllib.parse import parse_qs, unquote, urljoin, urlsplit, urlencode
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 from urllib.error import HTTPError, URLError
 from website_metadata import describe, public_page_citations
@@ -492,9 +492,11 @@ class PublicContentAPI(HTMLParser):
         return next(iter(keys))
 
 
-def fetch_collection(fetcher, policy):
+def fetch_collection(fetcher, policy, *, homepage_html=None):
     source = PublicContentAPI(policy["content_api_origin"])
-    source.feed(fetcher.get(ORIGIN + "/").decode())
+    if homepage_html is None:
+        homepage_html = fetcher.get(ORIGIN + "/").decode()
+    source.feed(homepage_html)
     key = source.key()
     rows = []
     seen = set()
@@ -891,6 +893,7 @@ def reconcile(
     at=None,
     dry=False,
     previous_projection=(),
+    publication_classifier=None,
 ):
     at = at or now()
     state = copy.deepcopy(state or {"schema_version": 1, "records": {}})
@@ -954,6 +957,16 @@ def reconcile(
                 link["url"] for link in candidate.links if is_upload(link["url"])
             ]
             continue
+        publication_kind = None
+        if publication_classifier is not None:
+            source_slug = r.get("slug") or unquote(urlsplit(r["url"]).path.strip("/").rsplit("/", 1)[-1])
+            publication_kind = publication_classifier(
+                {
+                    "slug": source_slug,
+                    "tags": r.get("tags") or [],
+                    "primary_tag": r.get("primary_tag"),
+                }
+            )
         parser = Readable(r["html"], r["url"])
         if r.get("feature_image"):
             parser.links.append(
@@ -1097,6 +1110,9 @@ def reconcile(
                 "document_language": {k: document[k] for k in ("language", "checked_at")} if document else None,
                 "attachments": assets,
                 "validation_issues": warnings,
+                # The classification follows the active public theme's taxonomy.
+                # It is kept outside the immutable Ghost source revision.
+                **({"publication_kind": publication_kind} if publication_kind is not None else {}),
             }
         )
         issues.extend({"source_id": rid, "issue": v} for v in warnings)
@@ -1174,6 +1190,7 @@ def projection(public):
                 "source_sha256": p["capture"]["content_hash"],
                 "authors": [x["name"] for x in p["source"]["creators"]],
                 "tags": p["source"]["subjects"],
+                **({"publication_kind": p["publication_kind"]} if "publication_kind" in p else {}),
             }
             for p in public
         ],
@@ -1203,11 +1220,15 @@ def main():
         try:
             if not args.dry_run and (work / "public").exists():
                 shutil.rmtree(work / "public")
-            rows = (
-                json.loads(args.fixtures.read_text())
-                if args.fixtures
-                else fetch_collection(fetcher, policy)
-            )
+            publication_classifier = None
+            if args.fixtures:
+                rows = json.loads(args.fixtures.read_text())
+            else:
+                homepage_html = fetcher.get(ORIGIN + "/").decode()
+                if not args.dry_run:
+                    from ghost_publication_kinds import fetch_publication_classifier
+                    publication_classifier = fetch_publication_classifier(fetcher, homepage_html)
+                rows = fetch_collection(fetcher, policy, homepage_html=homepage_html)
             state, public, report = reconcile(
                 rows,
                 state,
@@ -1217,6 +1238,7 @@ def main():
                 fetcher,
                 dry=args.dry_run,
                 previous_projection=old,
+                publication_classifier=publication_classifier,
             )
         except (FetchFailure, ValueError, KeyError) as e:
             # Fail closed for runtime website copies on a source-wide verification failure.

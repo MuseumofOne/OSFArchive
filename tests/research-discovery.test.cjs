@@ -3,11 +3,52 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const api = require('../dist/assets/research-discovery.js');
+const {catalogueRecords} = require('../dist/assets/archive-live.js');
 const origin = 'https://archive.museumofone.art';
 const root = path.resolve(__dirname, '..');
 const load = name => JSON.parse(fs.readFileSync(path.join(root, name), 'utf8'));
 const response = payload => ({ok: true, headers: {get: () => null}, text: async () => JSON.stringify(payload)});
 const fixture = () => ({schema_version: 2, index_kind: 'discovery', canonical_origin: origin, content_version: 'a'.repeat(64), records: [{id: 'publication:123', kind: 'publication', title: 'Exact witness', url: origin + '/items/123.html', summary: 'Source description', aliases: ['Witness alternative'], identifiers: ['10.1234/example'], relationships: [], sources: [{url: 'https://zenodo.org/records/123'}], search_text: 'Exact witness proof evidence'}]});
+
+test('publication colors require a recognized palette and an exact verified website capture', () => {
+ const publication_kind={kind:'art-history',label:'Art history',palette:'rosewood'};
+ const url='https://www.museumofone.art/example/',id='website:'+'1'.repeat(24);
+ const archive_url=origin+'/website/web-'+'2'.repeat(24)+'.html',source_sha256='a'.repeat(64);
+ const record={id,kind:'website',url,original_url:url,archive_url,source_sha256,publication_kind,
+  sources:[{url,sha256:source_sha256,reviewed:'2026-12-05'}],
+  relationships:[{relation:'Stored website capture',target_id:id,url:archive_url,source_url:url}]};
+ assert.deepEqual(api.discoveryPublicationKind(record,origin),publication_kind);
+ const programme={id:'programme:example',kind:'programme',identity:url,publication_kind};
+ assert.deepEqual(api.discoveryPublicationKind(programme,origin,new Map([[url,record]])),publication_kind);
+ assert.equal(api.discoveryPublicationKind(programme,origin,new Map()),null);
+ assert.equal(api.discoveryPublicationKind({...programme,id:'programme:other'},origin,new Map([[url,record]])),null);
+ for(const update of [{archive_url:null},{visibility:'private'},{public:false},{draft:true},{kind:'entity'},
+  {publication_kind:{...publication_kind,palette:'unknown'}},{sources:[]},
+  {relationships:[{...record.relationships[0],target_id:'website:'+'3'.repeat(24)}]}]){
+  assert.equal(api.discoveryPublicationKind({...record,...update},origin),null);
+ }
+});
+
+test('publication presentation preserves bibliographic type and clears stale color attributes', () => {
+ const publication_kind={kind:'research-dialogue',label:'Research dialogue',palette:'amber'};
+ const index=fixture();
+ Object.assign(index.records[0],{resource_type:'Research dialogue',publication_kind});
+ const [current]=catalogueRecords(index);
+ assert.equal(current.type,'Research dialogue');
+ assert.deepEqual(current.publication_kind,publication_kind);
+ const item={dataset:{}};
+ const label={ownerDocument:{createElement:()=>({})},replaceChildren(...children){this.children=children;}};
+ api.renderPublicationKind(item,label,api.publicationKind(current.publication_kind),[current.type,'Essays & research']);
+ assert.deepEqual(item.dataset,{publicationKind:'research-dialogue',publicationPalette:'amber'});
+ assert.deepEqual(label.children,[{className:'archive-publication-kind',textContent:'Research dialogue'},' · Essays & research']);
+ api.renderPublicationKind(item,label,api.publicationKind(current.publication_kind),['Documentary study','Essays & research']);
+ assert.deepEqual(label.children,['Documentary study · ',{className:'archive-publication-kind',textContent:'Research dialogue'},' · Essays & research']);
+ delete index.records[0].publication_kind;
+ const [fresh]=catalogueRecords(index,[current]);
+ api.renderPublicationKind(item,label,api.publicationKind(fresh.publication_kind),[fresh.type]);
+ assert.deepEqual(item.dataset,{});
+ assert.equal(label.textContent,'Research dialogue');
+});
 
 test('exact identifiers, titles, aliases and explanations outrank metadata noise', () => {
  const exact=fixture().records[0], noise={...exact,id:'publication:124',url:origin+'/items/124.html',title:'Other',aliases:[],identifiers:[],search_text:'Exact witness Witness alternative 10.1234/example'};

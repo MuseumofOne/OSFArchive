@@ -3,6 +3,7 @@
 from html import escape
 from dialogue_guide import guided_dialogues
 from identities import institutional_scope
+from publication_presentation import kind_attributes, kind_label
 import json
 from urllib.parse import quote, urlsplit
 
@@ -221,6 +222,8 @@ def publication_inventory(captures, editions):
             "capture_path": f'website/{capture["archive_id"]}.html',
             "edition_path": f'items/{edition["id"]}.html' if edition else None,
         }
+        if "publication_kind" in capture:
+            row["publication_kind"] = capture["publication_kind"]
         if source["url"] in REVIEWED_PUBLICATION_DOIS:
             doi, scope, reviewed = REVIEWED_PUBLICATION_DOIS[source["url"]]
             row["related_publication_doi"] = {
@@ -230,6 +233,25 @@ def publication_inventory(captures, editions):
             }
         rows.append(row)
     return sorted(rows, key=lambda row: row["date"] or "", reverse=True)
+
+
+def edition_publication_kinds(website_inventory, records):
+    """Project a label only from the edition's linked institutional website record."""
+    kinds = {
+        canonical_key(row["source_url"]): row["publication_kind"]
+        for row in website_inventory if "publication_kind" in row
+    }
+    result = {}
+    for record in records:
+        source = record.get("institutional_url") or ""
+        parsed = urlsplit(source)
+        if (parsed.scheme != "https" or parsed.netloc not in ("www.museumofone.art", "museumofone.art")
+                or parsed.query or parsed.fragment):
+            continue
+        kind = kinds.get(canonical_key(source))
+        if kind is not None:
+            result[str(record["id"])] = kind
+    return result
 
 
 def mirror_quality(inventory):
@@ -293,9 +315,12 @@ def publication_card(row, *, catalogue=False):
     capture = escape(row["capture_path"], quote=True)
     edition = row["edition_path"]
     edition_link = f'<a href="{escape(edition, quote=True)}">Deposited edition ↗</a>' if edition else ""
+    kind = row.get("publication_kind")
+    label = kind_label(kind)
+    kind_line = f'<p class="archive-publication-kind-line">{label}</p>' if label else ""
     return (
-        f'<article class="{css}" id="{escape(row["id"], quote=True)}"{attrs}>'
-        f'<p class="eyebrow">{details}</p><h3><a href="{capture}">{title}</a></h3>'
+        f'<article class="{css}" id="{escape(row["id"], quote=True)}"{attrs}{kind_attributes(kind)}>'
+        f'<p class="eyebrow">{details}</p>{kind_line}<h3><a href="{capture}">{title}</a></h3>'
         f'<p>{summary}</p>{edition_link}</article>'
     )
 

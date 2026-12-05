@@ -555,6 +555,34 @@ body.archive-registry {
   background: #f7efdf;
 }
 .archive-registry .archive-explorer .discovery-snippet { background: transparent; }
+.archive-registry {
+  --publication-rosewood: #793b4b;
+  --publication-olive: #4c5a32;
+  --publication-amber: #754116;
+}
+.archive-registry :where([data-publication-palette="rosewood"]) { --publication-ink: var(--publication-rosewood); }
+.archive-registry :where([data-publication-palette="olive"]) { --publication-ink: var(--publication-olive); }
+.archive-registry :where([data-publication-palette="amber"]) { --publication-ink: var(--publication-amber); }
+.archive-registry .archive-publication-kind {
+  display: inline-block;
+  max-inline-size: 100%;
+  padding-inline-start: .5em;
+  border-inline-start: 2px solid currentColor;
+  color: var(--publication-ink, currentColor);
+  font: 700 .78rem/1.4 var(--sans, system-ui, sans-serif);
+  letter-spacing: normal;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.archive-registry :is(.page-head, .publication-card) .archive-publication-kind-line {
+  margin-block: .35rem .75rem;
+}
+.archive-registry :is(.catalogue-card, .publication-card, .discovery-result)[data-publication-palette] {
+  border-block-end-color: var(--publication-ink);
+}
+.archive-registry :is(.programme-section, .programme-output)[data-publication-palette] {
+  border-block-start-color: var(--publication-ink);
+}
 .archive-registry .discovery-fallback { background: #e7dcc6; }
 .archive-registry .archive-dialog {
   background: #f4ebd9;

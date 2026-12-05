@@ -311,8 +311,40 @@ body:has(.archive-explorer.ax-expanded){overflow:hidden}
 .archive-explorer .discovery-snippet { background: transparent; }
 .archive-explorer .discovery-result :is(h2, h3) { color: var(--ax-ink); }
 .archive-explorer ::selection { background: #d6bd88; color: #29241e; }
+
+/* The explorer has a dark reading desk and paper edition cards in both hosts. */
+.archive-explorer {
+  --publication-rosewood: #e0a9b5;
+  --publication-olive: #c5ce9c;
+  --publication-amber: #e8bb7f;
+}
+.archive-explorer .ax-card {
+  --publication-rosewood: #793b4b;
+  --publication-olive: #4c5a32;
+  --publication-amber: #754116;
+}
+.archive-explorer :where([data-publication-palette="rosewood"]) { --publication-ink: var(--publication-rosewood); }
+.archive-explorer :where([data-publication-palette="olive"]) { --publication-ink: var(--publication-olive); }
+.archive-explorer :where([data-publication-palette="amber"]) { --publication-ink: var(--publication-amber); }
+.archive-explorer .archive-publication-kind {
+  display: inline-block;
+  max-inline-size: 100%;
+  padding-inline-start: .5em;
+  border-inline-start: 2px solid currentColor;
+  color: var(--publication-ink, currentColor);
+  font: 700 .78rem/1.4 var(--ax-sans);
+  letter-spacing: normal;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.archive-explorer :is(.ax-card, .ax-reading-entry, .discovery-result)[data-publication-palette] {
+  border-block-end-color: var(--publication-ink);
+}
 @media print {
   .archive-explorer {
+    --publication-rosewood: #793b4b;
+    --publication-olive: #4c5a32;
+    --publication-amber: #754116;
     --ax-paper: white;
     --ax-white: white;
     --ax-ink: #222;

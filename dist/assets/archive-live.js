@@ -57,6 +57,7 @@
                 date,
                 date_precision: date ? ({4: 'year', 7: 'month', 10: 'day'}[date.length]) : '',
                 type: text(record.resource_type),
+                publication_kind: record.publication_kind ?? null,
                 collection: text(record.collection) || 'Other publications',
                 summary: text(record.summary),
                 subjects: texts(record.subjects),
@@ -155,7 +156,10 @@
             });
             const set = (selector, value) => { const node = card.querySelector(selector); if (node) node.textContent = value; };
             set('.ax-reference > span:first-child', record.accession);
-            set('.ax-card-copy > .ax-label', [record.type, record.date].filter(Boolean).join(' · '));
+            const typeLabel = card.querySelector('.ax-card-copy > .ax-label');
+            if (typeLabel && discovery.renderPublicationKind) {
+                discovery.renderPublicationKind(card, typeLabel, discovery.publicationKind(record.publication_kind), [record.type, record.date]);
+            } else set('.ax-card-copy > .ax-label', [record.type, record.date].filter(Boolean).join(' · '));
             set('.ax-card-copy h3 a', record.short_title);
             set('.ax-card-author', record.author);
             set('.ax-card-summary', record.summary);

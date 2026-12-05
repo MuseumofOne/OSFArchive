@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from archive_design import asset_url
 from html import escape, unescape
+from publication_presentation import kind_label
 import json, shutil, re
 from urllib.parse import urlsplit
 from identities import entity_uri
@@ -390,10 +391,14 @@ def build_website_pages(work, out, write, layout, origin, *, methodology=None, m
                 "version_family": "The catalogue’s institutional metadata review records the concept DOI for this version family.",
                 "work": "The catalogue links the source at work level.",
             }[arrangement["edition_relationship"]]))
+        label = kind_label(arrangement.get("publication_kind"))
+        kind_line = f'<p class="archive-publication-kind-line">{label}</p>' if label else ""
         content = (
             '<div class="website-record"><div class="page-head"><div class="eyebrow">Website capture / '
             + e(rid)
-            + "</div><h1>"
+            + "</div>"
+            + kind_line
+            + "<h1>"
             + e(r["title"])
             + "</h1><p>"
             + e(p["summary"])

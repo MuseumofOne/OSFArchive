@@ -26,6 +26,35 @@ class Sync(unittest.TestCase):
   state,public,r=self.run_sync(dry=True);self.assertEqual(r['eligible_records'],1);self.assertEqual(r['changes'][0]['action'],'missing');self.assertFalse((self.work/'state.json').exists());self.assertFalse((self.work/'vault').exists())
  def test_new_record_unicode_repeated_metadata_and_private_fields(self):
   state,p,r=self.run_sync();self.assertEqual(p[0]['source']['title'],'تجربة — 考察');self.assertEqual(len(p[0]['source']['source_declared_metadata']),3);self.assertEqual(p[0]['source']['subjects'],['Public subject']);self.assertNotIn('private@example.com',encoded(p).decode());self.assertNotIn('html',encoded(state).decode());self.assertEqual(len(state['records']),1)
+ def test_classification_exports_without_revising_the_ghost_source(self):
+  from publication_arrangement import edition_publication_kinds, publication_inventory
+  baseline,old,_=self.run_sync()
+  mark={'kind':'working-paper','label':'Working paper','palette':'amber'}
+  def classify(record):
+   self.assertEqual(record['slug'],'a')
+   self.assertEqual([tag['name'] for tag in record['tags']],['Public subject','#private'])
+   return mark
+  state,captures,report=self.run_sync(state=baseline,publication_classifier=classify)
+  record,=captures
+  self.assertEqual(report['changes'][0]['action'],'unchanged')
+  self.assertEqual(state['records'][RID]['revisions'],baseline['records'][RID]['revisions'])
+  self.assertEqual(record['source'],old[0]['source'])
+  self.assertEqual(record['publication_kind'],mark)
+  self.assertEqual(projection(captures)['records'][0]['publication_kind'],mark)
+  self.assertNotIn('#private',encoded([captures,projection(captures)]).decode())
+  inventory=publication_inventory(captures,[])
+  source=record['source']['url']
+  editions=[{'id':'1','institutional_url':source},{'id':'2','institutional_url':source+'?preview=1'},
+            {'id':'3','institutional_url':source+'other/'},{'id':'4'}]
+  self.assertEqual(inventory[0]['publication_kind'],mark)
+  self.assertEqual(edition_publication_kinds(inventory,editions),{'1':mark})
+  out=self.root/'dist'
+  def write(path,html):
+   file=out/path;file.parent.mkdir(parents=True,exist_ok=True);file.write_text(html)
+  build_website_pages(self.work,out,write,lambda title,description,body,*args,**kw:body,'https://archive.museumofone.art')
+  projected,=json.loads((out/'metadata/website-captures.json').read_text())
+  self.assertEqual(projected['publication_kind'],mark)
+  self.assertEqual(projected['capture'],old[0]['capture'])
  def test_repeated_updates_preserve_publication_date_and_revisions(self):
   s,p,r=self.run_sync();s2,p2,r2=self.run_sync(state=s);self.assertEqual(s2['records'][RID]['revisions'],s['records'][RID]['revisions']);self.assertEqual(r2['changes'][0]['action'],'unchanged')
   self.row['record'].update(html='<p>Revised text</p>',published_at='2026-01-01T00:00:00Z',updated_at='2026-11-05T11:00:00Z')

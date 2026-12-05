@@ -82,6 +82,9 @@ function mount(root){
   if(!known.length&&!unknown.length)host.append(make('p','ax-note','Use Save on a catalogue record to build your reading list.'));
   known.forEach(record=>{const article=make('article','ax-reading-entry'),label=make('label'),check=make('input');article.dataset.axReadingId=record.id;check.type='checkbox';check.checked=selected.has(record.id);check.setAttribute('aria-label','Compare '+record.title);label.append(check);check.addEventListener('change',()=>{if(check.checked&&selected.size===3){check.checked=false;announce('Choose up to three records to compare.');return;}if(check.checked)selected.add(record.id);else selected.delete(record.id);updateReadingCompare();});
    const copy=make('div'),ref=make('p','ax-label',record.accession),title=make('h3'),link=make('a',null,record.short_title||record.title);link.href=href('items/'+record.id+'.html');link.dataset.axHandoff='';title.append(link);copy.append(ref,title,make('p',null,record.author+' · '+record.date));
+   const discovery=win.MuseumResearchDiscovery;
+   const publication=discovery?.publicationKind?.(record.publication_kind);
+   if(publication)discovery.renderPublicationKind(article,ref,publication,[record.type,record.accession]);
    const remove=make('button',null,'Remove');remove.type='button';remove.setAttribute('aria-label','Remove '+record.title);remove.addEventListener('click',()=>{saved=saved.filter(id=>id!==record.id);selected.delete(record.id);persist();announce('Removed from your reading list.');});article.append(label,copy,remove);host.append(article);
   });
   $('[data-ax-export]').disabled=!known.length;$('[data-ax-clear]').disabled=!saved.length;updateReadingCompare();

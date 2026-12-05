@@ -5,6 +5,48 @@
  const normalize=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[‘’]/g,"'").replace(/[–—]/g,'-').toLowerCase().replace(/\s+/g,' ').trim();
  const words=value=>normalize(value).replace(/["“”]/g,'').split(/\s+/).filter(Boolean);
  const collectionLabel=value=>value==='rai-published-research'?'Published RAI research: Korean art comparisons':value;
+ const PUBLICATION_PALETTES=new Set(['rosewood','olive','amber']);
+ function publicationKind(value){
+  if(!value||typeof value.kind!=='string'||!/^[a-z0-9][a-z0-9-]*$/.test(value.kind)
+     ||typeof value.label!=='string'||!value.label.trim()||value.label.length>120
+     ||!PUBLICATION_PALETTES.has(value.palette))return null;
+  return{kind:value.kind,label:value.label.trim(),palette:value.palette};
+ }
+ function discoveryPublicationKind(record,origin,websiteByURL){
+  const presentation=publicationKind(record.publication_kind);
+  if(!presentation||record.visibility&&record.visibility!=='public'||record.public===false||record.draft===true)return null;
+  if(record.kind==='publication')return presentation;
+  if(record.kind==='programme'){
+   const website=websiteByURL?.get(record.identity);
+   const slug=website?.url.replace(/\/$/,'').split('/').pop();
+   const current=website?.kind==='website'&&record.id==='programme:'+slug&&discoveryPublicationKind(website,origin);
+   return current&&current.kind===presentation.kind&&current.label===presentation.label&&current.palette===presentation.palette?presentation:null;
+  }
+  if(record.kind!=='website'||record.original_url!==record.url||!record.archive_url?.startsWith(origin+'/')
+     ||!/^website\/web-[a-f0-9]{24}\.html$/.test(record.archive_url.slice(origin.length+1))
+     ||!/^[a-f0-9]{64}$/.test(record.source_sha256||''))return null;
+  const source=record.sources?.some(entry=>entry?.url===record.url&&entry.sha256===record.source_sha256&&entry.reviewed);
+  const capture=record.relationships?.some(edge=>edge?.relation==='Stored website capture'&&edge.target_id===record.id
+     &&edge.url===record.archive_url&&edge.source_url===record.url);
+  return source&&capture?presentation:null;
+ }
+ function renderPublicationKind(item,label,presentation,details){
+  const distinctText=text=>text&&(!presentation||normalize(text)!==normalize(presentation.label));
+  if(!presentation){
+   delete item.dataset.publicationKind;
+   delete item.dataset.publicationPalette;
+   label.textContent=details.filter(Boolean).join(' · ');
+   return;
+  }
+  item.dataset.publicationKind=presentation.kind;
+  item.dataset.publicationPalette=presentation.palette;
+  const [resourceType,...context]=details;
+  const name=label.ownerDocument.createElement('span');
+  name.className='archive-publication-kind';
+  name.textContent=resourceType&&!distinctText(resourceType)?resourceType:presentation.label;
+  const suffix=context.filter(distinctText).join(' · ');
+  label.replaceChildren(...[distinctText(resourceType)&&resourceType+' · ',name,suffix&&' · '+suffix].filter(Boolean));
+ }
  function baseURL(value){const base=String(value||'').replace(/\/$/,''),u=new URL(base);if(u.protocol!=='https:'||u.username||u.password||u.search||u.hash||u.href.replace(/\/$/,'')!==base||u.pathname.split('/').some(p=>p==='.'||p==='..'))throw new Error('Invalid discovery origin');return base;}
  function validateIndex(payload,expectedOrigin){
   const origin=baseURL(expectedOrigin);
@@ -200,7 +242,8 @@
    ?' Showing curated records from the bundled snapshot. Website records require the live archive.' :'';
   const params=new URLSearchParams(doc.location.search);if(params.has('q'))input.value=params.get('q');['kind','collection','year','subject','material_type','period','languages','transcription_status','source_layer'].forEach(k=>{const control=form.elements.namedItem(k);if(control&&params.has(k))control.value=params.get(k);});if(fulltext&&params.has('fulltext'))fulltext.checked=params.get('fulltext')==='1';
   const el=(tag,cls,text)=>{const node=doc.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;};
-  const destination=value=>resultURL(value,{origin:container.dataset.archiveOrigin||'https://archive.museumofone.art',pageURL:doc.location.href,localResults:container.dataset.localResults==='true'});
+  const origin=baseURL(container.dataset.archiveOrigin||'https://archive.museumofone.art');
+  const destination=value=>resultURL(value,{origin,pageURL:doc.location.href,localResults:container.dataset.localResults==='true'});
   const passageType=()=>!kind?.value||['publication','chapter','passage'].includes(kind.value);
   const wantsPassages=()=>Boolean(fulltext?.checked&&passageType());
   function syncPassageControls(event){if(kind?.value==='passage'&&fulltext){if(event?.target===fulltext&&!fulltext.checked)kind.value='';else fulltext.checked=true;}if(fulltext)fulltext.disabled=!passageType();}
@@ -255,10 +298,12 @@
    const renderKey=JSON.stringify([payload.content_version,wantsPassages()?passages?.content_version||'':'',input.value,filters,shown]);
    if(renderKey!==lastRenderKey){
    lastRenderKey=renderKey;results.replaceChildren();
+   const websiteByURL=new Map(payload.records.filter(record=>record.kind==='website').map(record=>[record.url,record]));
    found.slice(0,shown).forEach(record=>{
     const type=record.kind==='entity'?(record.entity_type||'Entity'):(record.record_level||record.resource_type||record.kind);
-    const item=el('li','discovery-result'),label=el('p','discovery-result-kind',[type,collectionLabel(record.collection)].filter(Boolean).join(' · ')),heading=el('h3'),link=el('a',null,record.title);
+    const item=el('li','discovery-result'),label=el('p','discovery-result-kind'),heading=el('h3'),link=el('a',null,record.title);
     item.dataset.discoveryId=record.id;
+    renderPublicationKind(item,label,discoveryPublicationKind(record,origin,websiteByURL),[type,collectionLabel(record.collection)]);
     const capture=record.archive_url||record.relationships?.find(edge=>edge.relation==='Stored website capture')?.url;
     link.href=destination(capture||record.url);heading.append(link);item.append(label,heading,el('p','discovery-match-reason',record.match_reason));
     if(capture||record.original_url){
@@ -323,5 +368,5 @@
   controllers.set(container,controller);
   return controller;
  }
- return{normalize,baseURL,validateIndex,matches,resultURL,excerpt,rankRecords,mergeIndexes,fetchIndex,loadIndexes,loadPassageIndexes,watchIndexSet,mount};
+ return{normalize,baseURL,validateIndex,matches,resultURL,excerpt,rankRecords,mergeIndexes,fetchIndex,loadIndexes,loadPassageIndexes,watchIndexSet,publicationKind,discoveryPublicationKind,renderPublicationKind,mount};
 });

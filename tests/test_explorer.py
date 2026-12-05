@@ -58,6 +58,27 @@ class ExplorerContract(unittest.TestCase):
   self.assertTrue(all(value==searchable_text(record) for value in searches))
   for term in ['978-1-06-982034-1','Source keyword','Source title variant','A discussed artist']:
    self.assertTrue(all(term in value for value in searches))
+ def test_editorial_palette_retains_bibliographic_type_and_canonical_record_link(self):
+  record=self.fixture()[0]
+  kind={'kind':'art-history-study','label':'Art history study','palette':'rosewood'}
+  record.update(type='Working paper',publication_kind=kind)
+  for standalone in [True,False]:
+   with self.subTest(standalone=standalone):
+    html=render_explorer([record],[],'https://archive.museumofone.art',standalone=standalone)
+    self.assertIn('data-type="Working paper"',html)
+    self.assertIn('Working paper · <span class="archive-publication-kind"',html)
+    self.assertIn('data-publication-kind="art-history-study" data-publication-palette="rosewood">Art history study</span>',html)
+    self.assertIn('items/123.html' if standalone else 'https://archive.museumofone.art/items/123.html',Inspect(html).links)
+    model=json.loads(html.split('data-ax-records>',1)[1].split('</script>',1)[0])
+    self.assertEqual(model[0]['publication_kind'],kind)
+    self.assertEqual(model[0]['type'],'Working paper')
+ def test_same_dialogue_label_renders_once_without_changing_its_type_facet(self):
+  record=self.fixture()[0]
+  record.update(type='Research dialogue',publication_kind={'kind':'research-dialogue','label':'Research dialogue','palette':'amber'})
+  html=render_explorer([record],[],'https://archive.museumofone.art')
+  self.assertIn('data-type="Research dialogue"',html)
+  self.assertIn('<p class="ax-label"><span class="archive-publication-kind"',html)
+  self.assertNotIn('Research dialogue · <span class="archive-publication-kind"',html)
  def test_generated_partial_and_current_homepage_have_same_catalogue(self):
   fragment=(ROOT/'dist/integration/archive-explorer.hbs').read_text()
   page=(ROOT/'dist/index.html').read_text()
