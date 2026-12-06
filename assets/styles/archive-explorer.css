@@ -332,7 +332,7 @@ body:has(.archive-explorer.ax-expanded){overflow:hidden}
   padding-inline-start: .5em;
   border-inline-start: 2px solid currentColor;
   color: var(--publication-ink, currentColor);
-  font: 700 .78rem/1.4 var(--ax-sans);
+  font: 700 12.5px/1.4 var(--ax-sans);
   letter-spacing: normal;
   text-transform: none;
   overflow-wrap: anywhere;
