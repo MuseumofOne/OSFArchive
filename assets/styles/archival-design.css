@@ -569,7 +569,7 @@ body.archive-registry {
   padding-inline-start: .5em;
   border-inline-start: 2px solid currentColor;
   color: var(--publication-ink, currentColor);
-  font: 700 .78rem/1.4 var(--sans, system-ui, sans-serif);
+  font: 700 12.5px/1.4 var(--sans, system-ui, sans-serif);
   letter-spacing: normal;
   text-transform: none;
   overflow-wrap: anywhere;
