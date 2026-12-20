@@ -21,6 +21,35 @@ def load_pirr(path=None):
     return json.loads(Path(path or Path(__file__).resolve().parents[1] / "data/pirr.json").read_text())
 
 
+# The source inventory preserves its historical links. These are the public
+# destinations independently checked for the first edition of the registry.
+PIRR_HOME = "https://pirr.museumofone.art/"
+PIRR_PATHS = {
+    "moo-program-2b3ad664cbd92f69b862db8c": "reference",
+    "moo-program-ccb726880981ccbeb400023c": "reference",
+    "moo-program-cea97d3424057b2f28700b16": "reference",
+    "moo-program-fc96d462c463652ce260cd27": "reference",
+    "pir-prj-br3k2hk9": "id",
+    "pir-prj-dd7kt5rw": "id",
+    "pir-prj-pyp5yx3w": "id",
+    "pir-prj-xgd6wb9d": "id"
+}
+
+
+def public_record_url(identifier):
+    value = identifier["value"]
+    family = PIRR_PATHS.get(value)
+    if family and identifier["scheme"] == {"id": "PIRR project ID", "reference": "PIRR programme reference"}[family]:
+        return f"{PIRR_HOME}{family}/{value}/"
+    return ""
+
+
+def public_identifier(identifier):
+    label = f'<code>{_e(identifier["value"])}</code>'
+    url = public_record_url(identifier)
+    return f'<a href="{_e(url)}">{label}</a>' if url else label
+
+
 def _url(value):
     parsed = urlsplit(value)
     return parsed.scheme + "://" + parsed.netloc + parsed.path.rstrip("/") + "/"
@@ -100,7 +129,7 @@ def pirr_item_panel(record, base="../"):
         return ""
     body = '<section class="item-section pirr-context" id="pirr-context"><div class="section-no">PIRR / Research record crosswalk</div><h2>Research programme connections</h2><p>Follow this publication into its research context and explore related work. Programme stage and publication status are described separately.</p><dl class="metadata">'
     for link in links:
-        ids = " · ".join(f'{_e(i["scheme"])}: <code>{_e(i["value"])}</code>' for i in link["identifiers"])
+        ids = " · ".join(f'{_e(i["scheme"])}: {public_identifier(i)}' for i in link["identifiers"])
         body += (f'<div><dt><a href="{_e(base + link["registry_url"])}">{_e(link["programme_title"])}</a></dt>'
                  f'<dd>{_e(link["relation"])}<small>{_e(link["relation_note"])}</small>'
                  f'<p>{ids or "No public PIRR identifier transcribed for this programme account."}</p>'
@@ -144,13 +173,17 @@ def build_pirr_pages(records, programmes, data, write, layout, origin, *, websit
     body = ('<div class="page-head"><div class="breadcrumb"><a href="index.html">Archive</a> / Research registry</div>'
             '<div class="eyebrow">Post-Interpretive Research Registry / Public research crosswalk</div>'
             '<h1>Follow the research</h1><p>Move between research questions, published programme references, deposited editions and the texts within them.</p>'
-            f'<div class="action-row"><a class="button" href="{_e(data["registry_url"])}">Museum of One research registry ↗</a>'
+            f'<div class="action-row"><a class="button" href="{PIRR_HOME}">Open PIRR ↗</a>'
             '<a class="text-link" href="programmes.html">Research pathways ↗</a><a class="text-link" href="data/research-crosswalk.json" download>JSON crosswalk ↓</a><a class="text-link" href="data/research-crosswalk.csv" download>CSV references ↓</a></div></div>'
             f'<section class="item-section"><div class="section-no">{len(by_key):02d} programme accounts · {identifiers:02d} published research identifiers · {linked:02d} linked archive items</div>'
             '<h2>Search the research record</h2><form role="search" action="research-registry.html" method="get" id="registry-search-form"><label for="registry-search">Programme, research question, PIRR ID, DOI, item number or text title</label><div class="action-row"><input type="search" name="q" id="registry-search" placeholder="Try: pir-prj-pyp5yx3w or historical answerability" autocomplete="off"><button class="button" type="submit">Find references</button><button type="button" class="button button-outline" id="registry-reset">Show all</button></div></form><p id="registry-results" role="status" aria-live="polite"></p></section>'
             '<section class="item-section"><h2>Reading the identifiers</h2><dl class="metadata"><div><dt>PIRR project ID</dt><dd>Identifies a registered programme record in Museum of One’s research infrastructure.</dd></div><div><dt>PIRR programme reference</dt><dd>Connects a working research record with its public programme account.</dd></div><div><dt>Publication DOI / Zenodo record</dt><dd>Identifies a deposited publication edition. Its identity is retained when linked to a programme.</dd></div><div><dt>Archive / component reference</dt><dd>Identifies a local catalogue description. A component reference leads to a text inside its parent edition.</dd></div></dl>'
             f'<p><a href="{_e(data.get("registry_source_url", data["registry_url"]))}">Source: Museum of One’s explanation of PIRR and reference types ↗</a>. Source review: {_e(data["reviewed"])}.</p></section><div class="registry-directory">')
-    export = {"reviewed": data["reviewed"], "scope": data["scope"], "archive_origin": origin.rstrip("/"), "registry_url": data["registry_url"], "programmes": deepcopy(data["programmes"]), "programme_relations": deepcopy(data.get("programme_relations", [])), "publications": []}
+    export = {"reviewed": data["reviewed"], "scope": data["scope"], "archive_origin": origin.rstrip("/"), "registry_url": PIRR_HOME, "registry_source_url": data["registry_source_url"], "programmes": deepcopy(data["programmes"]), "programme_relations": deepcopy(data.get("programme_relations", [])), "publications": []}
+    for item in export["programmes"]:
+        for identifier in item.get("identifiers", []):
+            if public_record_url(identifier):
+                identifier["record_url"] = public_record_url(identifier)
     for p in data["programmes"]:
         related = [(r, link) for r in records for link in r["pirr_references"] if link["programme_key"] == p["key"]]
         archive_sources = False
@@ -162,7 +195,7 @@ def build_pirr_pages(records, programmes, data, write, layout, origin, *, websit
             if p.get(field):
                 body += f'<div><dt>{label}</dt><dd>{_e(p[field])}</dd></div>'
         for identifier in p.get("identifiers", []):
-            body += f'<div id="{_e(identifier["value"])}"><dt>{_e(identifier["scheme"])}</dt><dd><code>{_e(identifier["value"])}</code> · <a href="{_e(identifier["source_url"])}">Published identifier source ↗</a></dd></div>'
+            body += f'<div id="{_e(identifier["value"])}"><dt>{_e(identifier["scheme"])}</dt><dd>{public_identifier(identifier)} · <a href="{_e(identifier["source_url"])}">Published identifier source ↗</a></dd></div>'
         if not p.get("identifiers"):
             body += '<div><dt>Published PIRR identifier</dt><dd>No identifier transcribed from the reviewed public account. The programme URL remains its source reference.</dd></div>'
         body += f'<div><dt>Public account / source</dt><dd><a href="{_e(p["url"])}">Read the complete programme record ↗</a> · Reviewed {_e(p["reviewed"])}</dd></div></dl>'
@@ -197,28 +230,31 @@ def build_pirr_pages(records, programmes, data, write, layout, origin, *, websit
         body += ('<section class="item-section registry-record" data-registry-entry data-search="' + _e(' '.join(str(v) for r in unlinked for v in [r['title'], r.get('accession'), r.get('doi')])) + '"><div class="section-no">Publication identities / Additional research access</div><h2>Further publications in the archive</h2><p>These deposited publications remain searchable by DOI and archive reference. A work-specific programme relationship has not been asserted in the reviewed catalogue evidence.</p><ul class="source-list registry-publications">' + ''.join(_publication(r) for r in unlinked) + '</ul></section>')
     body += '</div><p id="registry-empty" hidden>No matching research references. Try a shorter identifier, a DOI or a word from the title.</p>'
     body += r'''<script>(function(){const input=document.getElementById('registry-search'),rows=Array.from(document.querySelectorAll('[data-registry-entry]')),status=document.getElementById('registry-results'),empty=document.getElementById('registry-empty');function run(){const terms=input.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);let count=0;rows.forEach(function(row){const text=row.dataset.search.toLocaleLowerCase();row.hidden=!terms.every(function(term){return text.includes(term)});if(!row.hidden)count++});status.textContent=count+' of '+rows.length+' research sections shown';empty.hidden=count>0}input.value=new URLSearchParams(location.search).get('q')||'';input.addEventListener('input',run);document.getElementById('registry-search-form').addEventListener('submit',function(e){e.preventDefault();run();const u=new URL(location.href);input.value.trim()?u.searchParams.set('q',input.value.trim()):u.searchParams.delete('q');history.replaceState(null,'',u)});document.getElementById('registry-reset').addEventListener('click',function(){input.value='';run();input.focus();const u=new URL(location.href);u.searchParams.delete('q');history.replaceState(null,'',u)});run()})();</script>'''
-    schema = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": origin.rstrip("/") + "/research-registry.html#crosswalk", "name": "PIRR research record crosswalk", "description": data["scope"], "isBasedOn": {"@id": data["registry_url"]}, "about": [{"@type": "ResearchProject", "@id": p["url"], "name": p["title"], "identifier": [{"@type": "PropertyValue", "propertyID": i["scheme"], "value": i["value"], "url": i["source_url"]} for i in p.get("identifiers", [])]} for p in data["programmes"]]}
+    schema = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": origin.rstrip("/") + "/research-registry.html#crosswalk", "name": "PIRR research record crosswalk", "description": data["scope"], "isBasedOn": {"@id": data["registry_source_url"]}, "relatedLink": PIRR_HOME, "about": [{"@type": "ResearchProject", "@id": p["url"], "name": p["title"], "identifier": [{"@type": "PropertyValue", "propertyID": i["scheme"], "value": i["value"], "url": public_record_url(i) or i["source_url"]} for i in p.get("identifiers", [])]} for p in data["programmes"]]}
     write("research-registry.html", layout("Research registry & publication references", "Search published PIRR project IDs and programme references; follow their source-qualified connections to deposited publications and chapter records.", body, path="research-registry.html", schema=schema))
     csv_out = StringIO()
-    columns = ["programme_title", "programme_url", "identifier_scheme", "identifier", "identifier_source", "archive_reference", "publication_title", "edition_doi", "publication_record", "relation", "relation_note", "relation_source"]
+    columns = ["programme_title", "programme_url", "identifier_scheme", "identifier", "identifier_source", "archive_reference", "publication_title", "edition_doi", "publication_record", "relation", "relation_note", "relation_source", "pirr_record_url"]
     writer = csv.DictWriter(csv_out, fieldnames=columns)
     writer.writeheader()
     for r in records:
         relationships = deepcopy(r["pirr_references"])
         for link in relationships:
+            for identifier in link["identifiers"]:
+                if public_record_url(identifier):
+                    identifier["record_url"] = public_record_url(identifier)
             link["registry_url"] = origin.rstrip("/") + "/" + link["registry_url"]
         components = [{"reference": part["reference"], "title": part["title"], "url": origin.rstrip("/") + "/" + part["url"], "reader_url": origin.rstrip("/") + "/" + part["reader_url"], "identifier_scheme": "Local analytic description reference", "programme_attribution": "Access through parent publication; no independent component-level programme relationship asserted."} for part in r.get("contents", [])]
         work = {**deepcopy(r["pirr_work_identity"]), "title": r["title"], "url": origin.rstrip("/") + f'/items/{r["id"]}.html', "programme_relationships": relationships, "components": components}
         export["publications"].append(work)
         for link in r["pirr_references"] or [{}]:
             for identifier in link.get("identifiers") or [{}]:
-                writer.writerow({"programme_title": link.get("programme_title", ""), "programme_url": link.get("programme_url", ""), "identifier_scheme": identifier.get("scheme", ""), "identifier": identifier.get("value", ""), "identifier_source": identifier.get("source_url", ""), "archive_reference": r.get("accession", ""), "publication_title": r["title"], "edition_doi": work["edition_doi"], "publication_record": work["url"], "relation": link.get("relation", ""), "relation_note": link.get("relation_note", ""), "relation_source": link.get("source_url", "")})
+                writer.writerow({"programme_title": link.get("programme_title", ""), "programme_url": link.get("programme_url", ""), "identifier_scheme": identifier.get("scheme", ""), "identifier": identifier.get("value", ""), "identifier_source": identifier.get("source_url", ""), "pirr_record_url": public_record_url(identifier) if identifier else "", "archive_reference": r.get("accession", ""), "publication_title": r["title"], "edition_doi": work["edition_doi"], "publication_record": work["url"], "relation": link.get("relation", ""), "relation_note": link.get("relation_note", ""), "relation_source": link.get("source_url", "")})
     referenced = {link["programme_key"] for r in records for link in r["pirr_references"]}
     for programme in data["programmes"]:
         if programme["key"] in referenced:
             continue
         for identifier in programme.get("identifiers") or [{}]:
-            writer.writerow({"programme_title": programme["title"], "programme_url": programme["url"], "identifier_scheme": identifier.get("scheme", ""), "identifier": identifier.get("value", ""), "identifier_source": identifier.get("source_url", ""), "relation_note": "No work-specific relationship to an item in this selected archive has been asserted."})
+            writer.writerow({"programme_title": programme["title"], "programme_url": programme["url"], "identifier_scheme": identifier.get("scheme", ""), "identifier": identifier.get("value", ""), "identifier_source": identifier.get("source_url", ""), "pirr_record_url": public_record_url(identifier) if identifier else "", "relation_note": "No work-specific relationship to an item in this selected archive has been asserted."})
     write("data/research-crosswalk.json", json.dumps(export, ensure_ascii=False, indent=2) + "\n")
     write("data/research-crosswalk.csv", csv_out.getvalue())
     return ["research-registry.html"]

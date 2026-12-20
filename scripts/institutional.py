@@ -3,6 +3,7 @@ from html import escape
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote
 from publication_arrangement import collection_link
+from pirr import PIRR_HOME, public_identifier
 import json,re
 E=lambda value:escape(str(value or ''),quote=True)
 
@@ -21,8 +22,9 @@ def collection_tree(path,records,programmes,*,collection_counts):
    tree+=f'<li><a href="{base}items/{r["id"]}.html"'+(' aria-current="page"' if current and current['id']==r['id'] else '')+f'><span>{E(r["accession"])}</span>{E(r.get("short_title") or r["title"])}</a></li>'
   tree+='</ul></details>'
  tree+='</div><div class="tree-tools">'
- for dest,label in [('research-discovery.html','Discover across the archive'),('contents.html','Chapters & essays'),('people.html','People & organisations'),('artworks.html','Artworks discussed'),('exhibitions.html','Exhibition context'),('research-registry.html','PIRR research records'),('programmes.html','Research pathways'),('vocabulary.html','Discovery vocabulary'),('policies.html','Policies & description'),('stewardship.html','Digital stewardship'),('research-help.html','Research enquiries')]:
+ for dest,label in [('research-discovery.html','Discover across the archive'),('contents.html','Chapters & essays'),('people.html','People & organisations'),('artworks.html','Artworks discussed'),('exhibitions.html','Exhibition context'),('research-registry.html','Research crosswalk'),('programmes.html','Research pathways'),('vocabulary.html','Discovery vocabulary'),('policies.html','Policies & description'),('stewardship.html','Digital stewardship'),('research-help.html','Research enquiries')]:
   tree+=f'<a href="{base}{dest}"'+(' aria-current="page"' if path==dest else '')+f'>{label}</a>'
+ tree+=f'<a href="{PIRR_HOME}">PIRR research registry ↗</a>'
  tree+='</div><p class="tree-note">Published items and analytic parts. Editorial arrangement is described in the finding aid.</p></nav></details></aside>'
  return tree
 
@@ -76,8 +78,8 @@ def institutional_page(path,html,records,programmes,*,collection_counts):
   for programme in programmes:
    if programme.get('pirr_registry_url'):
     heading='<h2>'+E(programme['title'])+'</h2>'
-    ids=' · '.join(E(programme.get(k)) for k in ['pirr_reference','pirr_project_id'] if programme.get(k))
-    badge='<div class="pirr-programme-reference"><a href="'+E(programme['pirr_registry_url'])+'">PIRR research record ↗</a>'+('<code>'+ids+'</code>' if ids else '')+'</div>'
+    ids=' · '.join(public_identifier(i) for i in programme['pirr_record'].get('identifiers', []))
+    badge='<div class="pirr-programme-reference"><a href="'+E(programme['pirr_registry_url'])+'">Archive crosswalk ↗</a>'+(' · '+ids if ids else '')+'</div>'
     html=html.replace(heading,heading+badge,1)
  if path.startswith('items/'):
   r=next((r for r in records if str(r['id'])==PurePosixPath(path).stem),None)
