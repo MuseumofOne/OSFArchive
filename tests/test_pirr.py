@@ -71,7 +71,7 @@ class PirrCrosswalkTest(unittest.TestCase):
         self.assertIn('href="items/23430200.html"', page['body'])
         self.assertIn('href="parts/19864099-c001.html"', page['body'])
         self.assertIn('data-registry-entry', page['body'])
-        self.assertIn('href="https://pirr.museumofone.art/"', page['body'])
+        self.assertIn('href="https://registry.museumofone.art/"', page['body'])
         self.assertNotIn('research-programmes/#pirr', page['body'])
         self.assertEqual(page['body'].count('id="relational-archival-investigation"'), 1)
         programme, further = page['body'].split('<h2>Further publications in the archive</h2>')
@@ -81,11 +81,11 @@ class PirrCrosswalkTest(unittest.TestCase):
         self.assertIn('URLSearchParams', page['body'])
         exported = json.loads(output['data/research-crosswalk.json'])
         self.assertEqual(len(exported['publications']), len(records))
-        self.assertEqual(exported['registry_url'], 'https://pirr.museumofone.art/')
+        self.assertEqual(exported['registry_url'], 'https://registry.museumofone.art/')
         for programme in exported['programmes']:
             for ref in programme['identifiers']:
                 family = 'id' if ref['scheme'] == 'PIRR project ID' else 'reference'
-                url = f"https://pirr.museumofone.art/{family}/{ref['value']}/"
+                url = f"https://registry.museumofone.art/{family}/{ref['value']}/"
                 self.assertEqual(ref['record_url'], url)
                 self.assertIn(f'href="{url}"', page['body'])
                 self.assertIn(f'href="{ref["source_url"]}"', page['body'])
@@ -105,7 +105,7 @@ class PirrCrosswalkTest(unittest.TestCase):
         paper = next(r for r in records if str(r['id']) == '23428974')
         panel = pirr_item_panel(paper)
         self.assertIn('href="../research-registry.html#reiko-tomii"', panel)
-        self.assertIn('href="https://pirr.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"', panel)
+        self.assertIn('href="https://registry.museumofone.art/reference/moo-program-fc96d462c463652ce260cd27/"', panel)
         no_link = next(r for r in records if str(r['id']) == '21786998')
         self.assertEqual(pirr_item_panel(no_link), '')
 

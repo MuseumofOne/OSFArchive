@@ -23,7 +23,7 @@ def load_pirr(path=None):
 
 # The source inventory preserves its historical links. These are the public
 # destinations independently checked for the first edition of the registry.
-PIRR_HOME = "https://pirr.museumofone.art/"
+PIRR_HOME = "https://registry.museumofone.art/"
 PIRR_PATHS = {
     "moo-program-2b3ad664cbd92f69b862db8c": "reference",
     "moo-program-ccb726880981ccbeb400023c": "reference",
