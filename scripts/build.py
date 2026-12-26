@@ -14,7 +14,8 @@ from pirr import load_pirr, attach_pirr, build_pirr_pages, programme_source_capt
 from archival import archival_page
 from archive_design import THEME_COLOR, VIEWPORT, asset_url, publish_styles, script_url
 from research_areas import build_areas, programme_links
-from area_pages import area_index, area_entrance, breadcrumbs, programme_register, build_area_pages
+from area_pages import area_index, area_entrance, breadcrumbs, build_area_pages
+from site_directory import field_pages, publication_pages, research_index, web_map, sections_for, PROGRAMMES as RESEARCH_HUB
 from readers import apply_reading_metadata, reader_link, build_reader_pages
 from integration_search import build_search_index, encode_search_index, load_source_snapshots, public_export_eligible, searchable_text
 from descriptions import repository_description_html
@@ -87,6 +88,7 @@ FULL_COUNTS = Counter(r['collection'] for r in [*RECORDS, *WEBSITE_CARDS])
 AREAS = build_areas(RECORDS, PROGRAMMES, CAPTURES, WEB_INVENTORY)
 BY_AREA_PATH = area_index(AREAS, WEB_INVENTORY)
 DIRECTORY = {programme_id(p): p for p in PROGRAMMES}
+WEB_BY_SLUG = web_map(WEB_INVENTORY)
 WEB_PROGRAMMES = {canonical_key(c["source"]["url"]): sorted(programme_links(c) & DIRECTORY.keys()) for c in CAPTURES}
 
 def area_ids(path):
@@ -102,7 +104,7 @@ def url(path): return ORIGIN+'/' if path in ('', 'index.html') else ORIGIN+'/'+p
 def href(path,base):return base+path
 
 def header(base,active=''):
- return f'''<a class="skip" href="#main">Skip to content</a><div class="shell"><div class="utility"><a href="https://www.museumofone.art/">Museum of One / Research, criticism & preservation ↗</a><span>A source-linked digital catalogue · Selected works</span></div><header class="header"><a class="brand" href="{base}index.html"><img class="brand-seal" src="{base}assets/institution-seal.webp" alt="" loading="lazy"><span><strong>Museum of One</strong><small>Digital Archive Library</small></span></a><nav class="nav" aria-label="Main navigation">'''+''.join(f'<a href="{base}{p}"'+(' aria-current="page"' if active==key else '')+f'>{label}</a>' for key,p,label in [('discovery','research-discovery.html','Discover'),('catalogue','catalogue.html','Catalogue'),('collections','collections.html','Collections'),('methodology','methodology.html','Methodology'),('programmes','programmes.html','Research areas'),('about','about.html','About the archive')])+f'<a class="nav-search" href="{base}research-discovery.html">{SEARCH_ICON}<span>Search</span></a></nav></header></div>'
+ return f'''<a class="skip" href="#main">Skip to content</a><div class="shell"><div class="utility"><a href="https://www.museumofone.art/">Museum of One / Research, criticism & preservation ↗</a><span>A source-linked digital catalogue · Selected works</span></div><header class="header"><a class="brand" href="{base}index.html"><img class="brand-seal" src="{base}assets/institution-seal.webp" alt="" loading="lazy"><span><strong>Museum of One</strong><small>Digital Archive Library</small></span></a><nav class="nav" aria-label="Main navigation">'''+''.join(f'<a href="{base}{p}"'+(' aria-current="page"' if active==key else '')+f'>{label}</a>' for key,p,label in [('programmes','programmes.html','Research'),('publications','publications.html','Publications'),('catalogue','catalogue.html','Archive'),('about','about.html','About')])+f'<a class="nav-search" href="{base}research-discovery.html">{SEARCH_ICON}<span>Search</span></a></nav></header></div>'
 def footer(base):
  return f'''<div class="shell"><footer class="footer"><div class="footer-main"><div><h2>Museum of One</h2><p>An archival reading room for published work in aesthetics, art criticism, and the ethics of witnessing.</p></div><div class="footer-links"><div><a href="{base}catalogue.html">Browse the catalogue</a><a href="{base}collections.html">Explore collections</a><a href="{base}methodology.html">Methodology</a><a href="{base}programmes.html">Research areas</a><a href="{base}subjects.html">Subject index</a><a href="{base}about.html">About & metadata policy</a></div><div><a href="https://www.museumofone.art/">Museum of One ↗</a><a href="{base}sources.html">Sources & authority records</a><a href="{base}evidence.html">Evidence records</a><a href="{base}metadata-quality.html">Catalogue quality</a><a href="{base}website-records.html">Website captures</a><a href="{base}metadata/catalogue.json" download>Download catalogue JSON ↓</a></div></div></div><div class="footer-bottom"><span>© Museum of One · Individual works retain their own rights.</span><span>Selected catalogue · Source-review dates in each record</span></div></footer></div>'''
 def description_excerpt(value, limit):
@@ -325,6 +327,8 @@ for r in RECORDS:
  if source.exists():shutil.copy2(source,OUT/'metadata/source'/f'{rid}.json')
 
 about=pagehead('About the archive','Custody, context,<br>and careful description.'.replace('<br>',' '),'A digital reading room for Museum of One’s published work, rebuilt from public sources.')
+if "about" in WEB_BY_SLUG:
+ about=f'<nav class="ra-trail" aria-label="About Museum of One"><a href="{E(WEB_BY_SLUG["about"]["capture_path"])}">About Museum of One</a><a href="https://www.museumofone.art/about/">Read original ↗</a></nav>'+about
 about+='''<div class="reading"><h2>The scope of this catalogue</h2><p>This first edition gathers a selected corpus of publications associated with Museum of One and Dorian Vale. It is a new, source-linked catalogue, not an export of the previous catalogue or a claim to have recovered all its records.</p><p>The archive presents item records, publication covers, and an in-site document reader. Zenodo remains the source of record. Byte-identical local access copies support page turning, facing-page reading, thumbnails and zoom. Source checksums are matched before a reading copy is made available.</p><h2>How the records are made</h2><p>Zenodo supplies repository titles, dates, version identifiers, creators, file information, licence notices, and persistent identifiers. Museum of One’s corresponding work pages supply corroborating publication context. Where a page points to a different edition, that relationship is noted rather than treated as an exact match.</p><p>Each item separates repository publication dates from any first-edition statement. A local catalogue identifier is assigned for navigation; it is not represented as an accession number from the former archive.</p><h2>Editorial enrichment</h2><p>Concise catalogue summaries and local subject groupings are editorial additions based on the linked source material. They aid discovery without overwriting the original metadata. They are not publisher-approved abstracts or formally assigned Library of Congress subject headings.</p><p>Where Zenodo creator roles differ from the authorship stated on Museum of One, both are recorded. Version-specific DOIs are used for citations; concept DOIs are identified separately when available.</p><h2>Authority control & external links</h2><p>Identifiers and external links are qualified by what the source actually establishes. A catalogue search link is not evidence of a holding. A web-archive capture is not a book deposit. An ISBN or ISSN identifies a publication or serial; it does not establish peer review or institutional endorsement.</p><p><a href="sources.html">Read the sources and authority notes ↗</a></p><h2>Metadata for reuse</h2><p>Item records are available as JSON, schema.org JSON-LD, qualified Dublin Core XML, and BibTeX. Original Zenodo snapshots are retained separately. This provides portable descriptive metadata; the site does not claim formal archival standards certification or an OAI-PMH endpoint.</p><h2>Rights & corrections</h2><p>Licences are attached to individual works and editions. Cover illustrations and quoted artworks may retain separate rights. Consult the original deposited file before reusing material.</p><p>For institutional bibliographic corrections, contact <a href="mailto:research@museumofone.art">research@museumofone.art</a> and include the work’s DOI and the field in question.</p><h2>A portable archive</h2><p>This static site needs no subscription or database. Its HTML, metadata, and assets can be hosted on GitHub Pages. It is a custom catalogue rather than an installation of CollectionBuilder or Wax. Source review is a dated snapshot, not automatic synchronization with a Zenodo account.</p></div>'''
 write('about.html',layout('About & metadata policy','The scope, source policy and editorial metadata practices of Museum of One’s archival catalogue.',about,'about.html',active='about'))
 
@@ -339,12 +343,16 @@ if authfile.exists():
   sourcepage+=f'<p><a href="{E(entry["url"])}">{E(entry.get("title") or entry.get("label") or entry["url"])} ↗</a><br>{E(entry.get("scope") or entry.get("note") or entry.get("evidence") or "External reference; consult its source record.")}</p>'
 sourcepage+='''<p>Unverified OCLC and ISNI claims are not promoted to confirmed catalogue identifiers. Where a record cannot be independently checked, follow the institutional source and inspect the identifier before relying on it.</p><h2>What “source-linked” means</h2><p>Corroboration connects the institutional description of a work with its public repository record. It does not independently validate the work’s research claims, certify peer review, or imply endorsement by a library or repository.</p><p>Original repository fields, institution-supplied information, and editorial additions are distinguished on item pages and in the downloadable JSON.</p></div>'''
 write('sources.html',layout('Sources & authority records','Museum of One source records, Library and Archives Canada links, ORCID and ISSN authority context.',sourcepage,'sources.html'))
-programme_content=pagehead('Research directory','Research areas','Follow the same four areas as Museum of One, or browse the programmes and related pathways below.')
-programme_content+=area_entrance(AREAS)+programme_register(AREAS,DIRECTORY)
+field_paths,field_links=field_pages(CAPTURES,WEB_BY_SLUG,write,layout,pagehead)
+programme_content=pagehead('Museum of One','Research Programmes','Explore the four research areas, their programmes and the records held in the archive.')
+programme_content+=area_entrance(AREAS)+research_index(DIRECTORY,AREAS,WEB_BY_SLUG,CAPTURES)+field_links
 programme_content+='<div class="institution-links"><a href="https://www.museumofone.art/research-programmes/">Open institutional programme directory ↗</a><a href="https://www.museumofone.art/research-record-2026/">Research Record 2026 ↗</a><a href="https://www.museumofone.art/research-working-papers/">Working paper series ↗</a></div>'
 programme_kinds={canonical_key(row['source_url']): row['publication_kind']
                  for row in WEB_INVENTORY if 'publication_kind' in row}
-for p in PROGRAMMES:
+programme_order=sections_for(CAPTURES,RESEARCH_HUB).get("Explore the programmes",[])
+for programme_key in dict.fromkeys([*programme_order,*DIRECTORY]):
+ if programme_key not in DIRECTORY:continue
+ p=DIRECTORY[programme_key]
  linked_web=[r for r in WEBSITE_CARDS if programme_id(p) in WEB_PROGRAMMES.get(canonical_key(r["source_url"]), ())]
  kind=programme_kinds.get(canonical_key(p['url']))
  related=[r for r in RECORDS if any(x['url']==p['url'] for x in programmes_for(r))]
@@ -353,6 +361,8 @@ for p in PROGRAMMES:
   capture=programme_source_capture(public, WEBSITE_CAPTURE_PATHS)
   if capture:captures.append((public['title'],capture))
  programme_content+=f'<section class="programme-section" id="{E(programme_id(p))}"{kind_attributes(kind)}><div class="eyebrow">{kind_label(kind, p.get("status") or "See institutional source")}</div><h2>{E(p["title"])}</h2><p>{E(p.get("description") or "Programme details, current questions, and developments are maintained on Museum of One. This library presents the selected publications explicitly linked to that inquiry.")}</p><a class="text-link" href="{E(p["url"])}">Explore the programme on Museum of One ↗</a>'
+ if programme_key in WEB_BY_SLUG:
+  programme_content+=f'<p><a href="{E(WEB_BY_SLUG[programme_key]["capture_path"])}">View archived programme</a></p>'
  for title,capture in captures:
   programme_content+=f'<p><a href="{E(capture)}">{E(title)} · Archived dialogue ↗</a></p>'
  if related:
@@ -379,7 +389,8 @@ write('metadata/catalogue.json',json.dumps({'title':'Museum of One Digital Archi
 write('assets/favicon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#f3f0e8"/><circle cx="32" cy="32" r="27" fill="none" stroke="#713e3e"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#713e3e">M</text></svg>')
 build_finding_aid(RECORDS,PROGRAMMES,write,layout)
 paths=['finding-aid.html','index.html','catalogue.html','collections.html','about.html','sources.html','programmes.html','subjects.html']+[f'items/{r["id"]}.html' for r in RECORDS]
-paths+=build_area_pages(AREAS, DIRECTORY, RECORDS, WEBSITE_CARDS, GROUPS, write, layout, ORIGIN)
+paths+=build_area_pages(AREAS, DIRECTORY, RECORDS, WEBSITE_CARDS, GROUPS, write, layout, ORIGIN, WEB_INVENTORY, CAPTURES)
+paths+=field_paths+publication_pages(CAPTURES,WEB_BY_SLUG,write,layout,pagehead)
 write("metadata/research-areas.json",json.dumps({"areas":AREAS,"unique_catalogue_records":sum(FULL_COUNTS.values()),
     "scope":"Overlapping browse routes. Linked captures count with their deposited edition."},ensure_ascii=False,indent=2))
 paths+=build_wdw_sources(write,layout,ORIGIN)

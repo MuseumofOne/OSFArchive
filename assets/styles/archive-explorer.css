@@ -458,3 +458,27 @@ body:has(.archive-explorer.ax-expanded){overflow:hidden}
   .ra-hub .ra-grid { grid-template-columns: minmax(0, 1fr) }
   .ra-hub .ra-door .ra-title { font-size: clamp(22px, 6cqi, 29px) }
 }
+.ra-hub .ra-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25em clamp(1em, 3.2cqi, 2em);
+  padding: .65em 0;
+  margin: 0;
+  border-top: 1px solid #756647;
+}
+.ra-hub .ra-links.ra-work { margin-top: 1.25em; border-bottom: 1px solid #756647 }
+.ra-hub .ra-links a {
+  display: inline-block;
+  max-width: 100%;
+  padding: .625em 0;
+  font: 500 1em/1.5 system-ui, sans-serif;
+  color: #f5ecda;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  text-decoration-color: #bba272;
+  text-decoration-thickness: 1px;
+}
+.ra-hub .ra-work a { color: #efd090 }
+.ra-hub .ra-links a:is(:hover, :focus-visible) { color: #fff6e4; text-decoration-color: currentColor }
+.ra-hub .ra-links a:focus-visible { outline: 2px solid #f5d99e; outline-offset: 3px }

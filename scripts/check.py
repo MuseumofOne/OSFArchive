@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from collections import Counter
 from html.parser import HTMLParser
+from html import escape
 import json
 from pathlib import Path
 import re
@@ -202,6 +203,8 @@ def check_research_areas(pages, inventory, rows, origin, integration):
         slug = area["slug"]
         page = pages.get((DIST / (slug + ".html")).resolve())
         paths = sorted(p for p, tags in catalogue.area_filters.items() if slug in tags)
+        require(page and f'<h1>{escape(area["title"])}</h1>' in page.path.read_text(),
+                f"Research area heading does not match the website for {slug}")
         require(page and sorted(page.area_records) == paths == area["paths"],
                 f"Research area list, metadata and filters differ for {slug}")
 

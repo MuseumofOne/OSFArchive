@@ -1,6 +1,8 @@
 """Shared research navigation. All public routes work without JavaScript."""
 from html import escape
 from pathlib import PurePosixPath
+from area_sections import website_sections
+from site_directory import list_section, web_map, sections_for, entry
 
 
 CREDITS = """<details><summary>Photography credits</summary><ul><li>Library of Congress reading room · <a href="https://www.loc.gov/item/2011633411/">Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division</a> · <a href="https://www.loc.gov/item/2011633411/#rights-and-access">No known restrictions on publication</a> · Resized for web</li><li>Repository shelves at Kew · <a href="https://commons.wikimedia.org/wiki/File:Boxes_of_documents_on_repository_shelving_at_The_National_Archives.jpg">The National Archives (UK)</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · Resized for web</li><li>Digitising a bound volume · <a href="https://commons.wikimedia.org/wiki/File:Book_scanner_digitization_National_library_of_the_Czech_republic.jpg">Skot</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized for web</li><li>Across languages and time · <a href="https://unsplash.com/photos/a-pile-of-old-letters-sitting-on-top-of-a-table-OlS6Bhba4Mk">Olha Vilkha</a> · <a href="https://unsplash.com/license">Unsplash License</a></li></ul></details>"""
@@ -27,9 +29,16 @@ def area_entrance(areas, origin=""):
         )
     return (
         '<section class="ra-hub" aria-label="Research areas" data-research-areas>'
+        '<nav class="ra-links ra-primary" aria-label="Archive sections">'
+        f'<a href="{escape(prefix)}programmes.html">Research</a><a href="{escape(prefix)}publications.html">Publications</a>'
+        f'<a href="{escape(prefix)}catalogue.html">Archive</a><a href="{escape(prefix)}about.html">About</a></nav>'
         '<div class="ra-heading"><strong>Four ways into the research</strong>'
-        f'<a href="{escape(prefix)}programmes.html#programme-register">Programme directory →</a></div>'
+        f'<a href="{escape(prefix)}programmes.html#programme-index">Explore the programmes →</a></div>'
         '<nav class="ra-grid" aria-label="Browse by research area">' + "".join(cards) + '</nav>'
+        '<nav class="ra-links ra-work" aria-label="Explore the work">'
+        f'<a href="{escape(prefix)}programmes.html#explore-the-work">Explore the work</a>'
+        f'<a href="{escape(prefix)}dialogues.html">The Dialogues</a>'
+        f'<a href="{escape(prefix)}research-working-papers.html">Research Working Papers</a></nav>'
         '<div class="ra-foot"><span>Photographs introduce the fields. Each record identifies its own evidence.</span>'
         + CREDITS + '</div></section>'
     )
@@ -51,30 +60,8 @@ def breadcrumbs(areas, prefix="../"):
     return f'<nav class="ra-trail" aria-label="Research areas"><a href="{prefix}programmes.html">Research areas</a>{links}</nav>'
 
 
-def programme_register(areas, directory):
-    """Keep the current programmes distinct from further archive pathways."""
-    current = sum(len(a["programmes"]) for a in areas)
-    related = sum(len(a["related"]) for a in areas)
-    result = (f'<section class="ra-register" id="programme-register"><h2>Programme directory</h2>'
-              f'<p>{current} current programmes · {related} related pathways in the archive</p>')
-    for area in areas:
-        result += f'<h3><a href="{escape(area["slug"])}.html">{escape(area["title"])}</a></h3>'
-        result += programme_list(area, directory, "")
-    return result + "</section>"
-
-
-def programme_list(area, directory, prefix="programmes.html"):
-    sections = []
-    for field, label in (("programmes", "Current programmes"), ("related", "Related pathways")):
-        if not area[field]:
-            continue
-        links = "".join(f'<li><a href="{prefix}#{escape(slug)}">{escape(directory[slug]["title"])}</a></li>'
-                        for slug in area[field])
-        sections.append(f'<div><strong>{label}</strong><ul>{links}</ul></div>')
-    return '<div class="ra-strands">' + "".join(sections) + '</div>'
-
-
-def build_area_pages(areas, directory, records, website_cards, groups, write, layout, origin):
+def build_area_pages(areas, directory, records, website_cards, groups, write, layout, origin, inventory, captures):
+    web = web_map(inventory)
     catalogue = {f'items/{r["id"]}.html': r for r in records}
     catalogue.update((r["capture_path"], r) for r in website_cards)
     if set(catalogue) != {p for area in areas for p in area["paths"]}:
@@ -86,12 +73,25 @@ def build_area_pages(areas, directory, records, website_cards, groups, write, la
         original = f'https://www.museumofone.art/{slug}/'
         title = escape(area["title"])
         count = len(area["paths"])
+        sections = []
+        for block in website_sections(area, inventory, captures):
+            heading = block["title"]
+            links = [(link["title"], link["path"]) for link in block["links"]]
+            sections.append(list_section(heading, links) if links else f'<h2>{escape(heading)}</h2>')
+            if block.get("note"):
+                sections.append(f'<p>{escape(block["note"])}</p>')
+        programmes = sections_for(captures, slug).get("Programmes in this area", area["programmes"])
+        links = [(directory[key]["title"], "programmes.html#" + key) if key in directory else entry(key, web)
+                 for key in programmes if key in directory or key in web]
+        sections.append(list_section("Programmes in this area", links))
+        related = [(directory[k]["title"], "programmes.html#" + k) for k in area["related"] if k not in programmes]
+        sections.append(list_section("Related archive pathways", related))
         content = (
             '<article class="ra-area"><header class="ra-lead">'
             f'<a href="programmes.html">← All research areas</a><p>{number:02d}　{escape(area["kicker"])}</p>'
             f'<h1>{title}</h1><p>{escape(area["description"])}</p>'
             f'<a href="{original}">Visit this area on Museum of One ↗</a></header>'
-            + programme_list(area, directory)
+            + "".join(sections)
             + f'<div class="ra-scope"><h2>{count} catalogue {"record" if count == 1 else "records"}</h2>'
             f'<a href="catalogue.html?area={slug}">Filter these records →</a></div>'
             '<p>Works can appear in several areas. Each work is listed once here, with linked editions kept together.</p>'

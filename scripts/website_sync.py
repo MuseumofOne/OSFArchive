@@ -1260,6 +1260,11 @@ def main():
             atomic(work / "report.json", encoded(report))
             public = []
         if not args.dry_run:
+            if public and not args.fixtures:
+                # Ghost renders these ordered lists in the theme, outside the source body.
+                from site_directory import capture_navigation
+                capture_navigation(public, fetcher.get, FetchFailure)
+                atomic(work / "public/current.json", encoded(public))
             atomic(work / "public/discovery.json", encoded(projection(public)))
         print(
             json.dumps(
