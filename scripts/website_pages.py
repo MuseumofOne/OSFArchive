@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from archive_design import asset_url
+from site_directory import guide_navigation
 from html import escape, unescape
 from publication_presentation import kind_label
 import json, shutil, re
@@ -406,7 +407,9 @@ def build_website_pages(work, out, write, layout, origin, *, methodology=None, m
             + e(r["url"])
             + '">Canonical website source ↗</a> · <a href="../website-records.html">All website captures</a> · <a href="'
             + rid
-            + '.source.html.txt" download>Original content HTML ↓</a></p></div><div class="reading"><dl class="metadata">'
+            + '.source.html.txt" download>Original content HTML ↓</a></p></div>'
+            + guide_navigation(p, captures_by_slug)
+            + '<div class="reading"><dl class="metadata">'
         )
         content += (
             "".join(

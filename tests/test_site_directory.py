@@ -33,3 +33,16 @@ class DirectoryTest(TestCase):
         capture_navigation(records, offline)
         self.assertEqual(sections_for(records, PUBLICATIONS), REVIEWED[PUBLICATIONS])
 
+
+    def test_chinese_guide_uses_the_rendered_order_and_only_local_records(self):
+        from site_directory import CHINESE, guide_navigation
+        rows = [{"source": {"url": SITE + slug + "/"}} for slug in (CHINESE, "paper", "earlier")]
+        page = """<h2>Research papers <span lang="zh-Hans">研究论文</span></h2>
+        <h3><a href="/paper/">New paper</a></h3><h3><a href="/earlier/">Earlier</a></h3>
+        <h3><a href="/not-public/">Unavailable</a></h3>"""
+        capture_navigation(rows, lambda url: page.encode())
+        data = {key: {"title": key, "capture_path": f"website/{key}.html"} for key in ("earlier", "paper")}
+        html = guide_navigation(rows[0], data)
+        self.assertLess(html.index("../website/paper.html"), html.index("../website/earlier.html"))
+        self.assertNotIn("not-public", html)
+        self.assertIn('lang="zh-Hans"', html)

@@ -11,9 +11,12 @@ SITE = "https://www.museumofone.art/"
 PROGRAMMES = "research-programmes"
 PUBLICATIONS = "publications"
 PAPERS = "research-working-papers"
+CHINESE = "chinese-art-documentary-evidence"
+BILINGUAL_PAPERS = "Research papers 研究论文"
 HUBS = ("research-aesthetics-critical-inquiry", "institutional-archival-investigations",
         "research-methods-instruments", "research-cultural-memory-translation")
 SECTIONS = {
+    CHINESE: (BILINGUAL_PAPERS,),
     PROGRAMMES: ("Explore the programmes",),
     PUBLICATIONS: ("Publication records", "Translations in progress", "Publication texts and records",
                    "Foundational and Theoretical Essays", "Reference and Collections", "Volume Records"),
@@ -51,7 +54,7 @@ class WebsiteList(HTMLParser):
         link = dict(attrs).get("href")
         if not link or link.startswith("#"):
             return
-        if (self.slug in HUBS or self.slug == PROGRAMMES or self.group == "Publication records") and not self.in_title:
+        if (self.slug in HUBS or self.slug in (PROGRAMMES, CHINESE) or self.group == "Publication records") and not self.in_title:
             return
         key = site_key(link)
         if key == "art-critic-reflective-field-essays" and self.group == "Reference and Collections":
@@ -152,6 +155,23 @@ REVIEWED = {'research-programmes': {'Explore the programmes': ['research-aesthet
  'institutional-archival-investigations': {'Programmes in this area': ['reiko-tomii']},
  'research-methods-instruments': {'Programmes in this area': ['oindrilla-maity-surai', 'research-methods']},
  'research-cultural-memory-translation': {'Programmes in this area': ['sudanese-art-and-aesthetics']}}
+
+
+def guide_navigation(capture, by_slug):
+    """Keep additions from the theme outside the preserved Ghost content."""
+    if site_key(capture["source"]["url"]) != CHINESE:
+        return ""
+    slugs = capture.get("website_navigation", {}).get(BILINGUAL_PAPERS)
+    if not slugs:
+        slugs = [key for key in REVIEWED[PUBLICATIONS]["Publication records"]
+                 if key.startswith(("aesthetic-testimony-", "pictorial-continuity-", "material-history-"))]
+        slugs += [key for key, row in by_slug.items()
+                  if key not in slugs and row.get("collection")
+                  and "Chinese Art & Documentary Evidence" in row.get("subjects", ())]
+    links = [(by_slug[key]["title"], "../" + by_slug[key]["capture_path"])
+             for key in dict.fromkeys(slugs) if key in by_slug and key != CHINESE]
+    block = list_section(BILINGUAL_PAPERS, links, "research-papers")
+    return block.replace("研究论文</h2>", '<span lang="zh-Hans">研究论文</span></h2>', 1)
 
 
 def sections_for(captures, slug):
