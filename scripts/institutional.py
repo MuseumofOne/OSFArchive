@@ -13,6 +13,7 @@ def collection_tree(path,records,programmes,*,collection_counts):
  label=lambda count, noun: f'{count} {noun}' + ('' if count==1 else 's')
  tree=f'<aside class="collection-tree" aria-label="Archive navigation"><details id="collection-tree-panel" open><summary>Browse the archive<span data-tree-total>{label(total,"catalogue record")}</span><span data-tree-total-breakdown>{label(len(records),"deposited edition")} · {label(total-len(records),"website record")}</span></summary><nav aria-label="Collection tree"><a class="tree-root" href="{base}finding-aid.html">Museum of One<br>Digital Archive Library</a><div class="tree-branch"><a href="{base}catalogue.html">Full catalogue</a>'
  current_dialogues=' aria-current="page"' if path=='dialogues.html' else ''
+ tree+=f'<a href="{base}programmes.html">Research areas</a>'
  tree+=f'<a href="{base}dialogues.html"{current_dialogues}>Dialogues</a>'
  for group in groups:
   rows=[r for r in records if r['collection']==group];active=current and current['collection']==group
@@ -22,7 +23,7 @@ def collection_tree(path,records,programmes,*,collection_counts):
    tree+=f'<li><a href="{base}items/{r["id"]}.html"'+(' aria-current="page"' if current and current['id']==r['id'] else '')+f'><span>{E(r["accession"])}</span>{E(r.get("short_title") or r["title"])}</a></li>'
   tree+='</ul></details>'
  tree+='</div><div class="tree-tools">'
- for dest,label in [('research-discovery.html','Discover across the archive'),('contents.html','Chapters & essays'),('people.html','People & organisations'),('artworks.html','Artworks discussed'),('exhibitions.html','Exhibition context'),('research-registry.html','Research crosswalk'),('programmes.html','Research pathways'),('vocabulary.html','Discovery vocabulary'),('policies.html','Policies & description'),('stewardship.html','Digital stewardship'),('research-help.html','Research enquiries')]:
+ for dest,label in [('research-discovery.html','Discover across the archive'),('contents.html','Chapters & essays'),('people.html','People & organisations'),('artworks.html','Artworks discussed'),('exhibitions.html','Exhibition context'),('research-registry.html','Research crosswalk'),('vocabulary.html','Discovery vocabulary'),('policies.html','Policies & description'),('stewardship.html','Digital stewardship'),('research-help.html','Research enquiries')]:
   tree+=f'<a href="{base}{dest}"'+(' aria-current="page"' if path==dest else '')+f'>{label}</a>'
  tree+=f'<a href="{PIRR_HOME}">PIRR research registry ↗</a>'
  tree+='</div><p class="tree-note">Published items and analytic parts. Editorial arrangement is described in the finding aid.</p></nav></details></aside>'

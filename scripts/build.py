@@ -12,7 +12,9 @@ from stewardship import build_stewardship_page
 from institutional import institutional_page
 from pirr import load_pirr, attach_pirr, build_pirr_pages, programme_source_capture
 from archival import archival_page
-from archive_design import THEME_COLOR, VIEWPORT, asset_url, publish_styles
+from archive_design import THEME_COLOR, VIEWPORT, asset_url, publish_styles, script_url
+from research_areas import build_areas, programme_links
+from area_pages import area_index, area_entrance, breadcrumbs, programme_register, build_area_pages
 from readers import apply_reading_metadata, reader_link, build_reader_pages
 from integration_search import build_search_index, encode_search_index, load_source_snapshots, public_export_eligible, searchable_text
 from descriptions import repository_description_html
@@ -82,9 +84,17 @@ WEB_PUBLICATIONS = [r for r in WEB_INVENTORY if r['collection']]
 WEBSITE_CARDS = [r for r in WEB_PUBLICATIONS if not r['edition_path']]
 CAPTURE_LINKS = {r['edition_path']: r['capture_path'] for r in WEB_PUBLICATIONS if r['edition_path']}
 FULL_COUNTS = Counter(r['collection'] for r in [*RECORDS, *WEBSITE_CARDS])
+AREAS = build_areas(RECORDS, PROGRAMMES, CAPTURES, WEB_INVENTORY)
+BY_AREA_PATH = area_index(AREAS, WEB_INVENTORY)
+DIRECTORY = {programme_id(p): p for p in PROGRAMMES}
+WEB_PROGRAMMES = {canonical_key(c["source"]["url"]): sorted(programme_links(c) & DIRECTORY.keys()) for c in CAPTURES}
+
+def area_ids(path):
+ return [a["slug"] for a in BY_AREA_PATH.get(path, [])]
+
 GHOST_DISCOVERY = json.loads((SYNC_WORK/'public/discovery.json').read_text())['records'] if (SYNC_WORK/'public/discovery.json').exists() else []
 EVIDENCE = load_evidence(ROOT, ORIGIN)
-DISCOVERY_V2 = build_research_discovery(RECORDS, ENTITIES, VOCABULARY, PROGRAMMES, ORIGIN, root=ROOT,
+DISCOVERY_V2 = build_research_discovery(RECORDS, ENTITIES, VOCABULARY, PROGRAMMES, ORIGIN, root=ROOT, area_index=BY_AREA_PATH,
     ghost_records=GHOST_DISCOVERY, website_inventory=WEB_INVENTORY, collection_counts=FULL_COUNTS, evidence_payload=EVIDENCE)
 SEARCH_ICON='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>'
 
@@ -92,9 +102,9 @@ def url(path): return ORIGIN+'/' if path in ('', 'index.html') else ORIGIN+'/'+p
 def href(path,base):return base+path
 
 def header(base,active=''):
- return f'''<a class="skip" href="#main">Skip to content</a><div class="shell"><div class="utility"><a href="https://www.museumofone.art/">Museum of One / Research, criticism & preservation ↗</a><span>A source-linked digital catalogue · Selected works</span></div><header class="header"><a class="brand" href="{base}index.html"><img class="brand-seal" src="{base}assets/institution-seal.webp" alt="" loading="lazy"><span><strong>Museum of One</strong><small>Digital Archive Library</small></span></a><nav class="nav" aria-label="Main navigation">'''+''.join(f'<a href="{base}{p}"'+(' aria-current="page"' if active==key else '')+f'>{label}</a>' for key,p,label in [('discovery','research-discovery.html','Discover'),('catalogue','catalogue.html','Catalogue'),('collections','collections.html','Collections'),('methodology','methodology.html','Methodology'),('programmes','programmes.html','Research'),('about','about.html','About the archive')])+f'<a class="nav-search" href="{base}research-discovery.html">{SEARCH_ICON}<span>Search</span></a></nav></header></div>'
+ return f'''<a class="skip" href="#main">Skip to content</a><div class="shell"><div class="utility"><a href="https://www.museumofone.art/">Museum of One / Research, criticism & preservation ↗</a><span>A source-linked digital catalogue · Selected works</span></div><header class="header"><a class="brand" href="{base}index.html"><img class="brand-seal" src="{base}assets/institution-seal.webp" alt="" loading="lazy"><span><strong>Museum of One</strong><small>Digital Archive Library</small></span></a><nav class="nav" aria-label="Main navigation">'''+''.join(f'<a href="{base}{p}"'+(' aria-current="page"' if active==key else '')+f'>{label}</a>' for key,p,label in [('discovery','research-discovery.html','Discover'),('catalogue','catalogue.html','Catalogue'),('collections','collections.html','Collections'),('methodology','methodology.html','Methodology'),('programmes','programmes.html','Research areas'),('about','about.html','About the archive')])+f'<a class="nav-search" href="{base}research-discovery.html">{SEARCH_ICON}<span>Search</span></a></nav></header></div>'
 def footer(base):
- return f'''<div class="shell"><footer class="footer"><div class="footer-main"><div><h2>Museum of One</h2><p>An archival reading room for published work in aesthetics, art criticism, and the ethics of witnessing.</p></div><div class="footer-links"><div><a href="{base}catalogue.html">Browse the catalogue</a><a href="{base}collections.html">Explore collections</a><a href="{base}methodology.html">Methodology</a><a href="{base}programmes.html">Research programmes</a><a href="{base}subjects.html">Subject index</a><a href="{base}about.html">About & metadata policy</a></div><div><a href="https://www.museumofone.art/">Museum of One ↗</a><a href="{base}sources.html">Sources & authority records</a><a href="{base}evidence.html">Evidence records</a><a href="{base}metadata-quality.html">Catalogue quality</a><a href="{base}website-records.html">Website captures</a><a href="{base}metadata/catalogue.json" download>Download catalogue JSON ↓</a></div></div></div><div class="footer-bottom"><span>© Museum of One · Individual works retain their own rights.</span><span>Selected catalogue · Source-review dates in each record</span></div></footer></div>'''
+ return f'''<div class="shell"><footer class="footer"><div class="footer-main"><div><h2>Museum of One</h2><p>An archival reading room for published work in aesthetics, art criticism, and the ethics of witnessing.</p></div><div class="footer-links"><div><a href="{base}catalogue.html">Browse the catalogue</a><a href="{base}collections.html">Explore collections</a><a href="{base}methodology.html">Methodology</a><a href="{base}programmes.html">Research areas</a><a href="{base}subjects.html">Subject index</a><a href="{base}about.html">About & metadata policy</a></div><div><a href="https://www.museumofone.art/">Museum of One ↗</a><a href="{base}sources.html">Sources & authority records</a><a href="{base}evidence.html">Evidence records</a><a href="{base}metadata-quality.html">Catalogue quality</a><a href="{base}website-records.html">Website captures</a><a href="{base}metadata/catalogue.json" download>Download catalogue JSON ↓</a></div></div></div><div class="footer-bottom"><span>© Museum of One · Individual works retain their own rights.</span><span>Selected catalogue · Source-review dates in each record</span></div></footer></div>'''
 def description_excerpt(value, limit):
  text=' '.join(str(value).split())
  if len(text)<=limit:return text
@@ -115,8 +125,16 @@ def layout(title,desc,content,path='index.html',base='',active='',schema=None):
  return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="{VIEWPORT}"><title>{E(title)} | Museum of One Digital Archive Library</title><meta name="description" content="{E(description_excerpt(desc,170))}"><link rel="canonical" href="{E(url(path))}"><meta property="og:site_name" content="Museum of One Digital Archive Library"><meta property="og:locale" content="en_GB"><meta property="og:type" content="website">{social_preview}<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description_excerpt(desc,200))}"><meta property="og:url" content="{E(url(path))}"><link rel="alternate" type="text/plain" title="Machine-readable archive guide" href="{base}llms.txt"><meta name="theme-color" content="{THEME_COLOR}"><link rel="icon" href="{base}assets/favicon.svg" type="image/svg+xml"><script>document.documentElement.classList.add("archive-has-js")</script><link rel="stylesheet" href="{base}assets/style.css"><script type="application/ld+json">{J(graph)}</script><script defer src="{base}assets/app.js"></script></head><body>{header(base,active)}<main id="main" class="shell">{content}</main>{footer(base)}</body></html>'''
 def write(path,content):
  if path.endswith('.html') and path != '404.html':
+  if path in BY_AREA_PATH:
+   main='<main id="main" class="shell">'
+   content=content.replace(main,main+breadcrumbs(BY_AREA_PATH[path]),1)
+  if path == "programmes.html":
+   content=content.replace('</head>',f'<link rel="stylesheet" href="{asset_url(ROOT, "archive-explorer.css")}"></head>')
   content=enhance_page(path,content,RECORDS,PROGRAMMES)
-  content=archival_page(path,content,PRESENTATION_RECORDS,PROGRAMMES,collection_counts=FULL_COUNTS,index_counts=DISCOVERY_V2['counts'])
+  if path == "catalogue.html":
+   for name in ("archive-core.js", "app.js"):
+    content=content.replace(f'src="assets/{name}"', f'src="{script_url(ROOT,name)}"')
+  content=archival_page(path,content,PRESENTATION_RECORDS,PROGRAMMES,areas=AREAS,collection_counts=FULL_COUNTS,index_counts=DISCOVERY_V2['counts'])
   content=reader_link(path,content,RECORDS)
   content=institutional_page(path,content,RECORDS,PROGRAMMES,collection_counts=FULL_COUNTS)
  if path.endswith(".html"):
@@ -138,6 +156,8 @@ def card(r,base='',search=False,capture=None):
   attrs+=f' data-capture="{E(capture)}"'
  if search:
   searchtext=searchable_text(r)
+  record_areas=area_ids(f'items/{r["id"]}.html')
+  attrs+=f' data-areas="{E(json.dumps(record_areas))}"'
   attrs+=f' data-format="edition" data-programmes="{E(json.dumps([programme_id(p) for p in programmes_for(r)]))}" data-type="{E(r["type"])}" data-record data-title="{E(r["title"])}" data-search="{E(searchtext)}" data-group="{E(r["collection"])}" data-year="{E(r["date"][:4])}" data-date="{E(r["date"])}" data-subjects="{E(json.dumps(r["subjects"]))}"'
  return f'<a class="book-card" href="{base}items/{r["id"]}.html"{attrs}><div class="cover-well">{cover(r,base)}</div><div class="catalogue-id">{E(r["accession"])} <span class="arrow" aria-hidden="true">↗</span></div><h3>{E(r.get("short_title",r["title"]))}</h3><p>{E(r["author"])} · {E(r["date"][:4])}<br>{kind_label(kind,r["type"])}</p></a>'
 def pagehead(eyebrow,title,desc):
@@ -168,12 +188,13 @@ resource_types=sorted({r['type'] for r in RECORDS} | {r['role'] for r in WEBSITE
 catalogue_cards = ''.join(
     markup for _, markup in sorted(
         [(r['date'], card(r, search=True, capture=CAPTURE_LINKS.get(f'items/{r["id"]}.html'))) for r in RECORDS] +
-        [(r['date'] or '', publication_card(r, catalogue=True)) for r in WEBSITE_CARDS],
+        [(r['date'] or '', publication_card(r, catalogue=True, areas=area_ids(r["capture_path"]),
+            programmes=WEB_PROGRAMMES.get(canonical_key(r["source_url"]), []))) for r in WEBSITE_CARDS],
         key=lambda row: row[0], reverse=True)
 )
 def options(values):return ''.join(f'<option value="{E(v)}">{E(v)}</option>' for v in values)
 catalogue=pagehead('Catalogue','The published record.','Browse Museum of One’s deposited editions and website publications together. Filter by collection or record format.')
-catalogue+=f'''<div class="catalogue-layout"><aside class="filters" aria-label="Filter the catalogue"><h2 class="filter-title">Refine the catalogue</h2><div class="filter-field"><label for="group-filter">Collection</label><select id="group-filter"><option value="">All collections</option>{options(GROUPS)}</select></div><div class="filter-field"><label for="format-filter">Record format</label><select id="format-filter"><option value="">All formats</option><option value="edition">Deposited editions</option><option value="website">Website records</option></select></div><div class="filter-field"><label for="year-filter">Publication year</label><select id="year-filter"><option value="">All years</option>{options(years)}</select></div><div class="filter-field"><label for="subject-filter">Editorial subject</label><select id="subject-filter"><option value="">All subjects</option>{options(subjects)}</select></div><div class="filter-field"><label for="type-filter">Resource type</label><select id="type-filter"><option value="">All types</option>{options(resource_types)}</select></div><div class="filter-field"><label for="programme-filter">Research programme</label><select id="programme-filter"><option value="">All programmes</option>{''.join(f'<option value="{E(programme_id(p))}">{E(p["title"])}</option>' for p in PROGRAMMES)}</select></div><button class="reset" id="reset-filters">Clear filters</button><p class="filter-note"><a href="website-records.html">Browse all website captures ↗</a><br><a href="methodology.html">Browse the Methodology page ↗</a></p></aside><section aria-label="Catalogue results"><div class="searchbar">{SEARCH_ICON}<label class="sr-only" for="catalogue-search">Search the catalogue</label><input id="catalogue-search" type="search" placeholder="Search titles, subjects, identifiers…" autocomplete="off"></div><div class="result-toolbar"><span id="result-count" aria-live="polite">{len(RECORDS)+len(WEBSITE_CARDS)} records</span><div><label for="sort">Sort: </label><select id="sort"><option value="newest">Latest source publication</option><option value="oldest">Earliest source publication</option><option value="title">Title A–Z</option></select></div></div><div class="catalogue-grid" id="catalogue-grid">'''+catalogue_cards+'''</div><div id="no-results" class="empty" hidden><h2>No matching records</h2><p>Try a shorter search or clear the filters.</p></div></section></div>'''
+catalogue+=f'''<div class="catalogue-layout"><aside class="filters" aria-label="Filter the catalogue"><h2 class="filter-title">Refine the catalogue</h2><div class="filter-field"><label for="area-filter">Research area</label><select id="area-filter"><option value="">All areas</option>{''.join(f'<option value="{E(a["slug"])}">{E(a["title"])}</option>' for a in AREAS)}</select></div><div class="filter-field"><label for="group-filter">Collection</label><select id="group-filter"><option value="">All collections</option>{options(GROUPS)}</select></div><div class="filter-field"><label for="format-filter">Record format</label><select id="format-filter"><option value="">All formats</option><option value="edition">Deposited editions</option><option value="website">Website records</option></select></div><div class="filter-field"><label for="year-filter">Publication year</label><select id="year-filter"><option value="">All years</option>{options(years)}</select></div><div class="filter-field"><label for="subject-filter">Editorial subject</label><select id="subject-filter"><option value="">All subjects</option>{options(subjects)}</select></div><div class="filter-field"><label for="type-filter">Resource type</label><select id="type-filter"><option value="">All types</option>{options(resource_types)}</select></div><div class="filter-field"><label for="programme-filter">Research programme</label><select id="programme-filter"><option value="">All programmes</option>{''.join(f'<option value="{E(programme_id(p))}">{E(p["title"])}</option>' for p in PROGRAMMES)}</select></div><button class="reset" id="reset-filters">Clear filters</button><p class="filter-note"><a href="website-records.html">Browse all website captures ↗</a><br><a href="methodology.html">Browse the Methodology page ↗</a></p></aside><section aria-label="Catalogue results"><div class="searchbar">{SEARCH_ICON}<label class="sr-only" for="catalogue-search">Search the catalogue</label><input id="catalogue-search" type="search" placeholder="Search titles, subjects, identifiers…" autocomplete="off"></div><div class="result-toolbar"><span id="result-count" aria-live="polite">{len(RECORDS)+len(WEBSITE_CARDS)} records</span><div><label for="sort">Sort: </label><select id="sort"><option value="newest">Latest source publication</option><option value="oldest">Earliest source publication</option><option value="title">Title A–Z</option></select></div></div><div class="catalogue-grid" id="catalogue-grid">'''+catalogue_cards+'''</div><div id="no-results" class="empty" hidden><h2>No matching records</h2><p>Try a shorter search or clear the filters.</p></div></section></div>'''
 write('catalogue.html',layout('Catalogue','Search Museum of One publications by title, subject, creator and persistent identifier.',catalogue,'catalogue.html',active='catalogue'))
 collections=pagehead('Collections','Lines of inquiry.','Four editorial collections for deposited editions and website publications.')
 for group,(n,title,desc) in GROUPS.items():
@@ -318,11 +339,13 @@ if authfile.exists():
   sourcepage+=f'<p><a href="{E(entry["url"])}">{E(entry.get("title") or entry.get("label") or entry["url"])} ↗</a><br>{E(entry.get("scope") or entry.get("note") or entry.get("evidence") or "External reference; consult its source record.")}</p>'
 sourcepage+='''<p>Unverified OCLC and ISNI claims are not promoted to confirmed catalogue identifiers. Where a record cannot be independently checked, follow the institutional source and inspect the identifier before relying on it.</p><h2>What “source-linked” means</h2><p>Corroboration connects the institutional description of a work with its public repository record. It does not independently validate the work’s research claims, certify peer review, or imply endorsement by a library or repository.</p><p>Original repository fields, institution-supplied information, and editorial additions are distinguished on item pages and in the downloadable JSON.</p></div>'''
 write('sources.html',layout('Sources & authority records','Museum of One source records, Library and Archives Canada links, ORCID and ISSN authority context.',sourcepage,'sources.html'))
-programme_content=pagehead('Research programmes','From inquiry to record.','Explore Museum of One’s research pathways and the published works linked to them. Programme relationships are transcribed from institutional work pages.')
+programme_content=pagehead('Research directory','Research areas','Follow the same four areas as Museum of One, or browse the programmes and related pathways below.')
+programme_content+=area_entrance(AREAS)+programme_register(AREAS,DIRECTORY)
 programme_content+='<div class="institution-links"><a href="https://www.museumofone.art/research-programmes/">Open institutional programme directory ↗</a><a href="https://www.museumofone.art/research-record-2026/">Research Record 2026 ↗</a><a href="https://www.museumofone.art/research-working-papers/">Working paper series ↗</a></div>'
 programme_kinds={canonical_key(row['source_url']): row['publication_kind']
                  for row in WEB_INVENTORY if 'publication_kind' in row}
 for p in PROGRAMMES:
+ linked_web=[r for r in WEBSITE_CARDS if programme_id(p) in WEB_PROGRAMMES.get(canonical_key(r["source_url"]), ())]
  kind=programme_kinds.get(canonical_key(p['url']))
  related=[r for r in RECORDS if any(x['url']==p['url'] for x in programmes_for(r))]
  captures=[]
@@ -339,7 +362,9 @@ for p in PROGRAMMES:
    output_kind=EDITION_KINDS.get(str(r['id']))
    programme_content+=f'<a class="programme-output" href="items/{r["id"]}.html"{kind_attributes(output_kind)}><span class="catalogue-id">{E(r["accession"])} / {kind_label(output_kind, r["type"])}</span><h3>{E(r.get("short_title") or r["title"])}</h3><p>{E(rel.get("relation_label") or rel.get("relation"))}</p></a>'
   programme_content+='</div>'
- elif not captures:programme_content+='<p>No linked output has been included in this selected catalogue. Consult the programme page for its current record.</p>'
+ if linked_web:
+  programme_content+='<p>Website records that link to this programme</p><ul>'+''.join(f'<li><a href="{E(r["capture_path"])}">{E(r["title"])}</a></li>' for r in linked_web)+'</ul>'
+ elif not captures and not related:programme_content+='<p>No linked output has been included in this selected catalogue. Consult the programme page for its current record.</p>'
  programme_content+='</section>'
 write('programmes.html',layout('Research programmes','Follow Museum of One research programme badges to source-linked publication records and ongoing inquiries.',programme_content,'programmes.html',active='programmes'))
 subject_content=pagehead('Subject index','An index of ideas.','Browse the local editorial discovery vocabulary. Original repository keywords are retained separately on each item page.')+'<div class="directory-grid">'
@@ -354,6 +379,9 @@ write('metadata/catalogue.json',json.dumps({'title':'Museum of One Digital Archi
 write('assets/favicon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#f3f0e8"/><circle cx="32" cy="32" r="27" fill="none" stroke="#713e3e"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#713e3e">M</text></svg>')
 build_finding_aid(RECORDS,PROGRAMMES,write,layout)
 paths=['finding-aid.html','index.html','catalogue.html','collections.html','about.html','sources.html','programmes.html','subjects.html']+[f'items/{r["id"]}.html' for r in RECORDS]
+paths+=build_area_pages(AREAS, DIRECTORY, RECORDS, WEBSITE_CARDS, GROUPS, write, layout, ORIGIN)
+write("metadata/research-areas.json",json.dumps({"areas":AREAS,"unique_catalogue_records":sum(FULL_COUNTS.values()),
+    "scope":"Overlapping browse routes. Linked captures count with their deposited edition."},ensure_ascii=False,indent=2))
 paths+=build_wdw_sources(write,layout,ORIGIN)
 paths+=build_reader_pages(RECORDS,write,layout,ORIGIN)
 paths+=build_entity_pages(RECORDS,ENTITIES,write,layout,ORIGIN,website_captures=WEBSITE_CAPTURE_PATHS,
@@ -381,7 +409,7 @@ write('metadata/research-passages.v2.json',encode_index(PASSAGES_V2))
 paths+=build_discovery_page(write,layout,DISCOVERY_V2,ORIGIN)
 # Ghost consumes this partial from the exact same renderer as the homepage.
 from explorer import render_explorer
-write('integration/archive-explorer.hbs',render_explorer(PRESENTATION_RECORDS,PROGRAMMES,ORIGIN,collection_counts=FULL_COUNTS,index_counts=DISCOVERY_V2['counts']))
+write('integration/archive-explorer.hbs',render_explorer(PRESENTATION_RECORDS,PROGRAMMES,ORIGIN,areas=AREAS,collection_counts=FULL_COUNTS,index_counts=DISCOVERY_V2['counts']))
 write('metadata/metadata-profile.json',json.dumps(PROFILE,ensure_ascii=False,indent=2))
 write('metadata/relations.json',json.dumps(relation_register(ORIGIN),ensure_ascii=False,indent=2))
 write('metadata/relationships.json',json.dumps({'profile_version':PROFILE['version'],'assertions':[a for r in RECORDS for a in r['relationship_assertions']]+typed_entity_relationship_assertions(ENTITIES,ORIGIN)},ensure_ascii=False,indent=2))

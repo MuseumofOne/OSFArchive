@@ -377,3 +377,84 @@ body:has(.archive-explorer.ax-expanded){overflow:hidden}
 .archive-explorer .ax-tree > details > summary > small {
   font: 400 13px/1.5 var(--ax-sans);
 }
+
+/* Four research areas shared by the archive and the native Ghost entrance. */
+.ra-hub {
+  container-type: inline-size;
+  color: #f5ecda;
+  background: #20231e;
+  margin: 1.75rem 0;
+  font: 400 16px/1.55 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.ra-hub *, .ra-hub *::before, .ra-hub *::after { box-sizing: border-box }
+.ra-hub .ra-heading, .ra-hub .ra-foot, .ra-hub .ra-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .5em 1.2em;
+}
+.ra-hub .ra-heading, .ra-hub .ra-foot { padding: 1em 0; border-top: 1px solid #756647 }
+.ra-hub .ra-heading strong, .ra-hub .ra-kicker {
+  font: 550 .82em/1.5 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+}
+.ra-hub .ra-heading a, .ra-hub .ra-foot a { color: #efd090; text-underline-offset: .2em }
+.ra-hub .ra-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2.4cqi, 26px);
+}
+.ra-hub .ra-grid a.ra-door {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto;
+  gap: .8em;
+  min-width: 0;
+  padding: clamp(16px, 2.35cqi, 28px);
+  background: #2b2a20;
+  border: 1px solid #716247;
+  border-radius: 2px;
+  color: #f5ecda;
+  text-align: left;
+  text-decoration: none;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+.ra-hub .ra-grid a.ra-door:is(:hover, :focus-visible) {
+  color: #fff6e4;
+  background: #353427;
+  border-color: #deb976;
+  text-decoration: none;
+}
+.ra-hub a.ra-door:focus-visible { outline: 2px solid #f5d99e; outline-offset: 3px }
+.ra-hub .ra-door .ra-title {
+  font: 400 clamp(23px, 3.35cqi, 34px)/1.14 Georgia, 'Times New Roman', serif;
+  text-wrap: balance;
+  letter-spacing: -.02em;
+  min-width: 0;
+}
+.ra-hub .ra-door .ra-kicker, .ra-hub .ra-action { color: #f2ce88 }
+.ra-hub .ra-door img {
+  margin: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.ra-hub .ra-door .ra-desc { color: #e3d6be; line-height: 1.55 }
+.ra-hub .ra-action { border-top: 1px solid #716247; padding-top: .75em; font-weight: 500 }
+.ra-hub .ra-action span { font-size: 1.3em; line-height: 1 }
+.ra-hub .ra-foot { font-size: .875em; color: #dfd0b6; border: 0 }
+.ra-hub .ra-foot details { min-width: 0; margin: 0; padding: 0; color: inherit; background: transparent; border: 0 }
+.ra-hub .ra-foot summary { cursor: pointer; color: #efd090; font: inherit; padding: .25em 0 }
+.ra-hub .ra-foot li { margin: .65em 0; color: inherit; font: inherit }
+@supports (grid-template-rows: subgrid) {
+  .ra-hub .ra-grid a.ra-door { grid-row: span 5; grid-template-rows: subgrid }
+}
+@container (max-width: 620px) {
+  .ra-hub .ra-grid { grid-template-columns: minmax(0, 1fr) }
+  .ra-hub .ra-door .ra-title { font-size: clamp(22px, 6cqi, 29px) }
+}

@@ -50,6 +50,10 @@ class Page(HTMLParser):
         self.pending_card = None
         self.capture_section = None
         self.inventory_group = None
+        self.area_links = []
+        self.area_filters = {}
+        self.area_records = []
+        self.pending_areas = None
         self.collection_href = None
         self.collection_links = Counter()
         self.edition_links = []
@@ -79,6 +83,7 @@ class Page(HTMLParser):
             self.inventory_group = attrs.get('data-edition-group')
         if name == 'catalogue.html' and 'data-record' in attrs:
             self.pending_card = (attrs.get('data-group'), attrs.get('data-format'))
+            self.pending_areas = json.loads(attrs.get('data-areas', '[]'))
         if name in ('methodology.html', 'website-records.html'):
             if 'book-card' in classes:
                 self.pending_card = ('Methodology', 'edition')
@@ -86,7 +91,14 @@ class Page(HTMLParser):
                 self.pending_card = (self.capture_section or 'Methodology', 'website')
         if tag == 'a':
             href = attrs.get('href', '')
+            if 'ra-door' in classes:
+                self.area_links.append(href)
+            if 'ra-record' in classes:
+                self.area_records.append(href)
             if self.pending_card:
+                if self.pending_areas is not None:
+                    self.area_filters[href] = self.pending_areas
+                    self.pending_areas = None
                 self.cards[(*self.pending_card, href)] += 1
                 self.pending_card = None
             if self.inventory_group and href.startswith('items/'):
@@ -161,6 +173,39 @@ def normalized_doi(value):
     return re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "", str(value or ""), flags=re.I).lower().strip()
 
 
+def check_research_areas(pages, inventory, rows, origin, integration):
+    """Cross-check identities and ordering across the two entrances, lists and filters."""
+    export = load(DIST / "metadata/research-areas.json") or {}
+    areas = export.get("areas", [])
+    catalogue = pages[(DIST / "catalogue.html").resolve()]
+    expected = {path for _, _, path in inventory}
+    slugs = [area["slug"] for area in areas]
+    require(len(set(slugs)) == len(slugs) == 4, "Expected four distinct research areas.")
+    require(export.get("unique_catalogue_records") == len(expected) and
+            set(catalogue.area_filters) == expected and all(catalogue.area_filters.values()),
+            "A catalogue record is missing from the research area filters.")
+    for name in ("index.html", "programmes.html"):
+        page = pages.get((DIST / name).resolve())
+        require(page and page.area_links == [slug + ".html" for slug in slugs],
+                f"Missing or misplaced research area links on {name}")
+    native = integration.read_text()
+    require(re.findall(r'<a class="ra-door" href="([^"]+)"', native) ==
+            [origin + "/" + slug + ".html" for slug in slugs], "Ghost research area links differ.")
+    indexed = {r.get("archive_url", "").removeprefix(origin + "/"):
+               [a["url"] for a in r.get("research_areas", [])] for r in rows
+               if r["kind"] == "publication" or r.get("catalogue_record") is True}
+    for path, memberships in catalogue.area_filters.items():
+        require(set(memberships) <= set(slugs) and indexed.get(path) ==
+                [origin + "/" + slug + ".html" for slug in memberships],
+                f"Research area search memberships differ for {path}")
+    for area in areas:
+        slug = area["slug"]
+        page = pages.get((DIST / (slug + ".html")).resolve())
+        paths = sorted(p for p, tags in catalogue.area_filters.items() if slug in tags)
+        require(page and sorted(page.area_records) == paths == area["paths"],
+                f"Research area list, metadata and filters differ for {slug}")
+
+
 def check_explorer_counts(pages, origin, records):
     required = ['catalogue.html', 'methodology.html', 'index.html', 'finding-aid.html', 'website-records.html']
     by_name = {name: pages.get((DIST / name).resolve()) for name in required}
@@ -208,6 +253,7 @@ def check_explorer_counts(pages, origin, records):
     rows = feed.get('records', [])
     kinds = Counter(row['kind'] for row in rows)
     prefix = origin + '/'
+    check_research_areas(pages, inventory, rows, origin, integration)
     indexed_cards = Counter((row['collection'], 'edition' if row['kind'] == 'publication' else 'website',
                              row.get('archive_url', row['url']).removeprefix(prefix))
                             for row in rows if row['kind'] == 'publication' or row.get('catalogue_record') is True)

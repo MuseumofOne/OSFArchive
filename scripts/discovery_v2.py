@@ -93,7 +93,7 @@ def _record(id, kind, title, url, summary='', **extra):
     return row
 
 
-def build_research_discovery(records, entities, vocab, programmes, origin, *, root=ROOT, ghost_records=(), website_inventory=(), collection_counts=None, evidence_payload=None):
+def build_research_discovery(records, entities, vocab, programmes, origin, *, root=ROOT, ghost_records=(), website_inventory=(), collection_counts=None, evidence_payload=None, area_index=None):
     origin = _origin(origin)
     by_id = _eligible(records, root)
     public_entities = {e['id']: e for e in entities if _public(e) and e.get('sources') and (any(str(link.get('record_id')) in by_id and _url(link.get('source_url')) for link in e.get('record_links', [])) or any(_url(link.get('url')) and link.get('source_url') == link.get('url') and link.get('reviewed') and link.get('note') and link.get('relation') == 'dialogue participant' for link in e.get('web_links', [])))}
@@ -282,6 +282,13 @@ def build_research_discovery(records, entities, vocab, programmes, origin, *, ro
             edge['target_title'] = titles[edge['target_id']]
     from evidence import evidence_discovery
     rows.extend(evidence_discovery(evidence_payload,origin))
+    # Browse routes are search terms, separate from source subjects and titles.
+    for row in rows:
+        path = row.get("archive_url", "").removeprefix(origin + "/")
+        areas = (area_index or {}).get(path, ())
+        if areas:
+            row["research_areas"] = [{"name": a["title"], "url": origin + "/" + a["slug"] + ".html"} for a in areas]
+            row["search_text"] += " " + " ".join(a["title"] for a in areas)
     return _finish(rows, origin, counts=dict(Counter(r['kind'] for r in rows)),
                    collection_counts=dict(collection_counts or {}))
 

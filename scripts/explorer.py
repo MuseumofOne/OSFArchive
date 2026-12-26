@@ -9,6 +9,7 @@ import json
 import re
 from pathlib import Path
 from image_dimensions import attributes
+from area_pages import area_entrance
 from integration_search import searchable_text
 from publication_arrangement import collection_link
 from publication_presentation import kind_attributes, kind_label
@@ -18,7 +19,7 @@ def e(value):
     return escape(str(value or ''), quote=True).replace('{{', '&#123;&#123;').replace('}}', '&#125;&#125;')
 
 
-def render_explorer(records, programmes, origin, *, standalone=False, collection_counts=None, index_counts=None):
+def render_explorer(records, programmes, origin, *, standalone=False, areas=(), collection_counts=None, index_counts=None):
     origin=origin.rstrip('/')
     dest=lambda path: path if standalone or path.startswith('#') else origin+'/'+path
     asset=lambda path: path if standalone else "{{asset 'archive/explorer/"+path.removeprefix('assets/')+"'}}"
@@ -74,7 +75,7 @@ def render_explorer(records, programmes, origin, *, standalone=False, collection
         html+=f'<details class="ax-tree-group"><summary>{e(group)}<small class="ax-tree-total" data-ax-sidebar-count="{e(group)}">{total} catalogue {"record" if total == 1 else "records"}</small><small class="ax-tree-breakdown" data-ax-sidebar-breakdown="{e(group)}">{len(rs)} deposited {"edition" if len(rs) == 1 else "editions"} · {website} website {"record" if website == 1 else "records"}</small></summary><a class="ax-tree-browse" {collection_attributes(group)}>Browse all {total} {"record" if total == 1 else "records"} ↗</a><p class="ax-tree-list-label">Deposited editions</p><ul>'+''.join(f'<li><a data-ax-handoff href="{e(dest("items/"+str(r["id"])+".html"))}"><small>{e(r["accession"])}</small>{e(r.get("short_title") or r["title"])}</a></li>' for r in rs)+'</ul></details>'
     reading = '#ax:view=reading'
     html+=nav('Discover across the archive','discover','research-discovery.html')+nav('Reading list <span data-ax-count>0</span>','reading',reading)
-    for path,label in [('methodology.html','Methodology'),('contents.html','Chapters & essays'),('people.html','People & organisations'),('artworks.html','Artworks discussed'),('programmes.html','Research pathways'),('vocabulary.html','Discovery vocabulary'),('metadata-quality.html','Catalogue quality'),('finding-aid.html','Finding aid')]:
+    for path,label in [('methodology.html','Methodology'),('contents.html','Chapters & essays'),('people.html','People & organisations'),('artworks.html','Artworks discussed'),('programmes.html','Research areas'),('vocabulary.html','Discovery vocabulary'),('metadata-quality.html','Catalogue quality'),('finding-aid.html','Finding aid')]:
         html+=f'<a href="{e(dest(path))}">{label} ↗</a>'
     html+='</nav><p class="ax-note">Published items and analytic parts. Editorial arrangement is described in the finding aid.</p></details></aside><div class="ax-workbench">'
     html+=f'''<div class="ax-opening"><p class="ax-label">Research catalogue / Museum of One</p><{heading} class="ax-title" id="ax-title">The archive,<br><em>in context.</em></{heading}><p>Read the publications. Follow ideas, artworks and people through a connected record of independent inquiry.</p><form class="ax-entry-search" data-ax-entry action="{e(dest('research-discovery.html'))}" method="get" role="search"><label for="ax-entry-query" class="ax-sr">Search the archive</label><input id="ax-entry-query" name="q" type="search" placeholder="A title, person, artwork or idea…"><button type="submit">Search the archive ↗</button></form><dl class="ax-totals">'''
@@ -83,7 +84,7 @@ def render_explorer(records, programmes, origin, *, standalone=False, collection
              f'<dd class="ax-total-breakdown"><span data-ax-total="publication">{len(records)}</span> {edition_label} · '
              f'<span data-ax-total="website">{website_total}</span> {website_label}</dd></div>')
     for kind, label in [('chapter', 'Indexed chapters & essays'), ('entity', 'Indexed people, works & organisations'),
-                        ('programme', 'Research programmes')]:
+                        ('programme', 'Programmes & related pathways')]:
         html += f'<div><dt>{e(label)}</dt><dd data-ax-total="{kind}">{index_counts.get(kind, 0)}</dd></div>'
     html+='</dl></div><nav class="ax-tabs" aria-label="Archive explorer views">'+''.join(nav(label,view,path) for label,view,path in [('Overview','overview','index.html'),('Deposited editions','catalogue',edition_inventory),('Discover','discover','research-discovery.html'),('Reading list','reading',reading)])+'</nav>'
     rows = '<p class="ax-count-note">Each collection combines deposited editions and standalone website records. A website capture linked to a deposited edition shares its catalogue entry.</p>'
@@ -98,6 +99,7 @@ def render_explorer(records, programmes, origin, *, standalone=False, collection
                  f'{total} catalogue {"record" if total == 1 else "records"} ↗</span></a>')
     if standalone:
         html = html.replace('</form><dl class="ax-totals">', '</form><nav class="ax-entrance-collections" aria-label="Collections">'+rows+'</nav><dl class="ax-totals">', 1)
+    html = html.replace('</form>', '</form>' + area_entrance(areas, "" if standalone else origin), 1)
     html+='<div data-ax-panel="overview"><div class="ax-section-head"><h3>The collection register</h3>'+nav('Browse deposited editions ↗','catalogue',edition_inventory)+'</div>'
     if not standalone:
         html += rows

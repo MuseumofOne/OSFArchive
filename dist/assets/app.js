@@ -34,10 +34,10 @@ window.addEventListener('storage',event=>{if(event.key===storageKey){saved=core.
 const search=$('#catalogue-search');
 if(search){
  const cards=$$('[data-record]');
- const fields={q:search,collection:$('#group-filter'),format:$('#format-filter'),year:$('#year-filter'),subject:$('#subject-filter'),type:$('#type-filter'),programme:$('#programme-filter')};
+ const fields={q:search,area:$('#area-filter'),collection:$('#group-filter'),format:$('#format-filter'),year:$('#year-filter'),subject:$('#subject-filter'),type:$('#type-filter'),programme:$('#programme-filter')};
  const params=new URLSearchParams(location.search),sort=$('#sort'),grid=$('#catalogue-grid');
  Object.entries(fields).forEach(([key,field])=>{const value=params.get(key)||'';field.value=value;if(field.value!==value)field.value='';});
- const data=card=>({...card.dataset,subjects:JSON.parse(card.dataset.subjects||'[]'),programmes:JSON.parse(card.dataset.programmes||'[]')});
+ const data=card=>({...card.dataset,areas:JSON.parse(card.dataset.areas||'[]'),subjects:JSON.parse(card.dataset.subjects||'[]'),programmes:JSON.parse(card.dataset.programmes||'[]')});
  let view=params.get('view')==='list'?'list':'grid';
  function setView(next){view=next;grid.dataset.view=view;$$('[data-view]').filter(el=>el.tagName==='BUTTON').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.view===view)));}
  function updateURL(){const next=new URLSearchParams();Object.entries(fields).forEach(([key,el])=>{if(el.value)next.set(key,el.value);});if(view==='list')next.set('view','list');if(sort.value!=='newest')next.set('sort',sort.value);history.replaceState(null,'',location.pathname+(next.size?'?'+next:'')+location.hash);}

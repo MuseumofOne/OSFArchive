@@ -290,7 +290,7 @@ def mirror_quality(inventory):
     }
 
 
-def publication_card(row, *, catalogue=False):
+def publication_card(row, *, catalogue=False, areas=(), programmes=()):
     attrs = ""
     css = "route-card publication-card"
     if catalogue:
@@ -300,6 +300,7 @@ def publication_card(row, *, catalogue=False):
             "group": row["collection"], "type": row["role"], "year": date[:4],
             "date": date, "title": row["title"], "format": "website",
             "subjects": json.dumps(row["subjects"]),
+            "areas": json.dumps(areas), "programmes": json.dumps(programmes),
             "search": " ".join([row["title"], row["summary"] or "",
                                 *row["creators"], *row["subjects"], *row["aliases"]]),
         }

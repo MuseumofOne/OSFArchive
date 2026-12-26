@@ -564,6 +564,11 @@ def build_website_pages(work, out, write, layout, origin, *, methodology=None, m
         description = p['summary'] or 'Stored public website record and its source metadata.'
         if arrangement['edition_path']:
             description = 'Archived website record. ' + description
+        # Resolve reader attachments against the same disk or web archive.
+        # Preserve the original HTML download and canonical metadata unchanged.
+        for attr in ("href", "src"):
+            content = content.replace(f'{attr}="{e(origin)}/assets/website-captures/',
+                                      f'{attr}="../assets/website-captures/')
         html = layout(
             r['title'] + ' — Website capture (' + capture_label + ')',
             description,
