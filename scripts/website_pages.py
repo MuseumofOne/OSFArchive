@@ -167,6 +167,59 @@ KOREAN_SUMMARY_SOURCES = {
 }
 
 
+# These access copies belong only to the verified 27 December 2026 editions.
+# Never associate a future attachment or a different record with an old DOI.
+_SCHOLAR_PAPERS = {
+    "web-6b2ff953055d780001b92230": {
+        "sha256": "1392145174140ef65a3690e9daf6d8c68117a9a31d903d7e6bf4260b40e1168e",
+        "doi": "10.5281/zenodo.25685677",
+        "pages": "17",
+        "filename": "Aesthetic_Testimony_Final_Version.pdf",
+    },
+    "web-6b2ff859055d780001b92211": {
+        "sha256": "98586b1fdea35a7861d35e7b431447d952f9f5e4db512cb8bdf6a40a6af4a24a",
+        "doi": "10.5281/zenodo.25685691",
+        "pages": "60",
+        "filename": "Pictorial_Continuity_Scholar.pdf",
+        "reading_sha256": "19476d7c8e72abc7c1d5422911e1e23c957c913188207e38a12c62eba05e180c",
+    },
+}
+
+
+def scholar_access(rid, title, assets, out, origin):
+    """Place the searchable PDF beside its HTML article without editing the capture."""
+    spec = _SCHOLAR_PAPERS.get(rid)
+    if not spec:
+        return ""
+    path = next((a["archive_path"] for a in assets if a.get("archive_path")
+                 and a.get("sha256") == spec["sha256"]), None)
+    if not path:
+        return ""
+    source = out / path
+    if digest(source.read_bytes()) != spec["sha256"]:
+        raise ValueError(f"Unexpected PDF for {rid}")
+    if "reading_sha256" in spec:
+        source = Path(__file__).resolve().parents[1] / "reading-copies" / spec["filename"]
+    data = source.read_bytes()
+    if len(data) >= 5_000_000 or digest(data) != spec.get("reading_sha256", spec["sha256"]):
+        raise ValueError(f"Invalid Scholar PDF for {rid}")
+    public_path = "website/" + spec["filename"]
+    target = out / public_path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(data)
+    pdf = origin + "/" + public_path
+    fields = {
+        "title": title, "author": "Dorian Vale", "author_institution": "Museum of One",
+        "publication_date": "2026/12/27", "publisher": "Museum of One",
+        "language": "en", "doi": spec["doi"], "firstpage": "1",
+        "lastpage": spec["pages"], "pdf_url": pdf,
+    }
+    return "".join(f'<meta name="citation_{key}" content="{escape(value, quote=True)}">\n'
+                   for key, value in fields.items()) + (
+        f'<link rel="alternate" type="application/pdf" href="{escape(pdf, quote=True)}">\n'
+    )
+
+
 def build_website_pages(work, out, write, layout, origin, *, methodology=None, methodology_desc=None,
                         captures=None, inventory=None, carousel_sha=None):
     work = Path(work)
@@ -585,6 +638,9 @@ def build_website_pages(work, out, write, layout, origin, *, methodology=None, m
             "</head>",
             f'<link rel="stylesheet" href="../{style}"></head>',
         )
+        citation = scholar_access(rid, r["title"], assets, out, origin)
+        if citation:
+            html = html.replace("</head>", citation + "</head>", 1)
         write(page, html)
         paths.append(page)
         # Hash final generated presentation and original inert source separately.
