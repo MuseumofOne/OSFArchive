@@ -167,21 +167,65 @@ KOREAN_SUMMARY_SOURCES = {
 }
 
 
-# These access copies belong only to the verified 27 December 2026 editions.
+# These access copies belong only to the verified published editions below.
 # Never associate a future attachment or a different record with an old DOI.
 _SCHOLAR_PAPERS = {
     "web-6b2ff953055d780001b92230": {
         "sha256": "1392145174140ef65a3690e9daf6d8c68117a9a31d903d7e6bf4260b40e1168e",
+        "publication_date": "2026/12/27",
         "doi": "10.5281/zenodo.25685677",
         "pages": "17",
         "filename": "Aesthetic_Testimony_Final_Version.pdf",
     },
     "web-6b2ff859055d780001b92211": {
         "sha256": "98586b1fdea35a7861d35e7b431447d952f9f5e4db512cb8bdf6a40a6af4a24a",
+        "publication_date": "2026/12/27",
         "doi": "10.5281/zenodo.25685691",
         "pages": "60",
         "filename": "Pictorial_Continuity_Scholar.pdf",
         "reading_sha256": "19476d7c8e72abc7c1d5422911e1e23c957c913188207e38a12c62eba05e180c",
+    },
+    "web-6b0f817630138f00011f640f": {
+        "sha256": "730fd9ab289f8321580bd1a9a4be411119003d087b0a71c68feaad3179d4a7c3",
+        "publication_date": "2026/12/02",
+        "doi": "10.5281/zenodo.24735562",
+        "pages": "30",
+        "filename": "Material_History_Scholar.pdf",
+        "reading_sha256": "5c1ef482d3e74f41c071ebbfcf01f28e5199642d456ed0d0fe20510e2653902a",
+    },
+    "web-69851b296aed6c000177227d": {
+        "sha256": "2ec9f51dd31611c3a2fa4e15c6598472367256e5327edc631dd59274ae06e234",
+        "publication_date": "2026",
+        "pages": "39",
+        "filename": "Quantifying_Critical_Posture_v2_Dorian_Vale.pdf",
+    },
+    "web-6984e7546aed6c000177226b": {
+        "sha256": "cdca8346f6920bf1a529c37a21b46c7cf4ed15793564b11195f5926d1e9f0c2c",
+        "publication_date": "2026",
+        "doi": "10.5281/zenodo.18498483",
+        "pages": "11",
+        "filename": "Extending_Post_Interpretive_Criticism_v2_Dorian_Vale.pdf",
+    },
+    "web-69622b8199234f0001489a19": {
+        "sha256": "ac51dc3ab977ac80dcf449ddf662302229e5e2d161124cee2cda9bc8a3571f3a",
+        "publication_date": "2026",
+        "doi": "10.5281/zenodo.18205916",
+        "pages": "14",
+        "filename": "Husserl_to_Dufrenne_v2_Dorian_Vale.pdf",
+    },
+    "web-696117a199234f0001489997": {
+        "sha256": "7c9c510cbb44148902a9e94ef7d69d5b9af6b741ff3dd0f2e8a7db4595a09388",
+        "publication_date": "2026/01/09",
+        "doi": "10.5281/zenodo.18155622",
+        "pages": "22",
+        "filename": "Measuring_Proximity_v2_Dorian_Vale.pdf",
+    },
+    "web-6af43ce93196ad00010bd7f5": {
+        "sha256": "f632ab874dc2a2fbd12d3410135f0656ed15bbc4f21204cca17ebdf0943b9aa4",
+        "publication_date": "2026/11/11",
+        "doi": "10.5281/zenodo.24130993",
+        "pages": "9",
+        "filename": "When_Interpretation_Becomes_Authority_Dialogue_v1.0.pdf",
     },
 }
 
@@ -210,12 +254,12 @@ def scholar_access(rid, title, assets, out, origin):
     pdf = origin + "/" + public_path
     fields = {
         "title": title, "author": "Dorian Vale", "author_institution": "Museum of One",
-        "publication_date": "2026/12/27", "publisher": "Museum of One",
-        "language": "en", "doi": spec["doi"], "firstpage": "1",
+        "publication_date": spec["publication_date"], "publisher": "Museum of One",
+        "language": "en", "doi": spec.get("doi"), "firstpage": "1",
         "lastpage": spec["pages"], "pdf_url": pdf,
     }
     return "".join(f'<meta name="citation_{key}" content="{escape(value, quote=True)}">\n'
-                   for key, value in fields.items()) + (
+                   for key, value in fields.items() if value) + (
         f'<link rel="alternate" type="application/pdf" href="{escape(pdf, quote=True)}">\n'
     )
 
