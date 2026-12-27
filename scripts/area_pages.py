@@ -77,7 +77,7 @@ def build_area_pages(areas, directory, records, website_cards, groups, write, la
         for block in website_sections(area, inventory, captures):
             heading = block["title"]
             links = [(link["title"], link["path"]) for link in block["links"]]
-            sections.append(list_section(heading, links) if links else f'<h2>{escape(heading)}</h2>')
+            sections.append(list_section(heading, links, block.get("anchor", "")) if links else f'<h2>{escape(heading)}</h2>')
             if block.get("note"):
                 sections.append(f'<p>{escape(block["note"])}</p>')
         programmes = sections_for(captures, slug).get("Programmes in this area", area["programmes"])

@@ -11,6 +11,7 @@ SITE = "https://www.museumofone.art/"
 PROGRAMMES = "research-programmes"
 PUBLICATIONS = "publications"
 PAPERS = "research-working-papers"
+MORE = "More working papers"
 CHINESE = "chinese-art-documentary-evidence"
 BILINGUAL_PAPERS = "Research papers 研究论文"
 HUBS = ("research-aesthetics-critical-inquiry", "institutional-archival-investigations",
@@ -20,7 +21,7 @@ SECTIONS = {
     PROGRAMMES: ("Explore the programmes",),
     PUBLICATIONS: ("Publication records", "Translations in progress", "Publication texts and records",
                    "Foundational and Theoretical Essays", "Reference and Collections", "Volume Records"),
-    PAPERS: ("Numbered working papers", "Chinese and Korean art histories", "RAI methodology and supplements"),
+    PAPERS: ("Numbered working papers", "Chinese and Korean art histories", "RAI methodology and supplements", MORE),
     **{slug: ("Programmes in this area",) for slug in HUBS},
 }
 
@@ -43,8 +44,24 @@ class WebsiteList(HTMLParser):
         self.group = self.heading = None
         self.in_title = False
         self.sections = {}
+        self.in_paper_index = False
+        self.paper_dates = {}
 
     def handle_starttag(self, tag, attrs):
+        # Mirror Ghost's working-paper-index.js without executing page scripts.
+        # Keep only the links to current, eligible records, never template data.
+        if self.slug == PAPERS:
+            data = dict(attrs)
+            if tag == "template":
+                self.in_paper_index = "data-mo1-working-paper-palettes" in data
+            if self.in_paper_index and data.get("data-mo1-publication-url"):
+                if ("data-mo1-index-paper" in data or
+                        ("data-mo1-index-publication" in data and
+                         data.get("data-mo1-publication-kind") in ("working-paper", "art-history-study"))):
+                    key = site_key(data["data-mo1-publication-url"])
+                    date = data.get("data-mo1-record-date") or ""
+                    if key in self.eligible and key != self.slug and date.isdecimal() and len(date) <= 16:
+                        self.paper_dates[key] = int(date)
         if tag == "h2":
             self.heading = []
         if tag == "h3":
@@ -58,7 +75,7 @@ class WebsiteList(HTMLParser):
             return
         key = site_key(link)
         if key == "art-critic-reflective-field-essays" and self.group == "Reference and Collections":
-            # This website directory is a route, not an eligible Ghost work.
+            # Only link to the subscriber page listed by the public directory.
             self.sections.setdefault(self.group, []).append(key)
             return
         if key not in self.eligible or key == self.slug:
@@ -76,12 +93,24 @@ class WebsiteList(HTMLParser):
             self.heading.append(value)
 
     def handle_endtag(self, tag):
+        if tag == "template":
+            self.in_paper_index = False
         if tag == "h2" and self.heading is not None:
             name = " ".join("".join(self.heading).split())
             self.group = name if name in SECTIONS[self.slug] else None
             self.heading = None
         if tag == "h3":
             self.in_title = False
+
+    def close(self):
+        super().close()
+        if self.slug != PAPERS or not self.paper_dates:
+            return
+        listed = {key for group in self.sections.values() for key in group}
+        more = [key for key in sorted(self.paper_dates, key=self.paper_dates.get, reverse=True)
+                if key not in listed]
+        if more:
+            self.sections.setdefault(MORE, []).extend(more)
 
 
 def capture_navigation(captures, fetch, fetch_error=OSError):
@@ -177,7 +206,16 @@ def guide_navigation(capture, by_slug):
 def sections_for(captures, slug):
     capture = next((c for c in captures if site_key(c["source"]["url"]) == slug), {})
     order = capture.get("website_navigation") or REVIEWED.get(slug, {})
-    return {label: order[label] for label in SECTIONS[slug] if label in order}
+    sections = {label: order[label] for label in SECTIONS[slug] if label in order}
+    if slug == PAPERS and MORE not in sections and not capture.get("website_navigation"):
+        listed = {key for group in sections.values() for key in group}
+        papers = sorted((c["source"] for c in captures
+                         if (c.get("publication_kind") or {}).get("kind") in ("working-paper", "art-history-study")),
+                        key=lambda s: s.get("published_at") or "", reverse=True)
+        extra = [site_key(p["url"]) for p in papers if site_key(p["url"]) not in listed]
+        if extra:
+            sections[MORE] = extra
+    return sections
 
 
 def list_section(title, links, anchor=""):
@@ -206,7 +244,7 @@ def research_index(directory, areas, web, captures):
     entries = [(directory[key]["title"], "#" + key) if key in directory else entry(key, web)
                for key in keys if key in directory or key in web]
     parts = [list_section("Explore the programmes", entries, "programme-index")]
-    for title, keys in (
+    for title, reading in (
         ("One method. Three papers.", ("relational-archival-investigation", "rai-identity-chronology-korean-experimental-art",
                                       "rai-documentary-supplement", "rai-extended-case-studies")),
         ("Research infrastructure", ("research-infrastructure", "research-methods-instruments",
@@ -218,7 +256,7 @@ def research_index(directory, areas, web, captures):
     ):
         if title.startswith("Korean") and web:
             parts.append('<h2>Korean art history and postwar Japanese art</h2>')
-        links = [(web[k]["title"], k + ".html") if k in HUBS else entry(k, web) for k in keys if k in web]
+        links = [(web[k]["title"], k + ".html") if k in HUBS else entry(k, web) for k in reading if k in web]
         parts.append(list_section(title, links))
     related = [(directory[k]["title"], "#" + k) for k in directory if k not in keys]
     parts.append(list_section("Related archive pathways", related))
@@ -269,7 +307,7 @@ def publication_pages(captures, web, write, layout, pagehead):
         for group, slugs in sections_for(captures, key).items():
             links = [entry(k, web) for k in slugs if k in web]
             if group == "Reference and Collections" and "art-critic-reflective-field-essays" in slugs:
-                links.append(("Art Criticism & Reflective Essays", SITE + "art-critic-reflective-field-essays/"))
+                links.append(("Art Criticism & Reflective Essays · Subscribers ↗", SITE + "art-critic-reflective-field-essays/"))
             body += list_section(group, links, "publications-catalogue" if group == "Publication records" else "")
         if key not in web:
             body += '<p>The online directory is available on Museum of One. Browse the deposited editions in the catalogue.</p>'

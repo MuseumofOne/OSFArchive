@@ -79,3 +79,28 @@ class AreaSectionsTests(unittest.TestCase):
         self.assertEqual(sections[1]["links"], [{"title": "Original study", "path": SITE + "new-study/"}])
         self.assertEqual([s["title"] for s in sections[2:]],
                          ["Research strands", "Published research: Korean art", "Study records"])
+
+    def test_investigations_follow_latest_tagged_study_and_keep_local_links(self):
+        def post(key, subject, date):
+            return {"source": {"url": SITE + key + "/", "kind": "post", "title": key,
+                               "subjects": [subject], "published_at": date}}
+        china = "Chinese Art & Documentary Evidence"
+        korea = "Korean Art & Archival Evidence"
+        publications = [post("old", china, "2026-11-01"), post("korea", korea, "2026-12-02"),
+                        post("new", china, "2026-12-03")]
+        inventory = [row(key) for key in ["new", "old", "korea", "guide"]]
+        body = (f'<h2>{china} · 中国艺术与文献证据</h2><a href="/guide/">Guide</a>'
+                '<a href="/old/">Older</a><a href="/new/">Newer</a>')
+        hub = {"source": {"url": SITE + INVESTIGATIONS + "/"}, "readable_html": body}
+        sections = website_sections(INVESTIGATIONS, inventory, [hub, *publications])
+        self.assertEqual([v["title"] for v in sections[0]["links"]], ["Guide", "new", "old"])
+        self.assertEqual(sections[2]["links"][0]["path"], "#" + sections[0]["anchor"])
+        self.assertEqual(sections[2]["links"][1]["path"], "#" + sections[1]["anchor"])
+        publications.append(post("latest", korea, "2026-12-04"))
+        after = website_sections(INVESTIGATIONS, inventory, [hub, *publications])
+        self.assertEqual(after[0]["anchor"], "korean-art-studies")
+        self.assertEqual(after[0]["links"][0]["title"], "latest")
+
+    def test_dialogues_go_to_the_browsable_local_index(self):
+        sections = website_sections(MEMORY, [row("the-dialogues")], [])
+        self.assertEqual(sections[-1]["links"][0]["path"], "dialogues.html")

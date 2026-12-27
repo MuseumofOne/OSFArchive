@@ -144,6 +144,56 @@ class _BodySections(HTMLParser):
                 links.append((label, target))
 
 
+# Mirror the order on the rendered Investigations page, where the newest
+# published study moves its strand first. These are public Ghost tag labels.
+_STRANDS = {
+    "Chinese Art & Documentary Evidence": ("Chinese Art & Documentary Evidence · 中国艺术与文献证据",
+                                           "chinese-art-documentary-evidence"),
+    "Korean Art & Archival Evidence": ("Published applications in Korean experimental art", "korean-art-studies"),
+    "Japanese Art & Performance Records": ("Japanese Art & Performance Records", "japanese-performance-records"),
+    "Arts Participation & Institutional Evidence": ("Arts Participation & Institutional Evidence",
+                                                    "arts-participation-records"),
+}
+
+
+def _investigations(sections, captures):
+    posts = [c["source"] for c in captures if c["source"].get("kind") == "post"]
+    posts.sort(key=lambda row: row.get("published_at") or "", reverse=True)
+    existing = dict(sections)
+    groups, strands, anchors = [], [], {}
+    by_date = []
+    for subject, (title, anchor) in _STRANDS.items():
+        rows = [row for row in posts if subject in (row.get("subjects") or [])]
+        by_date.append(((rows[0].get("published_at") or "") if rows else "", subject, rows))
+    if not any(rows for _, _, rows in by_date):
+        return sections, {}
+    for _, subject, rows in sorted(by_date, key=lambda value: value[0], reverse=True):
+        title, anchor = _STRANDS[subject]
+        links = existing.get(title, ())
+        if rows:
+            selected = [(row["title"], _slug(row["url"])) for row in rows]
+            # Preserve links to the subject guide, programme and doctrine.
+            slugs = {key for _, key in selected}
+            before, after = [], []
+            found = False
+            for label, key in links:
+                if key in slugs:
+                    found = True
+                else:
+                    (after if found else before).append((label, key))
+            links = before + selected + after
+        if links:
+            groups.append((title, links))
+            anchors[title] = anchor
+            strands.append((subject, "#" + anchor))
+        else:
+            strands.append((subject, "institutional-archival-investigations/#" + anchor))
+    reserved = {title for title, _ in _STRANDS.values()}
+    remainder = [(title, strands if title == "Research strands" else links)
+                 for title, links in sections if title not in reserved]
+    return groups + remainder, anchors
+
+
 def website_sections(area, inventory, captures):
     """Resolve website reading lists to the archive without changing catalogue membership."""
     slug = area["slug"] if isinstance(area, dict) else area
@@ -161,9 +211,17 @@ def website_sections(area, inventory, captures):
                          "Published research: Korean art", "Study records"} and title not in supplied:
                 sections.append((title, links))
 
+    anchors = {}
+    if slug == "institutional-archival-investigations":
+        sections, anchors = _investigations(sections, captures)
+
     local = {_slug(row["source_url"]): row.get("edition_path") or row["capture_path"] for row in inventory}
 
     def resolve(key):
+        if key.startswith("#"):
+            return key
+        if key == "the-dialogues" and key in local:
+            return "dialogues.html"
         target, _, fragment = key.partition("/#")
         if target == slug or target not in local:
             return _SITE + target + "/" + ("#" + fragment if fragment else "")
@@ -172,6 +230,8 @@ def website_sections(area, inventory, captures):
     result = []
     for title, links in sections:
         section = {"title": title, "links": [{"title": name, "path": resolve(key)} for name, key in links]}
+        if title in anchors:
+            section["anchor"] = anchors[title]
         if title in _NOTES and (title, links) in reviewed:
             section["note"] = _NOTES[title]
         result.append(section)

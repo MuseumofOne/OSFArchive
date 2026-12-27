@@ -46,3 +46,37 @@ class DirectoryTest(TestCase):
         self.assertLess(html.index("../website/paper.html"), html.index("../website/earlier.html"))
         self.assertNotIn("not-public", html)
         self.assertIn('lang="zh-Hans"', html)
+
+    def test_archive_pathways_do_not_repeat_current_programmes(self):
+        from site_directory import research_index
+        listing = REVIEWED[PROGRAMMES]["Explore the programmes"]
+        directory = {key: {"title": key} for key in listing + ["archive-only"]}
+        page = research_index(directory, [], {}, [])
+        for key in directory:
+            self.assertEqual(page.count(f'href="#{key}"'), 1)
+        self.assertTrue(page.index("Related archive pathways") < page.index("archive-only"))
+
+    def test_more_papers_follows_the_public_ghost_template(self):
+        from site_directory import PAPERS, MORE
+        records = [{"source": {"url": SITE + key + "/"}} for key in (PAPERS, "listed", "new", "old", "other")]
+        page = b"""<h2>Numbered working papers</h2><a href="/listed/">Listed</a>
+        <template data-mo1-working-paper-palettes>
+        <i data-mo1-publication-url="/old/" data-mo1-index-paper data-mo1-record-date="12"></i>
+        <i data-mo1-publication-url="/new/" data-mo1-index-publication data-mo1-publication-kind="art-history-study" data-mo1-record-date="17"></i>
+        <i data-mo1-publication-url="/private/" data-mo1-index-paper data-mo1-record-date="18"></i>
+        <i data-mo1-publication-url="/listed/" data-mo1-index-paper data-mo1-record-date="19"></i>
+        <i data-mo1-publication-url="/other/" data-mo1-index-publication data-mo1-publication-kind="book" data-mo1-record-date="20"></i>
+        </template><i data-mo1-publication-url="/other/" data-mo1-index-paper data-mo1-record-date="19"></i>"""
+        capture_navigation(records, lambda _: page)
+        self.assertEqual(sections_for(records, PAPERS)[MORE], ["new", "old"])
+
+    def test_subscriber_reference_stays_external_and_distinct_from_public_field_essays(self):
+        from site_directory import publication_pages
+        key = "art-critic-reflective-field-essays"
+        records = [{"source": {"url": SITE + PUBLICATIONS + "/"},
+                    "website_navigation": {"Reference and Collections": [key]}}]
+        pages = {}
+        paths = publication_pages(records, {}, pages.__setitem__, lambda _, __, body, *a, **k: body, lambda *a: "")
+        self.assertEqual(paths, ["publications.html", "research-working-papers.html"])
+        self.assertIn(SITE + key + "/", pages["publications.html"])
+        self.assertNotIn("tag-art-criticism", pages["publications.html"])
