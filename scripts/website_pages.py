@@ -230,6 +230,51 @@ _SCHOLAR_PAPERS = {
 }
 
 
+def dialogue_pdf_links(assets, out, origin):
+    """Keep the four works distinct. Never advertise a collection as a single paper."""
+    editions = {
+        "9d59aac956b9e2498513a1251b88d530e120ed628a45620c65a1cc4880a0dbfe": (
+            "01. Lü Peng’s response",
+            None, None,
+        ),
+        "1c084b96c4f088b97914fd40d2e5a32f9d2d272ddd7c36d03f3e63c078eafa01": (
+            "02. Dorian Vale’s reply",
+            "Lu_Peng_Dialogue_02_Reading.pdf",
+            "446dbfc252a2161453ec480d23924d0b6a6d653f2b913e4444288fd0d14a1622",
+        ),
+        "14cf20974a8eda75e45a732047863a3c5ef06442ae2b6c7b6b400f4cd3f417de": (
+            "03. Lü Peng’s second response",
+            "Lu_Peng_Dialogue_03_Reading.pdf",
+            "d7b9e4cc7eb6f40f30fd4b1363513c370637bc9e3c69cc191f8ac72ca4085df1",
+        ),
+        "c168d43fa589f6fb1c83c68e363bb9a55d0cc37778023154a675f3366a7efe7b": (
+            "04. Dorian Vale’s second reply",
+            None, None,
+        ),
+    }
+    paths = {a["sha256"]: a["archive_path"] for a in assets
+             if a.get("sha256") in editions and a.get("archive_path")}
+    links = []
+    for sha, (title, filename, reading_sha) in editions.items():
+        if sha not in paths:
+            continue
+        path = paths[sha]
+        source = (out / path).read_bytes()
+        if digest(source) != sha:
+            raise ValueError(f"Unexpected dialogue source for {title}")
+        if filename:
+            data = (Path(__file__).resolve().parents[1] / "reading-copies" / filename).read_bytes()
+            if len(data) >= 5_000_000 or digest(data) != reading_sha:
+                raise ValueError(f"Invalid reading PDF for {title}")
+            path = "website/" + filename
+            (out / path).parent.mkdir(parents=True, exist_ok=True)
+            (out / path).write_bytes(data)
+        pdf = origin + "/" + path
+        links.append(f'<link rel="item" type="application/pdf" title="{escape(title, quote=True)}" '
+                     f'href="{escape(pdf, quote=True)}">\n')
+    return "".join(links)
+
+
 def scholar_access(rid, title, assets, out, origin):
     """Place the searchable PDF beside its HTML article without editing the capture."""
     spec = _SCHOLAR_PAPERS.get(rid)
@@ -683,6 +728,8 @@ def build_website_pages(work, out, write, layout, origin, *, methodology=None, m
             f'<link rel="stylesheet" href="../{style}"></head>',
         )
         citation = scholar_access(rid, r["title"], assets, out, origin)
+        if rid == "web-6b031692ba83ce00017364d5":
+            citation = dialogue_pdf_links(assets, out, origin)
         if citation:
             html = html.replace("</head>", citation + "</head>", 1)
         write(page, html)
